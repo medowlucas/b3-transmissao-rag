@@ -20,15 +20,21 @@ def _plain(text: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c)).lower()
 
 
+def fraction_to_pct(value: float | None) -> float | None:
+    """A model answer below 0.1 is a fraction (0.064986 -> 6.4986). Applied once, to model output only:
+    a person writing 0.05 for "DI + 0,05%" means 0.05."""
+    return value * 100 if value is not None and 0 < value < FRACTION_BELOW else value
+
+
 def parse_pct(v: object) -> float | None:
-    """Percentage as a number: "6,4986%" -> 6.4986; a bare number below 0.1 is a fraction."""
+    """Percentage as a number: "6,4986%" -> 6.4986. Numbers pass through unchanged, so parsing twice
+    gives the same value."""
     if v is None:
         return None
     if isinstance(v, bool):
         raise ValueError("percentage cannot be a boolean")
     if isinstance(v, int | float):
-        value = float(v)
-        return value * 100 if 0 < value < FRACTION_BELOW else value
+        return float(v)
     text = str(v).strip().replace("%", "").replace(" ", "")
     if not text:
         return None

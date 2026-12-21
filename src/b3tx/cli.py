@@ -15,7 +15,7 @@ import httpx
 
 from b3tx.companies import COMPANIES
 from b3tx.config import Settings, load_settings
-from b3tx.cvm.documents import USER_AGENT, download_document
+from b3tx.cvm.documents import USER_AGENT, DownloadResult, download_document
 from b3tx.cvm.index import download_index, load_filings
 from b3tx.eval.gold import load_gold, select_gold_sample, write_gold_template
 from b3tx.eval.report import render_report
@@ -52,7 +52,8 @@ def _years(text: str) -> list[int]:
 def cmd_fetch_index(args: argparse.Namespace, settings: Settings) -> int:
     dest = settings.data_dir / "cvm" / "index"
     with http_client() as client:
-        paths = [download_index(year, dest, client) for year in _years(args.years)]
+        this_year = date.today().year
+        paths = [download_index(year, dest, client, refresh=year >= this_year) for year in _years(args.years)]
     filings = load_filings(paths, COMPANIES)
     store = _store(settings)
     store.upsert_filings(filings)
@@ -64,7 +65,7 @@ def cmd_fetch_index(args: argparse.Namespace, settings: Settings) -> int:
 def cmd_fetch_docs(args: argparse.Namespace, settings: Settings) -> int:
     dest = settings.data_dir / "cvm" / "docs"
     store = _store(settings)
-    done = store.downloaded_ok()
+    done = store.downloaded_ok() & store.filings_with_pages()
     downloaded = failed = 0
     with http_client() as client:
         for filing in store.filings():
@@ -72,9 +73,17 @@ def cmd_fetch_docs(args: argparse.Namespace, settings: Settings) -> int:
                 continue
             fresh = not (dest / f"{filing.id}.pdf").exists()
             result = download_document(filing, dest, client)
-            store.save_download(result)
+            pages = None
             if result.ok and result.path is not None:
-                store.save_pages(filing.id, extract_pages(result.path))
+                try:
+                    pages = extract_pages(result.path)
+                except Exception as exc:  # a body that starts like a PDF but cannot be read
+                    result.path.unlink(missing_ok=True)
+                    result = DownloadResult(filing_id=filing.id, path=None, ok=False,
+                                            error=f"unreadable PDF: {type(exc).__name__}")
+            store.save_download(result)
+            if pages is not None:
+                store.save_pages(filing.id, pages)
                 downloaded += 1
             else:
                 failed += 1

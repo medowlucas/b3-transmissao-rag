@@ -17,13 +17,15 @@ ReviewKey = tuple[str, int, int]
 
 
 class DebtReview(BaseModel):
-    """Hand check of one extracted series; `corrected` replaces what the model extracted."""
+    """Hand check of one extracted series. Once `verified`, `corrected` replaces what the model
+    extracted; `exclude` drops the series (a repeat of an issue already counted, or a ceiling rate)."""
 
     filing_id: str
     event_index: int
     series_index: int
     verified: bool
     corrected: DebtSeries | None = None
+    exclude: bool = False
 
 
 class SpreadPoint(BaseModel):
@@ -73,7 +75,10 @@ def debt_spreads(
         ref_date = ev.details.bookbuilding_date or filing.delivered
         for i, extracted in enumerate(ev.details.series):
             review = reviews.get((ev.filing_id, ev.index, i))
-            series = review.corrected if review and review.corrected else extracted
+            verified = bool(review and review.verified)
+            if verified and review.exclude:
+                continue
+            series = review.corrected if verified and review.corrected else extracted
             rate = _rate(series)
             if rate is None:
                 continue
@@ -86,6 +91,6 @@ def debt_spreads(
                 ntnb_rate_pct=quote.rate_pct if quote else None,
                 spread_over_ntnb_pct=round(rate - quote.rate_pct, 6) if quote else None,
                 ntnb_maturity=quote.maturity if quote else None, approximated=approximated,
-                incentivized=series.incentivized, verified=bool(review and review.verified),
+                incentivized=series.incentivized, verified=verified,
             ))
     return points

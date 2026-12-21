@@ -39,10 +39,11 @@ def index_url(year: int) -> str:
     return f"https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_{year}.zip"
 
 
-def download_index(year: int, dest: Path, client: httpx.Client) -> Path:
-    """Download the year's zip and extract its CSV into dest. Reuses an existing CSV."""
+def download_index(year: int, dest: Path, client: httpx.Client, refresh: bool = False) -> Path:
+    """Download the year's zip and extract its CSV into dest. Reuses an existing CSV unless `refresh`
+    (the current year's index keeps growing)."""
     csv_path = dest / f"ipe_cia_aberta_{year}.csv"
-    if csv_path.exists():
+    if csv_path.exists() and not refresh:
         return csv_path
     dest.mkdir(parents=True, exist_ok=True)
     response = client.get(index_url(year), follow_redirects=True, timeout=120)

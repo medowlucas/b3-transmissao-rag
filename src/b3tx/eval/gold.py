@@ -8,7 +8,7 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-from pydantic import BaseModel
+from pydantic import BaseModel, model_validator
 
 from b3tx.cvm.index import Filing
 from b3tx.extract.pipeline import ExtractedEvent
@@ -22,6 +22,12 @@ MIN_AUCTION = 4
 class GoldEvent(BaseModel):
     type: EventType
     details: EventDetails
+
+    @model_validator(mode="after")
+    def _same_type(self) -> GoldEvent:
+        if self.details.type != self.type.value:
+            raise ValueError(f"type {self.type.value!r} differs from details.type {self.details.type!r}")
+        return self
 
 
 class GoldDocument(BaseModel):

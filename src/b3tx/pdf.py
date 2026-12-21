@@ -8,5 +8,6 @@ import pymupdf
 
 
 def extract_pages(pdf_path: Path) -> list[str]:
-    with pymupdf.open(pdf_path) as doc:
+    # Opened from bytes so a failed open never keeps the file locked (Windows).
+    with pymupdf.open(stream=Path(pdf_path).read_bytes(), filetype="pdf") as doc:
         return [page.get_text(sort=True) for page in doc]

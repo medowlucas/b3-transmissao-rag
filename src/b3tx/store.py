@@ -34,7 +34,18 @@ class Store:
         self.db.close()
 
     def upsert_filings(self, filings: list[Filing]) -> None:
+        """Insert or update filings; a protocol keeps only its newest version."""
         for f in filings:
+            newer = self.db.execute(
+                "SELECT 1 FROM filings WHERE data->>'protocol' = ? AND CAST(data->>'version' AS INTEGER) > ?",
+                [f.protocol, f.version],
+            ).fetchall()
+            if newer:
+                continue
+            self.db.execute(
+                "DELETE FROM filings WHERE data->>'protocol' = ? AND CAST(data->>'version' AS INTEGER) < ?",
+                [f.protocol, f.version],
+            )
             self.db.execute(
                 "INSERT OR REPLACE INTO filings VALUES (?, ?, ?)", [f.id, f.delivered, f.model_dump_json()]
             )

@@ -29,6 +29,10 @@ class LangChainLLM:
         self.model = model
         self.cache = LLMCache(settings.llm_cache_dir, settings.llm_cache_mode)
         self._callbacks = None
+        # Live seconds of all calls so far (recorded seconds when a recording is reused) and
+        # how many calls had no timing (recordings made before timing existed).
+        self.elapsed_s = 0.0
+        self.untimed_calls = 0
         if settings.langfuse_enabled:
             from langfuse.langchain import CallbackHandler
 
@@ -53,7 +57,12 @@ class LangChainLLM:
             result = runnable.invoke(messages, config=config)
             return result.model_dump(mode="json")
 
-        return schema.model_validate(self.cache.get_or_call(name, key, live))
+        response = self.cache.get_or_call(name, key, live)
+        if self.cache.last_elapsed_s is None:
+            self.untimed_calls += 1
+        else:
+            self.elapsed_s += self.cache.last_elapsed_s
+        return schema.model_validate(response)
 
 
 def make_llm(settings: Settings, model: str | None = None) -> StructuredLLM:

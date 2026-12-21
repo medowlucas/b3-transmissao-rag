@@ -15,6 +15,8 @@ TREASURY_URL = (
 SEMIANNUAL = "Tesouro IPCA+ com Juros Semestrais"
 TITLES = (SEMIANNUAL, "Tesouro IPCA+")
 DEFAULT_HORIZON_YEARS = 10
+# A nearest NTN-B maturing further than this from the series is flagged as an approximation.
+MAX_MATURITY_GAP_DAYS = 2 * 365
 
 
 class NtnbQuote(BaseModel):
@@ -36,9 +38,12 @@ def load_ntnb(csv_path: Path) -> list[NtnbQuote]:
             rate = row["Taxa Compra Manha"].strip()
             if title not in TITLES or not rate:
                 continue
+            value = float(rate.replace(".", "").replace(",", "."))
+            if value <= 0:  # titles closed to purchase are published with a zero rate
+                continue
             quotes.append(NtnbQuote(
                 base_date=_br_date(row["Data Base"]), maturity=_br_date(row["Data Vencimento"]),
-                rate_pct=float(rate.replace(".", "").replace(",", ".")), title=title,
+                rate_pct=value, title=title,
             ))
     return quotes
 
@@ -52,7 +57,8 @@ def _add_years(d: date, years: int) -> date:
 
 def nearest_ntnb(quotes: list[NtnbQuote], on: date, maturity: date | None) -> tuple[NtnbQuote, bool] | None:
     """The quote of the latest base date not after `on` whose maturity is closest to `maturity`
-    (or to `on` + 10 years when the series has none, flagged as approximated)."""
+    (or to `on` + 10 years when the series has none). Flagged as approximated when the series has no
+    maturity or the nearest NTN-B is more than two years away from it."""
     days = [x.base_date for x in quotes if x.base_date <= on]
     if not days:
         return None
@@ -60,4 +66,5 @@ def nearest_ntnb(quotes: list[NtnbQuote], on: date, maturity: date | None) -> tu
     target, approximated = (maturity, False) if maturity else (_add_years(on, DEFAULT_HORIZON_YEARS), True)
     candidates = [x for x in quotes if x.base_date == base]
     best = min(candidates, key=lambda x: (abs((x.maturity - target).days), x.title != SEMIANNUAL))
-    return best, approximated
+    far = abs((best.maturity - target).days) > MAX_MATURITY_GAP_DAYS
+    return best, approximated or far

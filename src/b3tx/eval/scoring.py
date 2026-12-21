@@ -4,11 +4,13 @@ Rules:
 - Events pair up by type. Within a type, debt issues pair by issue number and auctions by lot first,
   the rest by order. A predicted event left without a pair is an extra; a gold one is a miss.
 - Fields are scored only inside a pair, and only where the gold or the prediction has a value
-  (a null on both sides is not counted). Numbers match within 0.1%; texts match when the words of
-  one are all in the other, ignoring accents and case. `summary` is not scored.
+  (a null on both sides is not counted). Numbers match within 0.1%; texts match when both carry the
+  same numbers and the other words of one are all in the other, ignoring accents and case
+  ("Lote 3" = "3", "Lote" != "Lote 3"). `summary` is not scored.
 - Debt series pair by indexer and order; a series on one side only counts all its filled fields as wrong.
-- An invented field is filled in the prediction and null in the gold. The `invented_extra` of v1
-  events (debt fields on a non-debt event) adds to both invented and predicted fields.
+- An invented field is filled in the prediction and null in the gold. Every filled field of a
+  predicted event left without a pair is invented too, and so is the `invented_extra` of v1 events
+  (debt fields on a non-debt event); all of these add to both invented and predicted fields.
 - Type accuracy is per document: the set of event types predicted equals the gold set.
 """
 
@@ -53,7 +55,14 @@ class Summary(BaseModel):
 
 def _tokens(text: str) -> set[str]:
     plain = "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c)).casefold()
-    return set(re.findall(r"[a-z0-9]+", plain))
+    return {t.lstrip("0") or "0" if t.isdigit() else t for t in re.findall(r"[a-z0-9]+", plain)}
+
+
+def _text_match(pred: str, gold: str) -> bool:
+    a, b = _tokens(pred), _tokens(gold)
+    if not a or not b or {t for t in a if t.isdigit()} != {t for t in b if t.isdigit()}:
+        return False
+    return a <= b or b <= a
 
 
 def same_value(pred: object, gold: object) -> bool:
@@ -66,8 +75,7 @@ def same_value(pred: object, gold: object) -> bool:
     if isinstance(gold, date):
         return pred == gold
     if isinstance(gold, str) and isinstance(pred, str):
-        a, b = _tokens(pred), _tokens(gold)
-        return bool(a and b) and (a <= b or b <= a)
+        return _text_match(pred, gold)
     return pred == gold
 
 
@@ -148,7 +156,12 @@ def score_document(pred: list[ExtractedEvent], gold_doc: GoldDocument) -> DocSco
     pairs = match_events(pred, gold_doc.events)
     correct = total = invented = predicted = 0
     for p, g in pairs:
-        if p is None or g is None:
+        if p is None:
+            continue
+        if g is None:  # an extra event: everything it fills is invented, nothing is scored as a field
+            series = p.details.series if isinstance(p.details, DebtIssuance) else []
+            for _, _, i, n in (_score_fields(p.details, None, SKIP_FIELDS), _score_series(series, [])):
+                invented, predicted = invented + i, predicted + n
             continue
         counts = [_score_fields(p.details, g.details, SKIP_FIELDS)]
         if isinstance(p.details, DebtIssuance) and isinstance(g.details, DebtIssuance):

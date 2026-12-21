@@ -35,6 +35,7 @@ Numa emissão de dívida com várias séries, liste cada série separadamente.
 Dívida: juros sobre o "Valor Nominal Unitário Atualizado" (atualização monetária pelo IPCA) são uma série IPCA,
 com a taxa como spread_pct, mesmo que o texto chame os juros de "prefixados". "DI + X%" ou "Taxa DI" é CDI.
 Só é "fixed" a série sem atualização monetária e sem DI. Debêntures incentivadas citam a Lei 12.431.
+Taxa máxima, taxa teto ou intervalo de taxas antes do bookbuilding NÃO é a taxa da série: nesse caso use null.
 Leilão: a "RAP vencedora" ou "Receita Anual Permitida" vai em annual_revenue_brl; o deságio em discount_pct.
 Responda só com o JSON pedido."""
 

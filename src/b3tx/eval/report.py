@@ -54,5 +54,9 @@ def render_report(
         "- **Campos inventados:** campos que o modelo preencheu e o documento não traz, entre os que ele preencheu.",
         "- **Eventos achados / corretos:** recall e precisão dos eventos.",
         "",
+        "Viés conhecido: o gabarito foi pré-preenchido com a saída do qwen3-14b no esquema v2 e depois revisado à mão, "
+        "o que pode favorecer esse modelo e esse esquema. Os prompts do v2 foram ajustados em três documentos de 2024 "
+        "do experimento 01 (a debênture e o leilão da Taesa e a oferta de ações da ISA).",
+        "",
     ]
     return "\n".join(lines)

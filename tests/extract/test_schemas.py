@@ -3,7 +3,7 @@ from datetime import date
 import pytest
 from pydantic import TypeAdapter, ValidationError
 
-from b3tx.extract.normalize import parse_date_pt, parse_pct
+from b3tx.extract.normalize import fraction_to_pct, parse_date_pt, parse_pct
 from b3tx.extract.schema_v1 import EventV1, v1_to_v2
 from b3tx.extract.schemas import (
     AuctionWon,
@@ -17,7 +17,7 @@ from b3tx.extract.schemas import (
 
 @pytest.mark.parametrize(
     "raw,expected",
-    [("6,4986%", 6.4986), ("6.4986", 6.4986), (6.4986, 6.4986), (0.064986, 6.4986), ("0,63%", 0.63), (0.63, 0.63),
+    [("6,4986%", 6.4986), ("6.4986", 6.4986), (6.4986, 6.4986), (0.064986, 0.064986), ("0,63%", 0.63), (0.63, 0.63),
      ("53,45 %", 53.45), (None, None), ("", None)],
 )
 def test_parse_pct(raw, expected):
@@ -25,6 +25,11 @@ def test_parse_pct(raw, expected):
         assert parse_pct(raw) is None
     else:
         assert parse_pct(raw) == pytest.approx(expected)
+
+
+def test_fraction_from_model_becomes_percentage():
+    assert fraction_to_pct(0.064986) == pytest.approx(6.4986)
+    assert fraction_to_pct(0.63) == 0.63 and fraction_to_pct(None) is None
 
 
 @pytest.mark.parametrize(

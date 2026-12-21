@@ -45,5 +45,10 @@ A avaliação só roda quando todos os documentos estão com `"reviewed": true`.
 ## Como conferir `debt_review.jsonl`
 
 Uma linha por série de dívida. Confira `corrected` contra o documento (indexador, taxa, vencimento, valor, se é
-incentivada pela Lei 12.431), corrija o que estiver errado e mude `"verified"` para `true`. No gráfico, só as séries
+incentivada pela Lei 12.431), corrija o que estiver errado e mude `"verified"` para `true`. A correção só vale
+depois de `"verified": true`.
+
+Uma mesma emissão costuma aparecer em vários documentos (aprovação, resultado do bookbuilding, encerramento). Mantenha
+a série do documento com a taxa final e marque as repetições com `"exclude": true`. Faça o mesmo com uma série cuja
+taxa é só o teto ou o intervalo anterior ao bookbuilding. No gráfico, só as séries
 conferidas aparecem sem o selo "extraído por IA".

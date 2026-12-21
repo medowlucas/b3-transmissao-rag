@@ -9,9 +9,18 @@ from typing import Literal
 from pydantic import BaseModel
 
 from b3tx.cvm.index import Filing
+from b3tx.extract.normalize import fraction_to_pct
 from b3tx.extract.prompts import CLASSIFY_SYSTEM, DETAILS_SYSTEM, details_user, document_text
 from b3tx.extract.schema_v1 import SYSTEM_PROMPT_V1, EventV1, v1_to_v2
-from b3tx.extract.schemas import DocumentEvents, EventDetails, EventMention, GenericEvent, details_schema
+from b3tx.extract.schemas import (
+    AuctionWon,
+    DebtIssuance,
+    DocumentEvents,
+    EventDetails,
+    EventMention,
+    GenericEvent,
+    details_schema,
+)
 from b3tx.llm.client import StructuredLLM
 
 # Filings are short; long ones (results releases) are cut so they fit the local model's context.
@@ -64,6 +73,16 @@ def evidence_found(quote: str, pages: list[str], page: int) -> bool:
     return any(_contains(_norm(p), needle) for p in pages)
 
 
+def _fix_fractions(details: EventDetails) -> EventDetails:
+    if isinstance(details, DebtIssuance):
+        series = [s.model_copy(update={"spread_pct": fraction_to_pct(s.spread_pct),
+                                       "fixed_rate_pct": fraction_to_pct(s.fixed_rate_pct)}) for s in details.series]
+        return details.model_copy(update={"series": series})
+    if isinstance(details, AuctionWon):
+        return details.model_copy(update={"discount_pct": fraction_to_pct(details.discount_pct)})
+    return details
+
+
 def extract_document(filing: Filing, pages: list[str], llm: StructuredLLM, model: str) -> list[ExtractedEvent]:
     text = document_text(pages, MAX_CHARS)
     listed = llm(
@@ -80,6 +99,7 @@ def extract_document(filing: Filing, pages: list[str], llm: StructuredLLM, model
              {"role": "user", "content": details_user(text, mention.type.value, mention.quote)}],
             schema,
         )
+        details = _fix_fractions(details)
         if isinstance(details, GenericEvent) and details.type != mention.type.value:
             details = details.model_copy(update={"type": mention.type.value})
         events.append(ExtractedEvent(

@@ -61,3 +61,7 @@ def test_run_counts_a_failed_document_as_all_missed():
     [run] = run_extraction_eval(Pages(), gold, filings, lambda model: FakeLLM(fail_on=("B-v1",)), ["m"], ["v2"],
                                 timed=False)
     assert run.failures == ["B-v1"] and run.summary["event_recall"].value == 0.5 and run.latency_s is None
+
+
+def test_report_discloses_prefill_bias():
+    assert "pré-preenchido" in render_report(RUNS, COMPARISON, {})

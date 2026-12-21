@@ -44,5 +44,5 @@ def test_names_with_colons_make_valid_file_names(tmp_path):
     LLMCache(tmp_path, "record").get_or_call("details:ABC-v1:0", "k" * 64, lambda: {"x": 1})
     (f,) = tmp_path.iterdir()
     assert ":" not in f.name and f.name.endswith(".kkkkkkkkkkkkkkkk.json")
-    expected = {"name": "details:ABC-v1:0", "key": "k" * 64, "response": {"x": 1}}
-    assert json.loads(f.read_text(encoding="utf-8")) == expected
+    record = json.loads(f.read_text(encoding="utf-8"))
+    assert (record["name"], record["key"], record["response"]) == ("details:ABC-v1:0", "k" * 64, {"x": 1})

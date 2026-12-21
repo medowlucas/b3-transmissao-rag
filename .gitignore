@@ -1,0 +1,28 @@
+# segredos
+.env
+.env.*
+!.env.example
+*.key
+
+# dados baixados e gerados (o repositório leva os scripts, não os dados)
+dados/
+data/
+experimentos/**/dados/
+experimentos/**/docs/
+experimentos/**/saidas/
+*.db
+*.sqlite
+*.parquet
+*.zip
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# editor e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

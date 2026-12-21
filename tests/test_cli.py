@@ -1,0 +1,95 @@
+import io
+import json
+import zipfile
+from pathlib import Path
+
+import httpx
+import pymupdf
+from conftest import make_filing
+
+import b3tx.cli as cli
+from b3tx.cli import main
+from b3tx.extract.pipeline import extract_document
+from b3tx.extract.schemas import AuctionWon, DocumentEvents, EventMention, EventType
+from b3tx.llm.cache import cache_key
+from b3tx.llm.client import TEMPERATURE
+from b3tx.store import Store
+
+PAGES = ["A Taesa venceu o lote 3 e o lote 7 do leilão 02/2024."]
+
+
+def record_answers(cache_dir: Path, answers: dict, model: str = "qwen3-14b") -> None:
+    """Run the pipeline against canned answers and save them as replay recordings."""
+
+    def fake(name, messages, schema):
+        answer = answers[name]
+        key = cache_key(model, TEMPERATURE, messages, schema.model_json_schema())
+        record = {"name": name, "key": key, "response": answer.model_dump(mode="json")}
+        cache_dir.mkdir(parents=True, exist_ok=True)
+        (cache_dir / f"{name.replace(':', '_')}.{key[:16]}.json").write_text(json.dumps(record), encoding="utf-8")
+        return answer
+
+    extract_document(make_filing("F1"), PAGES, fake, model)
+
+
+def auction(lot: str) -> AuctionWon:
+    return AuctionWon(type="auction_won", auction="02/2024", lot=lot, annual_revenue_brl=None, discount_pct=None,
+                      capex_brl=None)
+
+
+def test_extract_command_in_replay_mode(tmp_path, monkeypatch):
+    cache_dir = tmp_path / "cache"
+    record_answers(cache_dir, {
+        "classify:F1-v1": DocumentEvents(events=[EventMention(type=EventType.auction_won, quote="lote 3", page=1),
+                                                 EventMention(type=EventType.auction_won, quote="lote 7", page=1)]),
+        "details:F1-v1:0": auction("3"),
+        "details:F1-v1:1": auction("7"),
+    })
+    st = Store(tmp_path / "b3tx.duckdb")
+    st.upsert_filings([make_filing("F1"), make_filing("F2")])
+    st.save_pages("F1-v1", PAGES)
+    st.close()
+    monkeypatch.setenv("LLM_CACHE_MODE", "replay")
+    monkeypatch.setenv("LLM_CACHE_DIR", str(cache_dir))
+    monkeypatch.setenv("DATA_DIR", str(tmp_path))
+    assert main(["extract", "--only", "F1"]) == 0
+    assert [e.details.lot for e in Store(tmp_path / "b3tx.duckdb").events()] == ["3", "7"]
+
+
+def test_extract_reports_failure_and_continues(tmp_path, monkeypatch, capsys):
+    st = Store(tmp_path / "b3tx.duckdb")
+    st.upsert_filings([make_filing("F1")])
+    st.save_pages("F1-v1", PAGES)
+    st.close()
+    monkeypatch.setenv("LLM_CACHE_MODE", "replay")
+    monkeypatch.setenv("LLM_CACHE_DIR", str(tmp_path / "empty"))
+    monkeypatch.setenv("DATA_DIR", str(tmp_path))
+    assert main(["extract"]) == 1
+    assert "failed=1" in capsys.readouterr().out
+
+
+def test_fetch_index_and_docs(tmp_path, monkeypatch, capsys):
+    fixture = Path(__file__).parent / "fixtures" / "ipe_sample.csv"
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        z.writestr("ipe_cia_aberta_2024.csv", fixture.read_bytes())
+    doc = pymupdf.open()
+    doc.new_page().insert_text((72, 72), "fato relevante")
+    pdf = doc.tobytes()
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.host == "dados.cvm.gov.br":
+            return httpx.Response(200, content=buf.getvalue())
+        if "numProtocolo=2&" in str(request.url):
+            return httpx.Response(200, content=b"<html>erro</html>")
+        return httpx.Response(200, content=pdf)
+
+    monkeypatch.setattr(cli, "http_client", lambda: httpx.Client(transport=httpx.MockTransport(handler)))
+    monkeypatch.setattr(cli, "DOWNLOAD_PAUSE_S", 0)
+    monkeypatch.setenv("DATA_DIR", str(tmp_path))
+    assert main(["fetch-index", "--years", "2024-2024"]) == 0
+    assert main(["fetch-docs"]) == 0
+    assert "downloaded=3 failed=1" in capsys.readouterr().out
+    st = Store(tmp_path / "b3tx.duckdb")
+    assert len(st.filings()) == 4 and [r.error for r in st.download_failures()] == ["not a PDF"]
+    assert "fato relevante" in st.pages(st.filings()[0].id)[0] or any(st.pages(f.id) for f in st.filings())

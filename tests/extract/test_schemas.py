@@ -30,7 +30,8 @@ def test_parse_pct(raw, expected):
 @pytest.mark.parametrize(
     "raw,expected",
     [("15 de outubro de 2024", date(2024, 10, 15)), ("2024-10-15", date(2024, 10, 15)),
-     ("15/10/2024", date(2024, 10, 15)), ("1º de março de 2024", date(2024, 3, 1)), ("", None), (None, None), ("sem data", None)],
+     ("15/10/2024", date(2024, 10, 15)), ("1º de março de 2024", date(2024, 3, 1)),
+     ("", None), (None, None), ("sem data", None)],
 )
 def test_parse_date_pt(raw, expected):
     assert parse_date_pt(raw) == expected

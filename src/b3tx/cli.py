@@ -1,10 +1,11 @@
 """Command line: b3tx fetch-index | fetch-docs | extract | fetch-treasury |
-debt-review-template | spreads | gold-template."""
+debt-review-template | spreads | gold-template | eval-extraction."""
 
 from __future__ import annotations
 
 import argparse
 import csv
+import json
 import sys
 import time
 from datetime import date
@@ -16,7 +17,10 @@ from b3tx.companies import COMPANIES
 from b3tx.config import Settings, load_settings
 from b3tx.cvm.documents import USER_AGENT, download_document
 from b3tx.cvm.index import download_index, load_filings
-from b3tx.eval.gold import select_gold_sample, write_gold_template
+from b3tx.eval.gold import load_gold, select_gold_sample, write_gold_template
+from b3tx.eval.report import render_report
+from b3tx.eval.run_extraction import run_extraction_eval
+from b3tx.eval.scoring import paired_difference
 from b3tx.extract.pipeline import extract_document, extract_document_v1
 from b3tx.extract.schemas import DebtIssuance
 from b3tx.llm.client import make_llm
@@ -29,6 +33,7 @@ DOWNLOAD_PAUSE_S = 1.0
 DEBT_REVIEW_PATH = Path("eval/gold/debt_review.jsonl")
 SPREADS_PATH = Path("docs/resultados/spreads.csv")
 GOLD_PATH = Path("eval/gold/extraction.jsonl")
+RESULTS_DIR = Path("docs/resultados")
 
 
 def http_client() -> httpx.Client:
@@ -185,6 +190,49 @@ def cmd_gold_template(args: argparse.Namespace, settings: Settings) -> int:
     return 0
 
 
+def cmd_eval_extraction(args: argparse.Namespace, settings: Settings) -> int:
+    """The first model runs every schema asked for (the v1 x v2 comparison); the others run v2 only."""
+    gold = load_gold(Path(args.gold), allow_unreviewed=args.allow_unreviewed)
+    models = [m.strip() for m in args.models.split(",") if m.strip()]
+    schemas = [s.strip() for s in args.schemas.split(",") if s.strip()]
+    store = _store(settings)
+    filings = {f.id: f for f in store.filings()}
+    timed = settings.llm_cache_mode != "replay"
+    results = []
+    for i, model in enumerate(models):
+        results += run_extraction_eval(store, gold, filings, lambda m: make_llm(settings, m), [model],
+                                       schemas if i == 0 else ["v2"], timed=timed)
+    store.close()
+    by_label = {r.label: r for r in results}
+    main_v1, main_v2 = by_label.get(f"{models[0]} · v1"), by_label.get(f"{models[0]} · v2")
+    comparison = paired_difference(main_v1.scores, main_v2.scores, "field_accuracy") if main_v1 and main_v2 else None
+    latency = {r.label: r.latency_s for r in results if r.latency_s is not None}
+    report = render_report({r.label: r.summary for r in results}, comparison, latency, n_docs=len(gold))
+    if args.allow_unreviewed:
+        report = report.replace("\n", "\n\n> Prévia: gabarito ainda não revisado à mão.\n", 1)
+    out = Path(args.out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "extracao.md").write_text(report, encoding="utf-8")
+    data = {
+        "n_docs": len(gold),
+        "reviewed": not args.allow_unreviewed,
+        "comparison": comparison.model_dump() if comparison else None,
+        "runs": {r.label: {"summary": {k: v.model_dump() for k, v in r.summary.items()}, "latency_s": r.latency_s,
+                           "failures": r.failures} for r in results},
+    }
+    (out / "extracao.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    if settings.langfuse_enabled and not args.no_langfuse:
+        from langfuse import Langfuse
+
+        from b3tx.eval.langfuse_push import push_to_langfuse
+
+        push_to_langfuse(Langfuse(), gold, results)
+        print("sent to Langfuse")
+    for r in results:
+        print(f"{r.label}: field_accuracy={r.summary['field_accuracy'].value:.2f} failures={len(r.failures)}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="b3tx", description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -217,6 +265,14 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--out", default=str(GOLD_PATH))
     p.add_argument("--force", action="store_true")
     p.set_defaults(func=cmd_gold_template)
+    p = sub.add_parser("eval-extraction", help="score the extraction against the gold set and write the report")
+    p.add_argument("--models", default="qwen3-14b,openai/gpt-oss-20b")
+    p.add_argument("--schemas", default="v1,v2")
+    p.add_argument("--gold", default=str(GOLD_PATH))
+    p.add_argument("--out-dir", default=str(RESULTS_DIR))
+    p.add_argument("--allow-unreviewed", action="store_true", help="preview run before the gold set is reviewed")
+    p.add_argument("--no-langfuse", action="store_true")
+    p.set_defaults(func=cmd_eval_extraction)
     return parser
 
 

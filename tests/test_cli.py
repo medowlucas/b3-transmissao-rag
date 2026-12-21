@@ -153,3 +153,30 @@ def test_gold_template_never_overwrites_a_review(tmp_path, monkeypatch):
     out.write_text("reviewed by hand\n", encoding="utf-8")
     assert main(["gold-template", "--out", str(out)]) == 1
     assert out.read_text(encoding="utf-8") == "reviewed by hand\n"
+
+
+def test_eval_extraction_writes_report_in_replay(tmp_path, monkeypatch):
+    from b3tx.eval.gold import GoldDocument, GoldEvent
+    cache_dir = tmp_path / "cache"
+    record_answers(cache_dir, {
+        "classify:F1-v1": DocumentEvents(events=[EventMention(type=EventType.auction_won, quote="lote 3", page=1)]),
+        "details:F1-v1:0": auction("3"),
+    })
+    st = Store(tmp_path / "b3tx.duckdb")
+    st.upsert_filings([make_filing("F1")])
+    st.save_pages("F1-v1", PAGES)
+    st.close()
+    gold = tmp_path / "gold.jsonl"
+    doc = GoldDocument(filing_id="F1-v1", reviewed=True, events=[GoldEvent(type=EventType.auction_won, details=auction("3"))])
+    gold.write_text(doc.model_dump_json() + "\n", encoding="utf-8")
+    monkeypatch.setenv("LLM_CACHE_MODE", "replay")
+    monkeypatch.setenv("LLM_CACHE_DIR", str(cache_dir))
+    monkeypatch.setenv("DATA_DIR", str(tmp_path))
+    out = tmp_path / "resultados"
+    assert main(["eval-extraction", "--models", "qwen3-14b", "--schemas", "v2", "--gold", str(gold),
+                 "--out-dir", str(out)]) == 0
+    md = (out / "extracao.md").read_text(encoding="utf-8")
+    assert "| qwen3-14b · v2 | 1.00 [1.00–1.00]" in md and "n = 1" in md
+    data = json.loads((out / "extracao.json").read_text(encoding="utf-8"))
+    assert data["runs"]["qwen3-14b · v2"]["summary"]["field_accuracy"]["value"] == 1.0
+    assert str(tmp_path) not in md

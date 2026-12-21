@@ -137,3 +137,19 @@ def test_fetch_treasury_downloads_once(tmp_path, monkeypatch):
     monkeypatch.setenv("DATA_DIR", str(tmp_path))
     assert main(["fetch-treasury"]) == 0 and main(["fetch-treasury"]) == 0
     assert len(calls) == 1 and (tmp_path / "tesouro" / "PrecoTaxaTesouroDireto.csv").read_bytes() == body
+
+
+def test_gold_template_never_overwrites_a_review(tmp_path, monkeypatch):
+    from b3tx.eval.gold import load_gold
+    st = Store(tmp_path / "b3tx.duckdb")
+    st.upsert_filings([make_filing("F1"), make_filing("F2")])
+    st.save_pages("F1-v1", PAGES)
+    st.save_pages("F2-v1", PAGES)
+    st.close()
+    monkeypatch.setenv("DATA_DIR", str(tmp_path))
+    out = tmp_path / "extraction.jsonl"
+    assert main(["gold-template", "--out", str(out)]) == 0
+    assert [d.filing_id for d in load_gold(out, allow_unreviewed=True)] == ["F1-v1", "F2-v1"]
+    out.write_text("reviewed by hand\n", encoding="utf-8")
+    assert main(["gold-template", "--out", str(out)]) == 1
+    assert out.read_text(encoding="utf-8") == "reviewed by hand\n"

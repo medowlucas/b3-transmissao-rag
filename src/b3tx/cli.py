@@ -1,4 +1,5 @@
-"""Command line: b3tx fetch-index | fetch-docs | extract | fetch-treasury | debt-review-template | spreads."""
+"""Command line: b3tx fetch-index | fetch-docs | extract | fetch-treasury |
+debt-review-template | spreads | gold-template."""
 
 from __future__ import annotations
 
@@ -15,6 +16,7 @@ from b3tx.companies import COMPANIES
 from b3tx.config import Settings, load_settings
 from b3tx.cvm.documents import USER_AGENT, download_document
 from b3tx.cvm.index import download_index, load_filings
+from b3tx.eval.gold import select_gold_sample, write_gold_template
 from b3tx.extract.pipeline import extract_document, extract_document_v1
 from b3tx.extract.schemas import DebtIssuance
 from b3tx.llm.client import make_llm
@@ -26,6 +28,7 @@ from b3tx.treasury import TREASURY_URL, load_ntnb
 DOWNLOAD_PAUSE_S = 1.0
 DEBT_REVIEW_PATH = Path("eval/gold/debt_review.jsonl")
 SPREADS_PATH = Path("docs/resultados/spreads.csv")
+GOLD_PATH = Path("eval/gold/extraction.jsonl")
 
 
 def http_client() -> httpx.Client:
@@ -165,6 +168,23 @@ def cmd_spreads(args: argparse.Namespace, settings: Settings) -> int:
     return 0
 
 
+def cmd_gold_template(args: argparse.Namespace, settings: Settings) -> int:
+    out = Path(args.out)
+    if out.exists() and not args.force:
+        print(f"{out} already exists and may hold a hand review; use --force to replace it")
+        return 1
+    store = _store(settings)
+    with_pages = store.filings_with_pages()
+    sample = select_gold_sample([f for f in store.filings() if f.id in with_pages], n=args.n, seed=args.seed)
+    events: dict[str, list] = {}
+    for ev in store.events(model=args.model or settings.model):
+        events.setdefault(ev.filing_id, []).append(ev)
+    store.close()
+    write_gold_template(sample, events, out)
+    print(f"documents={len(sample)} prefilled={sum(f.id in events for f in sample)} -> {out}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="b3tx", description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -190,6 +210,13 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--reviews", default=str(DEBT_REVIEW_PATH))
     p.add_argument("--out", default=str(SPREADS_PATH))
     p.set_defaults(func=cmd_spreads)
+    p = sub.add_parser("gold-template", help="write the gold-set sample, pre-filled with the model's events")
+    p.add_argument("--model")
+    p.add_argument("--n", type=int, default=40)
+    p.add_argument("--seed", type=int, default=21)
+    p.add_argument("--out", default=str(GOLD_PATH))
+    p.add_argument("--force", action="store_true")
+    p.set_defaults(func=cmd_gold_template)
     return parser
 
 

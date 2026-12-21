@@ -11,7 +11,7 @@ from b3tx.llm.cache import LLMCache, cache_key
 
 TEMPERATURE = 0.0
 # Caps a runaway answer (a model repeating itself) well before the local context is full.
-MAX_TOKENS = 4096
+MAX_TOKENS = 8000  # fits the 16k context with the longest prompt (~4.7k tokens)
 M = TypeVar("M", bound=BaseModel)
 
 

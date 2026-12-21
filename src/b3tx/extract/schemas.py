@@ -27,13 +27,20 @@ class EventType(StrEnum):
     other = "other"
 
 
+# Length caps sent to the model in the JSON schema only (not validated), so the grammar forces the
+# field to close: without them qwen3-14b looped on the summary until the token limit (82 of 571 docs).
+SUMMARY_MAX_CHARS = 300
+QUOTE_MAX_CHARS = 400
+
+
 class _Strict(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
 
 class EventMention(_Strict):
     type: EventType
-    quote: str = Field(description="Exact sentence copied from the document that announces the event")
+    quote: str = Field(description="Exact sentence copied from the document that announces the event",
+                       json_schema_extra={"maxLength": QUOTE_MAX_CHARS})
     page: int = Field(description="1-based page where the quote is")
 
 
@@ -82,7 +89,7 @@ GenericType = Literal[
 class GenericEvent(_Strict):
     type: GenericType
     event_date: date | None
-    summary: str = Field(description="One sentence in Portuguese")
+    summary: str = Field(description="One sentence in Portuguese", json_schema_extra={"maxLength": SUMMARY_MAX_CHARS})
 
     _date = field_validator("event_date", mode="before")(parse_date_pt)
 

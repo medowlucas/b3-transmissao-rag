@@ -6,9 +6,12 @@ from pydantic import TypeAdapter, ValidationError
 from b3tx.extract.normalize import fraction_to_pct, parse_date_pt, parse_pct
 from b3tx.extract.schema_v1 import EventV1, v1_to_v2
 from b3tx.extract.schemas import (
+    QUOTE_MAX_CHARS,
+    SUMMARY_MAX_CHARS,
     AuctionWon,
     DebtIssuance,
     EventDetails,
+    EventMention,
     EventType,
     GenericEvent,
     details_schema,
@@ -101,3 +104,16 @@ def test_v1_prefixado_maps_to_fixed():
     _, details, _ = v1_to_v2(EventV1(tipo="emissao_divida", data_evento=None, resumo="x", valor_brl=None,
                                      indexador="prefixado", spread_aa_pct=None, taxa_fixa_aa_pct=12.5))
     assert details.series[0].indexer == "fixed" and details.series[0].fixed_rate_pct == 12.5
+
+
+def test_free_text_fields_have_a_length_cap_for_the_model():
+    # the cap goes to the model's JSON schema, so generation must close the field instead of looping
+    summary = GenericEvent.model_json_schema()["properties"]["summary"]
+    quote = EventMention.model_json_schema()["properties"]["quote"]
+    assert summary["maxLength"] == SUMMARY_MAX_CHARS == 300
+    assert quote["maxLength"] == QUOTE_MAX_CHARS == 400
+
+
+def test_long_text_stored_before_the_cap_still_loads():
+    old = GenericEvent(type="other", event_date=None, summary="x" * 1000)
+    assert len(GenericEvent.model_validate(old.model_dump()).summary) == 1000

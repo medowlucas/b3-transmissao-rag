@@ -93,3 +93,47 @@ def test_fetch_index_and_docs(tmp_path, monkeypatch, capsys):
     st = Store(tmp_path / "b3tx.duckdb")
     assert len(st.filings()) == 4 and [r.error for r in st.download_failures()] == ["not a PDF"]
     assert "fato relevante" in st.pages(st.filings()[0].id)[0] or any(st.pages(f.id) for f in st.filings())
+
+
+def _debt_store(tmp_path):
+    from conftest import debt_event
+    st = Store(tmp_path / "b3tx.duckdb")
+    st.upsert_filings([make_filing("F1")])
+    st.save_events([debt_event()])
+    st.close()
+
+
+def test_debt_review_template_keeps_existing_reviews(tmp_path, monkeypatch):
+    from b3tx.spread import DebtReview, load_debt_reviews
+    _debt_store(tmp_path)
+    monkeypatch.setenv("DATA_DIR", str(tmp_path))
+    out = tmp_path / "debt_review.jsonl"
+    out.write_text(DebtReview(filing_id="F1-v1", event_index=0, series_index=0, verified=True).model_dump_json() + "\n",
+                   encoding="utf-8")
+    assert main(["debt-review-template", "--out", str(out)]) == 0
+    reviews = load_debt_reviews(out)
+    assert reviews[("F1-v1", 0, 0)].verified is True and reviews[("F1-v1", 0, 0)].corrected is None
+    assert reviews[("F1-v1", 0, 1)].verified is False and reviews[("F1-v1", 0, 1)].corrected.spread_pct == 5.8438
+
+
+def test_spreads_command_writes_csv(tmp_path, monkeypatch):
+    import csv
+    import shutil
+    _debt_store(tmp_path)
+    (tmp_path / "tesouro").mkdir()
+    shutil.copy(Path(__file__).parent / "fixtures" / "tesouro_sample.csv", tmp_path / "tesouro" / "PrecoTaxaTesouroDireto.csv")
+    monkeypatch.setenv("DATA_DIR", str(tmp_path))
+    out = tmp_path / "spreads.csv"
+    assert main(["spreads", "--reviews", str(tmp_path / "none.jsonl"), "--out", str(out)]) == 0
+    rows = list(csv.DictReader(out.open(encoding="utf-8")))
+    assert [r["indexer"] for r in rows] == ["CDI", "IPCA"] and rows[1]["verified"] == "False"
+
+
+def test_fetch_treasury_downloads_once(tmp_path, monkeypatch):
+    calls = []
+    body = (Path(__file__).parent / "fixtures" / "tesouro_sample.csv").read_bytes()
+    monkeypatch.setattr(cli, "http_client",
+                        lambda: httpx.Client(transport=httpx.MockTransport(lambda r: calls.append(r) or httpx.Response(200, content=body))))
+    monkeypatch.setenv("DATA_DIR", str(tmp_path))
+    assert main(["fetch-treasury"]) == 0 and main(["fetch-treasury"]) == 0
+    assert len(calls) == 1 and (tmp_path / "tesouro" / "PrecoTaxaTesouroDireto.csv").read_bytes() == body

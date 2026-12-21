@@ -1,11 +1,13 @@
-"""Command line: b3tx fetch-index | fetch-docs | extract."""
+"""Command line: b3tx fetch-index | fetch-docs | extract | fetch-treasury | debt-review-template | spreads."""
 
 from __future__ import annotations
 
 import argparse
+import csv
 import sys
 import time
 from datetime import date
+from pathlib import Path
 
 import httpx
 
@@ -14,11 +16,16 @@ from b3tx.config import Settings, load_settings
 from b3tx.cvm.documents import USER_AGENT, download_document
 from b3tx.cvm.index import download_index, load_filings
 from b3tx.extract.pipeline import extract_document, extract_document_v1
+from b3tx.extract.schemas import DebtIssuance
 from b3tx.llm.client import make_llm
 from b3tx.pdf import extract_pages
+from b3tx.spread import DebtReview, SpreadPoint, debt_spreads, load_debt_reviews
 from b3tx.store import Store
+from b3tx.treasury import TREASURY_URL, load_ntnb
 
 DOWNLOAD_PAUSE_S = 1.0
+DEBT_REVIEW_PATH = Path("eval/gold/debt_review.jsonl")
+SPREADS_PATH = Path("docs/resultados/spreads.csv")
 
 
 def http_client() -> httpx.Client:
@@ -102,6 +109,62 @@ def cmd_extract(args: argparse.Namespace, settings: Settings) -> int:
     return 1 if failed else 0
 
 
+def _treasury_csv(settings: Settings) -> Path:
+    return settings.data_dir / "tesouro" / "PrecoTaxaTesouroDireto.csv"
+
+
+def cmd_fetch_treasury(args: argparse.Namespace, settings: Settings) -> int:
+    path = _treasury_csv(settings)
+    if path.exists() and not args.refresh:
+        print(f"already downloaded: {path}")
+        return 0
+    with http_client() as client:
+        response = client.get(TREASURY_URL, follow_redirects=True, timeout=300)
+        response.raise_for_status()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(response.content)
+    print(f"saved {path} ({len(response.content) // 1024} KiB)")
+    return 0
+
+
+def cmd_debt_review_template(args: argparse.Namespace, settings: Settings) -> int:
+    """Write one line per extracted debt series, keeping lines already reviewed."""
+    out = Path(args.out)
+    existing = load_debt_reviews(out)
+    store = _store(settings)
+    events = store.events(model=args.model or settings.model)
+    store.close()
+    reviews = dict(existing)
+    for ev in events:
+        if isinstance(ev.details, DebtIssuance):
+            for i, series in enumerate(ev.details.series):
+                key = (ev.filing_id, ev.index, i)
+                if key not in reviews:
+                    reviews[key] = DebtReview(filing_id=ev.filing_id, event_index=ev.index, series_index=i,
+                                              verified=False, corrected=series)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text("".join(r.model_dump_json() + "\n" for _, r in sorted(reviews.items())), encoding="utf-8")
+    print(f"series={len(reviews)} new={len(reviews) - len(existing)} -> {out}")
+    return 0
+
+
+def cmd_spreads(args: argparse.Namespace, settings: Settings) -> int:
+    store = _store(settings)
+    events = store.events(model=args.model or settings.model)
+    filings = {f.id: f for f in store.filings()}
+    store.close()
+    points = debt_spreads(events, filings, load_ntnb(_treasury_csv(settings)), load_debt_reviews(Path(args.reviews)))
+    out = Path(args.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with out.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=list(SpreadPoint.model_fields))
+        writer.writeheader()
+        for p in points:
+            writer.writerow(p.model_dump())
+    print(f"points={len(points)} verified={sum(p.verified for p in points)} -> {out}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="b3tx", description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -115,6 +178,18 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--schema", choices=["v1", "v2"], default="v2")
     p.add_argument("--only", nargs="+", help="filing ids or protocols (runs them again)")
     p.set_defaults(func=cmd_extract)
+    p = sub.add_parser("fetch-treasury", help="download the Tesouro Direto rates CSV")
+    p.add_argument("--refresh", action="store_true")
+    p.set_defaults(func=cmd_fetch_treasury)
+    p = sub.add_parser("debt-review-template", help="write the debt series for hand review")
+    p.add_argument("--model")
+    p.add_argument("--out", default=str(DEBT_REVIEW_PATH))
+    p.set_defaults(func=cmd_debt_review_template)
+    p = sub.add_parser("spreads", help="debt rate of each series against the nearest NTN-B")
+    p.add_argument("--model")
+    p.add_argument("--reviews", default=str(DEBT_REVIEW_PATH))
+    p.add_argument("--out", default=str(SPREADS_PATH))
+    p.set_defaults(func=cmd_spreads)
     return parser
 
 

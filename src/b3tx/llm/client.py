@@ -1,0 +1,57 @@
+"""Structured LLM calls to the local LM Studio server through LangChain."""
+
+from __future__ import annotations
+
+from typing import Protocol, TypeVar
+
+from pydantic import BaseModel
+
+from b3tx.config import Settings
+from b3tx.llm.cache import LLMCache, cache_key
+
+TEMPERATURE = 0.0
+M = TypeVar("M", bound=BaseModel)
+
+
+class StructuredLLM(Protocol):
+    model: str
+
+    def __call__(self, name: str, messages: list[dict], schema: type[M]) -> M: ...
+
+
+class LangChainLLM:
+    """Calls the model with a JSON schema response format; every call goes through the cache."""
+
+    def __init__(self, settings: Settings, model: str):
+        self.settings = settings
+        self.model = model
+        self.cache = LLMCache(settings.llm_cache_dir, settings.llm_cache_mode)
+        self._callbacks = None
+        if settings.langfuse_enabled:
+            from langfuse.langchain import CallbackHandler
+
+            self._callbacks = [CallbackHandler()]
+
+    def __call__(self, name: str, messages: list[dict], schema: type[M]) -> M:
+        key = cache_key(self.model, TEMPERATURE, messages, schema.model_json_schema())
+
+        def live() -> dict:
+            from langchain_openai import ChatOpenAI
+
+            chat = ChatOpenAI(
+                base_url=self.settings.lmstudio_url,
+                api_key="lm-studio",
+                model=self.model,
+                temperature=TEMPERATURE,
+                timeout=600,
+            )
+            runnable = chat.with_structured_output(schema, method="json_schema")
+            config = {"run_name": name, "callbacks": self._callbacks} if self._callbacks else {"run_name": name}
+            result = runnable.invoke(messages, config=config)
+            return result.model_dump(mode="json")
+
+        return schema.model_validate(self.cache.get_or_call(name, key, live))
+
+
+def make_llm(settings: Settings, model: str | None = None) -> StructuredLLM:
+    return LangChainLLM(settings, model or settings.model)

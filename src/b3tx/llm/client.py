@@ -10,6 +10,8 @@ from b3tx.config import Settings
 from b3tx.llm.cache import LLMCache, cache_key
 
 TEMPERATURE = 0.0
+# Caps a runaway answer (a model repeating itself) well before the local context is full.
+MAX_TOKENS = 4096
 M = TypeVar("M", bound=BaseModel)
 
 
@@ -43,6 +45,7 @@ class LangChainLLM:
                 api_key="lm-studio",
                 model=self.model,
                 temperature=TEMPERATURE,
+                max_tokens=MAX_TOKENS,
                 timeout=600,
             )
             runnable = chat.with_structured_output(schema, method="json_schema")

@@ -80,7 +80,7 @@ def debt_spreads(
                 continue
             series = review.corrected if verified and review.corrected else extracted
             rate = _rate(series)
-            if rate is None:
+            if rate is None or series.indexer is None:
                 continue
             ntnb = nearest_ntnb(quotes, ref_date, series.maturity) if series.indexer == "IPCA" else None
             quote, approximated = ntnb if ntnb else (None, False)

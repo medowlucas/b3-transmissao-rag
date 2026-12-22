@@ -49,7 +49,7 @@ class DocumentEvents(_Strict):
 
 
 class DebtSeries(_Strict):
-    indexer: Literal["IPCA", "CDI", "fixed"]
+    indexer: Literal["IPCA", "CDI", "fixed"] | None = Field(description="null when the document does not say")
     spread_pct: float | None = Field(description="Yearly spread over the indexer, in percent (IPCA + 6.4986 -> 6.4986)")
     fixed_rate_pct: float | None = Field(description="Yearly fixed rate in percent, only for fixed-rate series")
     maturity: date | None

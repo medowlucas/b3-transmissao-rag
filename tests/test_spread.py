@@ -80,3 +80,10 @@ def test_load_debt_reviews(tmp_path):
     path.write_text(review.model_dump_json() + "\n\n", encoding="utf-8")
     assert load_debt_reviews(path) == {("F1", 0, 1): review}
     assert load_debt_reviews(tmp_path / "missing.jsonl") == {}
+
+
+def test_series_without_indexer_is_skipped():
+    # a rate with no indexer cannot go on the chart: CDI + 0,6 and IPCA + 0,6 mean different things
+    unknown = DebtSeries(indexer=None, spread_pct=0.6, fixed_rate_pct=None, maturity=None, amount_brl=None,
+                         incentivized=False)
+    assert debt_spreads([debt_event(series=[unknown])], FILINGS, QUOTES) == []

@@ -117,3 +117,14 @@ def test_free_text_fields_have_a_length_cap_for_the_model():
 def test_long_text_stored_before_the_cap_still_loads():
     old = GenericEvent(type="other", event_date=None, summary="x" * 1000)
     assert len(GenericEvent.model_validate(old.model_dump()).summary) == 1000
+
+
+def test_debt_series_indexer_may_be_null_when_the_document_does_not_say():
+    # the prompt asks for null when a field is absent; a required indexer forced the model to invent one
+    series = DebtIssuance.model_json_schema()["$defs"]["DebtSeries"]["properties"]["indexer"]
+    assert {"type": "null"} in series["anyOf"]
+    assert TypeAdapter(EventDetails).validate_python(
+        {"type": "debt_issuance", "issue_number": 7, "bookbuilding_date": None,
+         "series": [{"indexer": None, "spread_pct": None, "fixed_rate_pct": None, "maturity": None,
+                     "amount_brl": None, "incentivized": None}]}
+    ).series[0].indexer is None

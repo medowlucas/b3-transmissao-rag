@@ -10,7 +10,7 @@ from typing import Literal, cast
 
 CacheMode = Literal["off", "record", "replay"]
 _CACHE_MODES = ("off", "record", "replay")
-DEFAULT_EMBED_MODEL = "text-embedding-nomic-embed-text-v1.5"
+DEFAULT_EMBED_MODEL = "text-embedding-bge-m3"
 
 
 @dataclass(frozen=True)

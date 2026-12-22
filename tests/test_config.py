@@ -38,7 +38,7 @@ def test_companies_by_cvm_code():
 
 def test_embedding_settings():
     s = load_settings({})
-    assert s.embed_model == "text-embedding-nomic-embed-text-v1.5"
+    assert s.embed_model == "text-embedding-bge-m3"
     assert s.embed_cache_dir == Path("eval/embed_cache")
     s = load_settings({"EMBED_MODEL": "text-embedding-bge-m3", "EMBED_CACHE_DIR": "e"})
     assert (s.embed_model, s.embed_cache_dir) == ("text-embedding-bge-m3", Path("e"))

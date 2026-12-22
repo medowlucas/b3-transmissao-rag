@@ -1,0 +1,6 @@
+{
+ "chunks_sha256": "8ff96cac6ea28b88cbb0b9cc5e40f90c49ed528bf9611bdedfdc15a67429152c",
+ "dim": 1024,
+ "model": "text-embedding-bge-m3",
+ "rows": 3743
+}

@@ -83,3 +83,12 @@ def test_judge_template_then_agreement(tmp_path, monkeypatch):
     assert main(["eval-answers", *base, "--models", "qwen", "--judge", "judge", "--labels", str(labels)]) == 0
     agreement = json.loads((tmp_path / "out" / "respostas.json").read_text(encoding="utf-8"))["agreement"]
     assert agreement["accuracy"]["value"] == 1.0 and agreement["n_labels"] == 2 and agreement["ignored"] == 0
+
+
+def test_eval_retrieval_defaults_to_the_published_set_of_retrievers():
+    from b3tx.cli import build_parser
+    from b3tx.rag.cli import default_retrievers
+
+    args = build_parser().parse_args(["eval-retrieval"])
+    assert args.retrievers is None
+    assert default_retrievers("m") == "bm25,vector:m,hybrid:m"

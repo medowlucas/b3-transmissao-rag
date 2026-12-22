@@ -51,6 +51,11 @@ def cmd_questions_template(args: argparse.Namespace, settings: Settings) -> int:
     return 0
 
 
+def default_retrievers(model: str) -> str:
+    """The set busca.json publishes: lexical, vector and their fusion."""
+    return f"bm25,vector:{model},hybrid:{model}"
+
+
 def _retrievers(names: str, chunks, settings: Settings, vectors_dir: str | None):
     from b3tx.rag.embeddings import vectors_path
     from b3tx.rag.hybrid import make_retriever
@@ -78,7 +83,8 @@ def cmd_eval_retrieval(args: argparse.Namespace, settings: Settings) -> int:
     chunks = load_chunks(Path(args.chunks))
     questions = [q for q in load_questions(Path(args.questions), allow_unreviewed=args.allow_unreviewed)
                  if q.split == args.split]
-    runs = run_retrieval_eval(_retrievers(args.retrievers, chunks, settings, args.vectors_dir), questions,
+    names = args.retrievers or default_retrievers(settings.embed_model)
+    runs = run_retrieval_eval(_retrievers(names, chunks, settings, args.vectors_dir), questions,
                               {c.id: c for c in chunks})
     by_label = {r.label: r for r in runs}
     hybrid = next((r for r in runs if r.label.startswith("hybrid:")), None)
@@ -259,7 +265,7 @@ def register(sub) -> None:
     p.add_argument("--force", action="store_true")
     p.set_defaults(func=cmd_questions_template)
     p = sub.add_parser("eval-retrieval", help="score the searches on the reviewed questions and write the report")
-    p.add_argument("--retrievers", default="bm25")
+    p.add_argument("--retrievers", default=None, help="comma-separated; default bm25, vector and hybrid")
     p.add_argument("--split", choices=["dev", "test"], default="test")
     p.add_argument("--chunks", default=str(CHUNKS_PATH))
     p.add_argument("--questions", default="eval/gold/questions.jsonl")

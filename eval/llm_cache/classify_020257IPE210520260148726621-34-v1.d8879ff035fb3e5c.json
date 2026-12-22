@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.59,
+ "key": "d8879ff035fb3e5cc2ad5bd9878f763547eecea15baa86379eca3bff7a5ab8a5",
+ "name": "classify:020257IPE210520260148726621-34-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Transmissora Aliança de Energia Elétrica S.A. (...), em cumprimento ao disposto no § 4º do artigo 157 da Lei nº 6.404, de 15 de dezembro de 1976, (...) informa aos seus acionistas e ao mercado em geral que, em 21 de maio de 2026, celebrou o Contrato de Compra e Venda de Ações e Outras Avenças (...), para aquisição de 100% do capital social das seguintes sociedades: Energisa Goiás Transmissora de",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

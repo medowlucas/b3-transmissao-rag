@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 2.1,
+ "key": "16a5ad1f5ebd85a730424e4e71123cd30aa9fcaa0793488db393531acf0db3c8",
+ "name": "classify:021490IPE061220220104490111-37-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi aprovado, dentre outras matérias, a alteração do percentual do lucro líquido... passando de 50% para 25%",
+    "type": "dividend_policy"
+   }
+  ]
+ }
+}

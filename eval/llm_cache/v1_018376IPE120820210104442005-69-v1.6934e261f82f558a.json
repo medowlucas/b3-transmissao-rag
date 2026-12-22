@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.68,
+ "key": "6934e261f82f558a505a27e4757be1496b3271f86b960fcd9e83fe8a961adf23",
+ "name": "v1:018376IPE120820210104442005-69-v1",
+ "response": {
+  "data_evento": "2021-08-11",
+  "indexador": null,
+  "resumo": "Contrato de Compra e Venda de Ações entre o Ministério da Fazenda e Crédito Público da República da Colômbia (Vendedor) e Ecopetrol S.A. (Compradora), envolvendo a venda das ações detidas pelo Vendedor na ISA e suas subsidiárias.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "outro",
+  "valor_brl": null
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.61,
+ "key": "239491fed38cab2d24ffe9f1981596b991745b7f6dccf07d77cfdacd26240f58",
+ "name": "v1:021490IPE250620210104437210-76-v1",
+ "response": {
+  "data_evento": "2021-06-26",
+  "indexador": null,
+  "resumo": "A Sociedade La Virgen S.A.C., controlada pela Alupar Investimento S.A., obteve autorização para iniciar a operação comercial da unidade geradora 1 (UG1) da UHE La Virgen, com capacidade de 31,23 MW.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "outro",
+  "valor_brl": null
+ }
+}

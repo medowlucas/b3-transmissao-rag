@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 24.81,
+ "key": "2cd32999839e246dfeac2f70b89a52dd6b7ef17954f95e57490df23b5edffc56",
+ "name": "classify:021490IPE111220240104563712-03-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ALUPAR INVESTIMENTO S.A. (“Companhia”), companhia aberta, registrada na Comissão de Valores Mobiliários (“CVM”) sob o nº 2149-0, em atendimento ao disposto na Resolução da CVM nº 44, de 23 de agosto de 2021, na Resolução da CVM nº 80, de 29 de março de 2024 (“Resolução CVM 80”) e na Lei nº 6.404, de 15 de dezembro de 1976, vem informar aos seus acionistas e público em geral que seu Conselho de",
+    "type": "buyback"
+   }
+  ]
+ }
+}

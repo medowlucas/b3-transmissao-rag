@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 8.71,
+ "key": "63dd69d7772b4ec440ee3add0c0f4236bdbe1076c49a681ae76b5b6a6dd39b2e",
+ "name": "classify:021490IPE220920200104409612-08-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "autorizando, a partir de 15 de setembro de 2020, o início da operação comercial do Reforço das Instalações da Subestação Verona",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

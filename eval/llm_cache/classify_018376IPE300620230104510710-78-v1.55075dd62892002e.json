@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.19,
+ "key": "55075dd62892002ea495ee320ef39b7338915f40e6252590352197766d9c093f",
+ "name": "classify:018376IPE300620230104510710-78-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "ISA CTEEP SAGRA-SE VENCEDORA DE 2 LOTES NO LEILÃO 01/2023 QUE ADICIONARÃO RAP DE R$ 226 MILHÕES COM CAPEX ANEEL DE R$ 2,4 BILHÕES",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

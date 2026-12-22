@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.75,
+ "key": "f932d51fec750e6d4d4ed5fefb0357b3799e2c28b07222d1e3774c927fb79cf7",
+ "name": "classify:020257IPE300620220104474211-41-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Transmissora Aliança de Energia Elétrica S.A. (B3: TAEE3, TAEE4 e TAEE11) (“Taesa” ou “Companhia”) comunica aos seus acionistas, ao mercado em geral e demais interessados que se sagrou vencedora na disputa pelo lote 10 referente ao Leilão de Transmissão nº 01/2022 promovido nesta data pela Agência Nacional de Energia Elétrica (“ANEEL”):",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

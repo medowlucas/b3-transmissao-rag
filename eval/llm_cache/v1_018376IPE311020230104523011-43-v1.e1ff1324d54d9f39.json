@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.14,
+ "key": "e1ff1324d54d9f391d3c5879fc1f9ca020e62146f5432cfa1f474955dc12c84d",
+ "name": "v1:018376IPE311020230104523011-43-v1",
+ "response": {
+  "data_evento": "2023-10-31",
+  "indexador": null,
+  "resumo": "Eletrobras (Acionista Vendedor) informa a possibilidade de realizar uma oferta pública subsequente de distribuição secundária de ações preferenciais da CTEEP, sujeita a condições do mercado e aprovações necessárias.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "oferta_acoes",
+  "valor_brl": null
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 0.73,
+ "key": "ae99d121910a9b5b4969a6740445f01dec5be7d4f3970ad4230fae7895c463ea",
+ "name": "details:021490IPE250620210104437210-76-v1:1",
+ "response": {
+  "event_date": "2021-06-26",
+  "summary": "Início da operação comercial da unidade geradora 1 (UG1) da UHE La Virgen",
+  "type": "operation_start"
+ }
+}

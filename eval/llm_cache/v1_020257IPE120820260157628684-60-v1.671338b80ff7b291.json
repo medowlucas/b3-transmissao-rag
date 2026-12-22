@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 21.82,
+ "key": "671338b80ff7b291d38bc45074b5c21e0a6385a7d5ccd9ecd94f4e480ae33251",
+ "name": "v1:020257IPE120820260157628684-60-v1",
+ "response": {
+  "data_evento": "2026-08-12",
+  "indexador": "CDI",
+  "resumo": "Conclusão da operação de aquisição das Sociedades Alvo (EGO I, EPA I, EPA II, ETT e ETT II) pela Transmissora Aliança de Energia Elétrica S.A.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "outro",
+  "valor_brl": 1638001772.48
+ }
+}

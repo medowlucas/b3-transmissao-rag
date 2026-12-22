@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.55,
+ "key": "a08e0d8b29066d0fe9d29c81295dd30e87592456f2e21df10d1f96449445971b",
+ "name": "v1:018376IPE171220200104418210-98-v1",
+ "response": {
+  "data_evento": "2020-12-17",
+  "indexador": null,
+  "resumo": "ISA CTEEP venceu o lote 7 do Leilão de Transmissão nº 01/2020 promovido pela ANEEL, com investimento previsto de R$ 1.141 milhões e RAP de R$ 68 milhões.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "leilao_ganho",
+  "valor_brl": null
+ }
+}

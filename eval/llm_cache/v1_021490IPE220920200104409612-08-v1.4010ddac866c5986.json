@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.34,
+ "key": "4010ddac866c5986655b16eeca97f627e65be1e5a7030361ebf70cd23844a595",
+ "name": "v1:021490IPE220920200104409612-08-v1",
+ "response": {
+  "data_evento": "2020-09-15",
+  "indexador": null,
+  "resumo": "Autorização do início da operação comercial do Reforço das Instalações da Subestação Verona pela ANEEL e ONS.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "licenca",
+  "valor_brl": null
+ }
+}

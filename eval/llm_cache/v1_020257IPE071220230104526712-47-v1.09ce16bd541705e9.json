@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.9,
+ "key": "09ce16bd541705e95f24d665d2214d68df84521e32a179b9640b62cf20f3e5ef",
+ "name": "v1:020257IPE071220230104526712-47-v1",
+ "response": {
+  "data_evento": "2023-12-29",
+  "indexador": null,
+  "resumo": "Incorporação das controladas ATE III Transmissora de Energia S.A., Sant’Ana Transmissora de Energia Elétrica S.A. e Saíra Transmissora de Energia Elétrica S.A.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "reorganizacao",
+  "valor_brl": null
+ }
+}

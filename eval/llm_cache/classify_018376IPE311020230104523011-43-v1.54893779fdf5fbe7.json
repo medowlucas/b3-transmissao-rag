@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.6,
+ "key": "54893779fdf5fbe7f359d6d47a83fca8a94fa83485463d51b26044db9890872c",
+ "name": "classify:018376IPE311020230104523011-43-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "\"Acionista Vendedor engajou o Citigroup Global Markets Brasil, Corretora de Câmbio, Títulos e Valores Mobiliários S.A., o Banco Itaú BBA S.A., o Banco Safra S.A. e a XP Investimentos Corretora de Câmbio, Títulos e Valores Mobiliários S.A. para atuar na qualidade de coordenadores na estruturação da Potencial Oferta.\"",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

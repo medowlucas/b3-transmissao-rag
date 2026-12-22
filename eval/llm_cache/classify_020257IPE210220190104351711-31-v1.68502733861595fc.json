@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 3.7,
+ "key": "68502733861595fc52358270781ef3d21bcc8ec1836060f2852160376cccbffa",
+ "name": "classify:020257IPE210220190104351711-31-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Transmissora Aliança de Energia Elétrica S.A. (“Taesa” ou “Companhia”) comunica seus acionistas, ao mercado em geral e demais interessados que foi concluída a captação de recursos de longo prazo de sua subsidiária Janaúba Transmissora de Energia Elétrica S.A.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

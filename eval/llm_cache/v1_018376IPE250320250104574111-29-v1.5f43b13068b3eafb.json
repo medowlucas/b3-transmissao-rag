@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 19.13,
+ "key": "5f43b13068b3eafb4f4a364ff80e5a2a122111345b4007055c69713dfd60d203",
+ "name": "v1:018376IPE250320250104574111-29-v1",
+ "response": {
+  "data_evento": "2025-03-24",
+  "indexador": null,
+  "resumo": "Conclusão do Procedimento de Bookbuilding da Oferta Pública de Distribuição da 18ª Emissão de Debêntures Simples, Não Conversíveis em Ações, da Espécie Quirografária, em 2 Séries, no montante total de R$ 1.400.000.000,00.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": 7.4118,
+  "tipo": "oferta_acoes",
+  "valor_brl": 1400000000.0
+ }
+}

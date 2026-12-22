@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.15,
+ "key": "dbdd9289a93148901b9c137af61653935379414e3d35870aa042d7939d91ae1d",
+ "name": "classify:020257IPE300620220104474211-41-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "se sagrou vencedora na disputa pelo lote 10 referente ao Leilão de Transmissão nº 01/2022 promovido nesta data pela Agência Nacional de Energia Elétrica (“ANEEL”)",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

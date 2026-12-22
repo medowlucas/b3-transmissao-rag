@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.31,
+ "key": "008294f9bddd666db101c661a120a610de2c7ca054aee7cdd0e9f7ce66fb8467",
+ "name": "classify:020257IPE260320210104428111-56-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "\"este acionista está avaliando estruturas para o desinvestimento da sua participação no capital social da Taesa\"",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

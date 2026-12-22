@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 2.12,
+ "key": "90e2f78c1eb2a4dd6b95e76959e9c7b6244dd83fddae8035379879722774d3ae",
+ "name": "classify:020257IPE120820260157628684-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a operação de aquisição, pela Companhia, da totalidade das ações de emissão da Energisa Goiás Transmissora de Energia I S.A. (“EGO I”), da Energisa Pará Transmissora de Energia I S.A. (“EPA I”), da Energisa Pará Transmissora de Energia II S.A. (“EPA II”), da Energisa Tocantns Transmissora de Energia S.A. (“ETT”) e da Energisa Tocantns Transmissora de Energia II S.A. (“ETT II”",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

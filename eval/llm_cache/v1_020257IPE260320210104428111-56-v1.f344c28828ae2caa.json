@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.99,
+ "key": "f344c28828ae2caa8cbbce181dacef472ecd55d7fbaf6dd09a587e28fbe2561b",
+ "name": "v1:020257IPE260320210104428111-56-v1",
+ "response": {
+  "data_evento": "2021-03-26",
+  "indexador": null,
+  "resumo": "A CEMIG está avaliando estruturas para o desinvestimento da sua participação no capital social da Taesa.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "reorganizacao",
+  "valor_brl": null
+ }
+}

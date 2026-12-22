@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 29.2,
+ "key": "e332eb64c21698c14550a43206865c19025284f574ba0d5299f432ba7ceb2cd3",
+ "name": "v1:018376IPE290120260183420948-32-v1",
+ "response": {
+  "data_evento": "2026-01-28",
+  "indexador": null,
+  "resumo": "Oferta Pública de Distribuição da 21ª Emissão de Debêntures Simples, Não Conversíveis em Ações, da Espécie Quirografária, em até 3 Séries, com Valor Total Inicial de R$3.785.000.000,00 e possibilidade de exercício de lote adicional.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "oferta_acoes",
+  "valor_brl": 3785000000.0
+ }
+}

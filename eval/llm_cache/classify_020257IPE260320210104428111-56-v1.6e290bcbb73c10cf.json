@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.49,
+ "key": "6e290bcbb73c10cfd60577e949f820deb0fa5baf965e77f3cee547deb3dfbd20",
+ "name": "classify:020257IPE260320210104428111-56-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi informada pelo seu acionista controlador Companhia Energética de Minas Gerais – CEMIG que este acionista está avaliando estruturas para o desinvestimento da sua participação no capital social da Taesa",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

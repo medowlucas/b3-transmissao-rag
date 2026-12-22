@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.37,
+ "key": "e09b584a5db2afad70553dca4e09825772129306d4ac7f5d31771502b648ef5d",
+ "name": "classify:021490IPE160420250140493611-62-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "emissão de 38.033.869 (trinta e oito milhões, trinta e três mil, oitocentas e sessenta e nove) novas ações, todas escriturais e sem valor nominal",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

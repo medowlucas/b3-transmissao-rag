@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 1.54,
+ "key": "3e32e646d6c075052011b8cec21163dcd0b7a6cae0911c59874b37608a14ba06",
+ "name": "details:021490IPE111220240104563712-03-v1:0",
+ "response": {
+  "event_date": "2024-12-11",
+  "summary": "Programa de recompra de certificados de depósitos de ações (Units) representativos cada um de 1 ação ordinária e 2 ações preferenciais da Companhia, com limite máximo de aquisição de até 3.720.536 Units (equivalente a 3.720.536 ações ordinárias e 7.441.072 ações preferenciais).",
+  "type": "buyback"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.91,
+ "key": "3b9dabf4908205029eed692b998fb2e0a0c971c03d0bd14eebee58a1efe43123",
+ "name": "v1:020257IPE171020250196624799-03-v1",
+ "response": {
+  "data_evento": "2025-10-27",
+  "indexador": null,
+  "resumo": "Oferta de Aquisição Facultativa de Debêntures da Primeira Série da 10ª Emissão, com prazo final de manifestação em 27/10/2025 e liquidação até 30/10/2025.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "oferta_acoes",
+  "valor_brl": null
+ }
+}

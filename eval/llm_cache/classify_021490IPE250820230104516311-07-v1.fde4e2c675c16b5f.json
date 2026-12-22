@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.98,
+ "key": "fde4e2c675c16b5fe0eccbc8c0604625499c6626b8d691b5a01901c3ea90ca71",
+ "name": "classify:021490IPE250820230104516311-07-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Alupar Peru S.A.C, sagrou-se vencedora do Grupo 02 do Concurso público Internacional para Outorgar Projetos em Concessão realizado no Peru.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

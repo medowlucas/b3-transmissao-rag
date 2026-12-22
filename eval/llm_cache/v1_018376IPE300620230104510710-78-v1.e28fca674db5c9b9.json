@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.75,
+ "key": "e28fca674db5c9b990786816c4216c2867a154ebb94b610166b88b72a711e130",
+ "name": "v1:018376IPE300620230104510710-78-v1",
+ "response": {
+  "data_evento": "2023-06-30",
+  "indexador": null,
+  "resumo": "Vencedora de 2 lotes no Leilão 01/2023 promovido pela ANEEL",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "leilao_ganho",
+  "valor_brl": null
+ }
+}

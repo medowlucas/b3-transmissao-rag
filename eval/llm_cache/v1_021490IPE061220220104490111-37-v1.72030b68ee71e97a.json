@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.71,
+ "key": "72030b68ee71e97a53c9876826c40d09dd646b3a65e9441fa2edf529214e1791",
+ "name": "v1:021490IPE061220220104490111-37-v1",
+ "response": {
+  "data_evento": "2022-12-06",
+  "indexador": null,
+  "resumo": "Aprovado pela Assembleia Geral Extraordinária a alteração do percentual de distribuição de dividendos obrigatórios, passando de 50% para 25% do lucro líquido.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "mudanca_gestao",
+  "valor_brl": null
+ }
+}

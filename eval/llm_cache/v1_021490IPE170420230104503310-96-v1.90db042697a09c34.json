@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.89,
+ "key": "90db042697a09c34449f590ae45451f4ecc0f370433670f12bb37dce17e99dac",
+ "name": "v1:021490IPE170420230104503310-96-v1",
+ "response": {
+  "data_evento": "2023-04-17",
+  "indexador": null,
+  "resumo": "Aprovado aumento de capital social em R$328.787.609,00 mediante capitalização da Reserva de Investimentos e emissão de 35.164.450 ações (23.878.239 ordinárias e 11.286.211 preferenciais) para acionistas e detentores de Units na proporção de 4%.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "reorganizacao",
+  "valor_brl": 328787609.0
+ }
+}

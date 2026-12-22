@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.11,
+ "key": "aebd1066343bcb8f53015e831dc4268aaaf1c9493f1073566ea96f09a533eb50",
+ "name": "classify:021490IPE111220240104563712-03-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o programa de recompra de certificados de depósitos de ações, representativos cada um de 1 (uma) ação ordinária e 2 (duas) ações preferenciais de emissão da Companhia (“Units”)",
+    "type": "buyback"
+   }
+  ]
+ }
+}

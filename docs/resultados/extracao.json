@@ -1,0 +1,120 @@
+{
+  "n_docs": 40,
+  "reviewed": true,
+  "comparison": {
+    "metric": "field_accuracy_difference",
+    "value": 0.3724846894138233,
+    "ci_low": 0.16617325610471564,
+    "ci_high": 0.6050059375211456
+  },
+  "runs": {
+    "qwen3-14b · v1": {
+      "summary": {
+        "type_accuracy": {
+          "metric": "type_accuracy",
+          "value": 0.425,
+          "ci_low": 0.275,
+          "ci_high": 0.575
+        },
+        "field_accuracy": {
+          "metric": "field_accuracy",
+          "value": 0.19444444444444445,
+          "ci_low": 0.08213698630136985,
+          "ci_high": 0.3333333333333333
+        },
+        "invented_field_rate": {
+          "metric": "invented_field_rate",
+          "value": 0.6666666666666666,
+          "ci_low": 0.525402889691581,
+          "ci_high": 0.8537456445993027
+        },
+        "event_recall": {
+          "metric": "event_recall",
+          "value": 0.4594594594594595,
+          "ci_low": 0.3,
+          "ci_high": 0.6111111111111112
+        },
+        "event_precision": {
+          "metric": "event_precision",
+          "value": 0.425,
+          "ci_low": 0.275,
+          "ci_high": 0.575
+        }
+      },
+      "latency_s": 18.21875,
+      "failures": []
+    },
+    "qwen3-14b · v2": {
+      "summary": {
+        "type_accuracy": {
+          "metric": "type_accuracy",
+          "value": 0.8,
+          "ci_low": 0.65,
+          "ci_high": 0.925
+        },
+        "field_accuracy": {
+          "metric": "field_accuracy",
+          "value": 0.5669291338582677,
+          "ci_low": 0.3855088776157261,
+          "ci_high": 0.7971177332681972
+        },
+        "invented_field_rate": {
+          "metric": "invented_field_rate",
+          "value": 0.3790322580645161,
+          "ci_low": 0.21645881831282565,
+          "ci_high": 0.5454545454545454
+        },
+        "event_recall": {
+          "metric": "event_recall",
+          "value": 0.918918918918919,
+          "ci_low": 0.8285714285714286,
+          "ci_high": 1.0
+        },
+        "event_precision": {
+          "metric": "event_precision",
+          "value": 0.68,
+          "ci_low": 0.5254237288135594,
+          "ci_high": 0.8571428571428571
+        }
+      },
+      "latency_s": 44.85550000000004,
+      "failures": []
+    },
+    "openai/gpt-oss-20b · v2": {
+      "summary": {
+        "type_accuracy": {
+          "metric": "type_accuracy",
+          "value": 0.775,
+          "ci_low": 0.625,
+          "ci_high": 0.9
+        },
+        "field_accuracy": {
+          "metric": "field_accuracy",
+          "value": 0.36428571428571427,
+          "ci_low": 0.2185406352472192,
+          "ci_high": 0.5933021112102285
+        },
+        "invented_field_rate": {
+          "metric": "invented_field_rate",
+          "value": 0.5210084033613446,
+          "ci_low": 0.32098183088749127,
+          "ci_high": 0.6782686335403726
+        },
+        "event_recall": {
+          "metric": "event_recall",
+          "value": 0.8108108108108109,
+          "ci_low": 0.6842105263157895,
+          "ci_high": 0.9210526315789473
+        },
+        "event_precision": {
+          "metric": "event_precision",
+          "value": 0.7317073170731707,
+          "ci_low": 0.5832954545454546,
+          "ci_high": 0.8947368421052632
+        }
+      },
+      "latency_s": 4.0302500000000006,
+      "failures": []
+    }
+  }
+}

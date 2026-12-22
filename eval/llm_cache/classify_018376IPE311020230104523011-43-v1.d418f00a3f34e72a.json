@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 21.17,
+ "key": "d418f00a3f34e72ae9d939b4d02d1badf506b758574e1af88d479c059bf0128e",
+ "name": "classify:018376IPE311020230104523011-43-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a Centrais Elétricas Brasileiras S/A – Eletrobras (“Acionista Vendedor”), possui a intenção de realizar uma oferta pública subsequente de distribuição secundária de ações preferenciais de emissão da Companhia de sua titularidade (“Potencial Oferta”).",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

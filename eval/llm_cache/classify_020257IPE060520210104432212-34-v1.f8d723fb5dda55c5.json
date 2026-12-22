@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.84,
+ "key": "f8d723fb5dda55c5895189ca3100c9242cf1caa6a2257b39f1ed6fc7d8d70c63",
+ "name": "classify:020257IPE060520210104432212-34-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a Operação será realizada por meio de leilão especial a ser realizado no recinto e conforme as regras da B3 (“Leilão”), de forma a permitir que a alienação seja realizada por meio de processo competitivo",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

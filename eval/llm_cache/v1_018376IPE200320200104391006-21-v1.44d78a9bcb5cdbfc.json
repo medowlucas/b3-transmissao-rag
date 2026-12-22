@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 8.98,
+ "key": "44d78a9bcb5cdbfc80f0c2ed5cb78e22557d714173f0d68b9385e39686a83fb5",
+ "name": "v1:018376IPE200320200104391006-21-v1",
+ "response": {
+  "data_evento": "2020-04-16",
+  "indexador": null,
+  "resumo": "Avaliação da melhor opção para a realização da Assembleia Geral",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "reorganizacao",
+  "valor_brl": null
+ }
+}

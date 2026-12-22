@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 10.71,
+ "key": "14b3a16beb0e77fd642d298dcc418503dbbadb7a5efb6e3f9b0c167387ce11b8",
+ "name": "details:021490IPE220920200104409612-08-v1:0",
+ "response": {
+  "event_date": "2020-09-15",
+  "summary": "Início da operação comercial do Reforço das Instalações da Subestação Verona autorizado pelo Termo de Liberação Definitivo – TLD, conforme Resolução Autorizativa ANEEL nº 7.545/2019 e Comunicado ao Mercado publicado em 05 de fevereiro de 2019.",
+  "type": "operation_start"
+ }
+}

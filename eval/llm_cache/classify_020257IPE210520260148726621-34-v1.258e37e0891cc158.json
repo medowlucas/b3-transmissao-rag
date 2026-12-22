@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 4.18,
+ "key": "258e37e0891cc1580b763d89249a320f236705883eea5039be45dc361cc78a33",
+ "name": "classify:020257IPE210520260148726621-34-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "celebrou o Contrato de Compra e Venda de Ações e Outras Avenças (“Contrato”) com a Energisa Transmissão de Energia S.A. e a Energisa S.A. (conjuntamente, as “Vendedoras” ou “Energisa”), para aquisição de 100% do capital social das seguintes sociedades:",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

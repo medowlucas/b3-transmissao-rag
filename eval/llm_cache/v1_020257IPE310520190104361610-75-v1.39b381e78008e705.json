@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 26.05,
+ "key": "39b381e78008e7050931d9649b3c4f70115fffcdff758bfcbf054a195f10326f",
+ "name": "v1:020257IPE310520190104361610-75-v1",
+ "response": {
+  "data_evento": "2019-05-31",
+  "indexador": null,
+  "resumo": "Aquisição de participações em empresas de transmissão de energia elétrica.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "recompra",
+  "valor_brl": null
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 1.94,
+ "key": "5c5c029e0d35e1533b3c74f94790678965625b1593efee682b57e9a245ff217d",
+ "name": "classify:021490IPE250620210104437210-76-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "\"obteve autorização para iniciar, a partir de 26 de junho de 2021, a operação comercial da unidade geradora 1 (\"UG1\") da UHE La Virgen\"",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "\"iniciar, a partir de 26 de junho de 2021, a operação comercial da unidade geradora 1 (\"UG1\") da UHE La Virgen\"",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

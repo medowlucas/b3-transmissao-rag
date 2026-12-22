@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.54,
+ "key": "fe985b2d13eae9d324bd868bae4af3e8b72342c68f7d1b6addff6d61dc2068e6",
+ "name": "classify:018376IPE171220200104418210-98-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "\"é vencedora do lote 7 do Leilão de Transmissão nº 01/2020\"",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.52,
+ "key": "69c5c530f13e6691a651538d9b984ef57372504ea55a777cb6182be970f1c4ad",
+ "name": "classify:020257IPE060520210104432212-34-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "\"Em continuidade ao processo de avaliação de estruturas para o desinvestimento da totalidade da participação acionária da CEMIG na Taesa… a Operação, quando concluída, resultará na alienação da totalidade das ações de propriedade da CEMIG no capital social da Taesa\"",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.43,
+ "key": "2f8035698908c9aeeccdd82795a5431137f34d867efe274bab68d13cd4e731f9",
+ "name": "v1:021490IPE160420250140493611-62-v1",
+ "response": {
+  "data_evento": "2025-04-16",
+  "indexador": null,
+  "resumo": "Aprovado aumento de capital social no valor de R$349.531.256,11 mediante capitalização da Reserva de Investimentos, com emissão de 38.033.869 ações (25.826.703 ordinárias e 12.207.166 preferenciais) bonificadas aos acionistas em 4% da proporção das ações detidas.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "reorganizacao",
+  "valor_brl": 349531256.11
+ }
+}

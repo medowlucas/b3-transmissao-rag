@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.94,
+ "key": "015304f824bad0e73b1b67fab252fd454fe9fd83649576c1966052a9112cdce2",
+ "name": "v1:020257IPE300620220104474211-41-v1",
+ "response": {
+  "data_evento": "2022-06-30",
+  "indexador": null,
+  "resumo": "Vitória no Leilão de Transmissão nº 01/2022 - Lote 10",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "leilao_ganho",
+  "valor_brl": 18787000.0
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.15,
+ "key": "62279c70fbd81b1756c79dddfc949a409d3f750cb0adcfc459cc59ec48ae3c83",
+ "name": "classify:018376IPE160520240104542811-78-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "\"emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em série única\"",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

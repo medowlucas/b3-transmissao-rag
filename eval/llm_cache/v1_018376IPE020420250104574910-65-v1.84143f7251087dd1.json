@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.99,
+ "key": "84143f7251087dd1342b534854181d4bfadb6575b49fc4b01b688e8f2338f89b",
+ "name": "v1:018376IPE020420250104574910-65-v1",
+ "response": {
+  "data_evento": "2025-04-03T19:00:00-03:00",
+  "indexador": null,
+  "resumo": "Participação de executivos da ISA ENERGIA BRASIL em evento on-line ('live') promovido pela Genial Investimentos no seu canal do Youtube.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "provento",
+  "valor_brl": null
+ }
+}

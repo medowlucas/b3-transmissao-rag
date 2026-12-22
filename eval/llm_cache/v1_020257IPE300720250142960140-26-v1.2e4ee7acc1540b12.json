@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 19.73,
+ "key": "2e4ee7acc1540b12fb864e2726792678176738db0b29bd2d225b0097f32ec68b",
+ "name": "v1:020257IPE300720250142960140-26-v1",
+ "response": {
+  "data_evento": "15 de julho de 2025",
+  "indexador": "IPCA",
+  "resumo": "Emissão da 18ª emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em duas séries, no valor total de R$ 800.000.000,00.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "emissao_divida",
+  "valor_brl": 800000000.0
+ }
+}

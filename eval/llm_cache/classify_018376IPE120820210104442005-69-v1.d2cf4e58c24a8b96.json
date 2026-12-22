@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.62,
+ "key": "d2cf4e58c24a8b96eaf00b0eef435c3d5186cdd9000a8bb9a12a1e848844c787",
+ "name": "classify:018376IPE120820210104442005-69-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "\"Em 11 de agosto de 2021, foi celebrado Contrato de Compra e Venda de Ações e Outras Avenças… compreendendo a venda da totalidade das ações detidas pelo Vendedor na ISA\"",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 1.31,
+ "key": "bd82c797907089a166154babf6154e0305bef71e41cc100996e1d62cccbbb7f5",
+ "name": "details:021490IPE061220220104490111-37-v1:0",
+ "response": {
+  "event_date": "2022-12-06",
+  "summary": "Alteração do percentual do lucro líquido a ser distribuído como dividendo obrigatório, passando de 50% para 25%.",
+  "type": "dividend_policy"
+ }
+}

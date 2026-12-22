@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.18,
+ "key": "4b5ef57d8f484fa77e050cf73cda17bf54733e595966aa63379c78102a258b32",
+ "name": "v1:020257IPE210520260148726621-34-v1",
+ "response": {
+  "data_evento": "2026-05-21",
+  "indexador": null,
+  "resumo": "Aquisição de 100% do capital social das sociedades Energisa Goiás Transmissora de Energia I S.A., Energisa Pará Transmissora de Energia I S.A., Energisa Pará Transmissora de Energia II S.A., Energisa Tocantins Transmissora de Energia S.A. e Energisa Tocantins Transmissora de Energia II S.A.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "outro",
+  "valor_brl": null
+ }
+}

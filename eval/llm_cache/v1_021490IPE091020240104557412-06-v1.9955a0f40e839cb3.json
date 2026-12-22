@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.79,
+ "key": "9955a0f40e839cb3f59f98811823a37dc4d5766794702fc65f77857b0130d2d9",
+ "name": "v1:021490IPE091020240104557412-06-v1",
+ "response": {
+  "data_evento": "2024-10-09",
+  "indexador": null,
+  "resumo": "O Conselho de Administração da Alupar Investimento S.A. recebeu a renúncia do Sr. José Luiz de Godoy Pereira e elegeu o Sr. Luiz Eduardo Muniz Coimbra para o cargo de Diretor de Relações com Investidores.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "mudanca_gestao",
+  "valor_brl": null
+ }
+}

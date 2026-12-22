@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.66,
+ "key": "45847a41d8063e88fe79b2fbf12b4d86a48fe993dcc1686a8c5919c4a6b21331",
+ "name": "classify:018376IPE160520240104542811-78-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "CTEEP – Companhia de Transmissão de Energia Elétrica Paulista... aprovou a realização da 16ª (décima sexta) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em série única, da Companhia (“Emissão” e “Debêntures”, respectivamente).",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

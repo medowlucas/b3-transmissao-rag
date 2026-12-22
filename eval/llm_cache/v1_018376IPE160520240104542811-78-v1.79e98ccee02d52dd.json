@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.41,
+ "key": "79e98ccee02d52ddfde07230c17396b27e98555639fd73c0106f0de755e09295",
+ "name": "v1:018376IPE160520240104542811-78-v1",
+ "response": {
+  "data_evento": "2024-05-15",
+  "indexador": null,
+  "resumo": "Aprovada a 16ª emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, no valor total de R$ 1.000.000.000,00 (um bilhão de reais), com prazo de vencimento de 7 anos.",
+  "spread_aa_pct": 0.8,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "emissao_divida",
+  "valor_brl": 1000000000.0
+ }
+}

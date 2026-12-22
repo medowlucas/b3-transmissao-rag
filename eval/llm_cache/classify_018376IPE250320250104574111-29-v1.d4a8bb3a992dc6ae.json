@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 2.17,
+ "key": "d4a8bb3a992dc6ae0971f6a87cd86fe6f7368e0b1d67d4615aee218ac6bc8d93",
+ "name": "classify:018376IPE250320250104574111-29-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "\"Oferta Pública de Distribuição da 18ª (DÉCIMA OITAVA) Emissão de Debêntures Simples, Não Conversíveis em Ações\"",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

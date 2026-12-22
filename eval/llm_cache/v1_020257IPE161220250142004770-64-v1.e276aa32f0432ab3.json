@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 29.73,
+ "key": "e276aa32f0432ab389d0f58d278807297cffd27d8386fe17a153f02d0627fdb2",
+ "name": "v1:020257IPE161220250142004770-64-v1",
+ "response": {
+  "data_evento": "2025-12-15",
+  "indexador": "IPCA",
+  "resumo": "Oferta pública de distribuição da 20ª emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, no montante total de R$ 600.000.000,00 (seiscentos milhões de reais), com remuneração prefixada de 6,4712% ao ano.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": 6.4712,
+  "tipo": "emissao_divida",
+  "valor_brl": 600000000.0
+ }
+}

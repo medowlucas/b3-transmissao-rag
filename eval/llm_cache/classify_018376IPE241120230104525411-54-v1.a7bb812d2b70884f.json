@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 23.38,
+ "key": "a7bb812d2b70884fd32437958a2c41b077096ae50689c7c3c822661b325c3650",
+ "name": "classify:018376IPE241120230104525411-54-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "resgate antecipado facultativo total das notas promissórias comerciais de sua 8ª (oitava) emissão",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 2,
+    "quote": "realizou, na data de hoje, o resgate antecipado facultativo total das notas promissórias comerciais de sua 8ª (oitava) emissão",
+    "type": "other"
+   }
+  ]
+ }
+}

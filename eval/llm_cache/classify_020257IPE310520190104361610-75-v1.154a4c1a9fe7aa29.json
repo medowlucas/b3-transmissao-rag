@@ -1,0 +1,29 @@
+{
+ "elapsed_s": 3.27,
+ "key": "154a4c1a9fe7aa29bb38121a53c94e4780bbcfc91d74871c4de1d98558286919",
+ "name": "classify:020257IPE310520190104361610-75-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "\"a aquisição de 49,7115% das ações da Brasnorte Transmissora de Energia S.A.\"",
+    "type": "reorganization"
+   },
+   {
+    "page": 1,
+    "quote": "\"a aquisição de 24,50% das ações da Companhia Transirapé de Transmissão\"",
+    "type": "reorganization"
+   },
+   {
+    "page": 1,
+    "quote": "\"de 24,00% das ações da Companhia Transleste de Transmissão\"",
+    "type": "reorganization"
+   },
+   {
+    "page": 1,
+    "quote": "\"de 25,00% das ações da Companhia Transudeste de Transmissão\"",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

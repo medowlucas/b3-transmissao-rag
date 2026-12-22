@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 21.92,
+ "key": "b6a019910a6203a1e63ce2eb456b1f9a99cd482ef1963c1708355f90aa4ec276",
+ "name": "v1:021490IPE151020190104375310-90-v1",
+ "response": {
+  "data_evento": "2019-10-15",
+  "indexador": null,
+  "resumo": "Aprovada a 7ª emissão de debêntures simples, não conversíveis em ações, em até duas séries (prazo de vencimento de 6 e 8 anos), totalizando R$800.000.000,00.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "emissao_divida",
+  "valor_brl": 800000000.0
+ }
+}

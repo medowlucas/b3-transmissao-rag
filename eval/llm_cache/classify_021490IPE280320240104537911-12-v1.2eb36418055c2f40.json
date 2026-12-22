@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.79,
+ "key": "2eb36418055c2f40b93f72f2ca73c1a3e5fd7916ece822368da7bd5fa0d224f2",
+ "name": "classify:021490IPE280320240104537911-12-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ALUPAR INVESTIMENTO S.A. [...] vencedora do Lote 15 do Leilão 01/2024 - ANEEL, através do consórcio OLYMPUS XVII.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

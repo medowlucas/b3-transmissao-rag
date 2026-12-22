@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.79,
+ "key": "18206fbf266095e4007b2c2dd4c397bacea8b38e4dad20062acd4c0a7c92f037",
+ "name": "v1:021490IPE300720210104440712-56-v1",
+ "response": {
+  "data_evento": "2021-07-31",
+  "indexador": null,
+  "resumo": "Autorização para iniciar operação comercial da unidade geradora 3 (UG3) da UHE La Virgen, com capacidade de 31,28 MW.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "licenca",
+  "valor_brl": null
+ }
+}

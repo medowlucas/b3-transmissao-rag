@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.91,
+ "key": "440ddcdf1bbc777e173c59a84420e1f053b7887bf72883bf84ab3fb75448a2a5",
+ "name": "v1:018376IPE241120230104525411-54-v1",
+ "response": {
+  "data_evento": "2023-11-24",
+  "indexador": null,
+  "resumo": "Resgate Antecipado Facultativo das Notas Promissórias da 8ª emissão",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "emissao_divida",
+  "valor_brl": 1615411492.0
+ }
+}

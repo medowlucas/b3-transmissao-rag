@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.08,
+ "key": "337abf28943fd91384a12e9e5bfa3a434292a1a1f4c8ae25e52a402b1cfe060a",
+ "name": "classify:021490IPE280320240104537911-12-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "sagrou-se vencedora do Lote 15 do Leilão 01/2024 - ANEEL, através do consórcio OLYMPUS XVII.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

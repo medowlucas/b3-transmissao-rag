@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 23.45,
+ "key": "b589c419ccfe02b33c6682e8acde21e0021156568c4457e20fd72485eb3d5aae",
+ "name": "v1:021490IPE111220240104563712-03-v1",
+ "response": {
+  "data_evento": "2024-12-11",
+  "indexador": null,
+  "resumo": "Aprovação do Programa de Recompra de Units (certificados de depósitos de ações) representativos de ações ordinárias e preferenciais da Companhia.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "recompra",
+  "valor_brl": null
+ }
+}

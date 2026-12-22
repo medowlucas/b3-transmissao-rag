@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.34,
+ "key": "4dfdc2193aa850e99c55955d2e92baf33ce8b32880655ead710d9ef19918456d",
+ "name": "classify:020257IPE080720260149553336-71-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "\"foi concluída a captação de recursos de longo prazo da Companhia por meio da 22ª (vigésima segunda) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em série única…\"",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

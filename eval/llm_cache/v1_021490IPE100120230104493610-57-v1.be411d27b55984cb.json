@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 22.34,
+ "key": "be411d27b55984cb3986256da6e64540181718ff6cdfd765368637fcce80fcfc",
+ "name": "v1:021490IPE100120230104493610-57-v1",
+ "response": {
+  "data_evento": "12 de janeiro de 2023",
+  "indexador": null,
+  "resumo": "Pagamento de reembolso aos acionistas dissidentes que exerceram o direito de recesso em relação à alteração dos dividendos mínimos obrigatórios aprovada na Assembleia Geral Extraordinária de 6 de dezembro de 2022.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "recompra",
+  "valor_brl": 111.75
+ }
+}

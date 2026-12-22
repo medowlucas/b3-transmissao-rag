@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 21.65,
+ "key": "8499d21a48af30de207410fedd48c9328e56c848c54a6934f7ab72c5ab0eb5bc",
+ "name": "v1:020257IPE030120190104346810-87-v1",
+ "response": {
+  "data_evento": "2019-01-03",
+  "indexador": null,
+  "resumo": "Aprovada a aquisição de 100% das ações da São João Transmissora de Energia S.A. e da São Pedro Transmissora de Energia S.A., além de 51% das ações da Triangulo Mineiro Transmissora de Energia S.A. e da Vale do São Bartolomeu Transmissora de Energia S.A.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "outro",
+  "valor_brl": null
+ }
+}

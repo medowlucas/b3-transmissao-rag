@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.38,
+ "key": "37c3dfb4cec11d7211b79e5a8eef1b0635f5a4cf1048cd45fa40a2af8d3e251b",
+ "name": "classify:018376IPE021220260170242174-22-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "em 02 de dezembro de 2026, recebeu correspondência da SPX Gestão de Recursos Ltda informando o aumento da sua participação acionária em ações preferenciais de emissão da Companhia.",
+    "type": "other"
+   }
+  ]
+ }
+}

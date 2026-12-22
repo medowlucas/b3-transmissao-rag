@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.55,
+ "key": "d19eb10f929418e6225fd72c573796b5babed98bab00e740a62859692813b74e",
+ "name": "classify:021490IPE151020190104375310-90-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "em 15 de outubro de 2019, o Conselho de Administração da Companhia aprovou a realização da 7ª (sétima) emissão de debêntures simples, não conversíveis em ações, em até 2 (duas) séries, da espécie quirografária, da Companhia",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

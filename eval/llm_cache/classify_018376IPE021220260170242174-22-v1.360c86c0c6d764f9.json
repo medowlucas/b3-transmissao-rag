@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 21.89,
+ "key": "360c86c0c6d764f95eae5d4dbd9c012a0a69dcec2bb256480b508917bd7baeab",
+ "name": "classify:018376IPE021220260170242174-22-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "em 02 de dezembro de 2026, recebeu correspondência da SPX Gestão de Recursos Ltda informando o aumento da sua participação acionária em ações preferenciais de emissão da Companhia.",
+    "type": "other"
+   },
+   {
+    "page": 2,
+    "quote": "em negociações realizadas ao longo dos últimos dias, os Fundos realizaram operações que culminaram com o aumento de sua participação em ações preferenciais de emissão da Companhia (ISAE4), passando a deter, em conjunto, 36.580.090 ações preferenciais de emissão da Companhia, que representam aproximadamente 7,86% das ações preferencias de emissão da Companhia;",
+    "type": "other"
+   }
+  ]
+ }
+}

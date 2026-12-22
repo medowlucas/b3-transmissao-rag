@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 2.67,
+ "key": "a9d77c3c1e0317c075f2cdd9d526ce65523b1bf00d6e4bc22669bd35ff523f9a",
+ "name": "details:018376IPE171220200104418210-98-v1:0",
+ "response": {
+  "annual_revenue_brl": 68000000.0,
+  "auction": "Leilão de Transmissão nº 01/2020",
+  "capex_brl": 1141000000.0,
+  "discount_pct": null,
+  "lot": "7",
+  "type": "auction_won"
+ }
+}

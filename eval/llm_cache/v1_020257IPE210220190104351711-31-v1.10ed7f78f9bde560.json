@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.19,
+ "key": "10ed7f78f9bde560ea4dfb30079633f234d6a06f573c423761f0e593485f745f",
+ "name": "v1:020257IPE210220190104351711-31-v1",
+ "response": {
+  "data_evento": "15/01/2019",
+  "indexador": "IPCA",
+  "resumo": "Emissão de Debêntures Simples, Não Conversíveis em Ações, da Espécie Quirografária, com Garantia Adicional Fidejussória da Taesa, pela Janaúba Transmissora de Energia Elétrica S.A.",
+  "spread_aa_pct": 4.5,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "emissao_divida",
+  "valor_brl": 224000000.0
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 20.26,
+ "key": "4a2b9e8500af3ef8a030486efd2ebf4b797085b2cc641f3b99f49a140df5195c",
+ "name": "v1:020257IPE060520210104432212-34-v1",
+ "response": {
+  "data_evento": "2021-05-06",
+  "indexador": "CDI",
+  "resumo": "A CEMIG (Companhia Energética de Minas Gerais) iniciou o processo competitivo para a alienação da totalidade das ações que detém na Taesa, por meio de leilão especial na B3. O processo inclui a disponibilização de um VDR (Virtual Data Room) para análise de potenciais compradores e uma agenda tentativa com etapas como diligência, divulgação do edital e homologação do resultado.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "leilao_ganho",
+  "valor_brl": null
+ }
+}

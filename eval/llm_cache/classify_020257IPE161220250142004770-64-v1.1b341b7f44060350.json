@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 2.22,
+ "key": "1b341b7f44060350dc9b76faa317fdeaace17c014db26154c5a811512e4f3437",
+ "name": "classify:020257IPE161220250142004770-64-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "COMUNICADO AO MERCADO DA OFERTA PÚBLICA DE DISTRIBUIÇÃO DA 20ª (VIGÉSIMA) EMISSÃO DE DEBÊNTURES SIMPLES, NÃO CONVERSÍVEIS EM AÇÕES, DA ESPÉCIE QUIROGRAFÁRIA, EM SÉRIE ÚNICA",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

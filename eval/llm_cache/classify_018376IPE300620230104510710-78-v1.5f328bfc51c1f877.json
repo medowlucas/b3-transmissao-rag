@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 1.1,
+ "key": "5f328bfc51c1f877f5de8d7e61c1c5e8165afcc83e08a86b8efc7dbc4dc0302c",
+ "name": "classify:018376IPE300620230104510710-78-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "\"ISA CTEEP SAGRA-SE VENCEDORA DE 2 LOTES NO LEILÃO 01/2023\"",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 1.63,
+ "key": "831b75b61b1db78eef2d6e527dcc3e85b3d899d06510f9c58c311535904981fe",
+ "name": "classify:021490IPE300720210104440712-56-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "\"iniciar, a partir de 31 de julho de 2021, a operação comercial da unidade geradora 3 (UG3)\"",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "\"obteve autorização para iniciar, a partir de 31 de julho de 2021, a operação comercial da unidade geradora 3 (UG3)\"",
+    "type": "license"
+   }
+  ]
+ }
+}

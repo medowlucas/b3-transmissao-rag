@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 1.29,
+ "key": "8ff62c8f0e4d896f47095738327c81d5b30c3b5bbee0684f3437bbd2c43b7d4c",
+ "name": "details:021490IPE250820230104516311-07-v1:0",
+ "response": {
+  "annual_revenue_brl": 4891481.43,
+  "auction": "Grupo 02",
+  "capex_brl": 38910086.0,
+  "discount_pct": 25.91,
+  "lot": "Concurso público Internacional para Outorgar Projetos em Concessão",
+  "type": "auction_won"
+ }
+}

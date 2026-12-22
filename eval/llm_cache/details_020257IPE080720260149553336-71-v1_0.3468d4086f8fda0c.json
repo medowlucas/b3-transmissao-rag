@@ -1,0 +1,20 @@
+{
+ "elapsed_s": 3.96,
+ "key": "3468d4086f8fda0c8208a4e524340ea7e7f234157546c4b605ea107e006db83c",
+ "name": "details:020257IPE080720260149553336-71-v1:0",
+ "response": {
+  "bookbuilding_date": null,
+  "issue_number": null,
+  "series": [
+   {
+    "amount_brl": 1700000000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": null,
+    "maturity": "2028-01-03",
+    "spread_pct": 0.4
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.86,
+ "key": "9e2b848f25ecc92121ec0a5beae504c9f4d9de3ba7244613ccce286d9cb7724c",
+ "name": "v1:020257IPE080720260149553336-71-v1",
+ "response": {
+  "data_evento": "2026-07-03",
+  "indexador": null,
+  "resumo": "Emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, no valor total de R$1.700.000.000,00 (um bilhão e setecentos milhões de reais), com prazo de 18 meses.",
+  "spread_aa_pct": 0.4,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "emissao_divida",
+  "valor_brl": 1700000000.0
+ }
+}

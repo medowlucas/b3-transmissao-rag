@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 2.95,
+ "key": "40eda8b8b9d8e294e4a9183dfb8e1a7513bd5cdc640f5c16dd2ff4840c6f99ee",
+ "name": "classify:020257IPE171020250196624799-03-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "\"COMUNICADO AO MERCADO DE OFERTA DE AQUISIÇÃO FACULTATIVA DE DEBÊNTURES DA PRIMEIRA SÉRIE DA 10ª (DÉCIMA) EMISSÃO DE DEBÊNTURES SIMPLES, NÃO CONVERSÍVEIS EM AÇÕES\"",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 3,
+    "quote": "\"A Oferta de Aquisição Facultativa tem por objetivo a gestão do perfil do endividamento consolidado da Companhia... As Debêntures da Primeira Série adquiridas serão canceladas.\"",
+    "type": "buyback"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.19,
+ "key": "2edb8fd571d1a1978d872ad1c135eb904046a014a770a8670cb75615a022ff4f",
+ "name": "classify:020257IPE120820260157628684-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Transmissora Aliança de Energia Elétrica S.A. ... informa aos seus acionistas e ao mercado em geral que, nesta data, foi concluída a operação de aquisição, pela Companhia, da totalidade das ações de emissão da Energisa Goiás Transmissora de Energia I S.A. (“EGO I”), da Energisa Pará Transmissora de Energia I S.A. (“EPA I”), ...",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

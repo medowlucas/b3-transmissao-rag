@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 0.97,
+ "key": "d1da8a83514919ffdf83e2e0c48b35872082aacfb08b76d2af6d12b6da182421",
+ "name": "details:021490IPE300720210104440712-56-v1:0",
+ "response": {
+  "event_date": "2021-07-31",
+  "summary": "Início da operação comercial da unidade geradora 3 (UG3) em 31 de julho de 2021.",
+  "type": "operation_start"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 18.05,
+ "key": "26b3a925ab12b4ed534a64bf1ed7c6209f0714aa828380c1b75b71d8a72977f6",
+ "name": "classify:018376IPE171220200104418210-98-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "ISA CTEEP ARREMATA LOTE QUE ADICIONARÁ 63 KM DE LINHAS DE TRANSMISSÃO E 800 MVA DE POTÊNCIA COM CAPEX ANEEL DE R$ 1,1 BILHÃO E RAP DE R$ 68 MILHÕES",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "Os recursos para a implantação do empreendimento serão obtidos com o caixa próprio da ISA CTEEP e o apoio financeiro do mercado de capitais por meio de Debêntures de Infraestrutura e demais fontes de financiamento disponíveis.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

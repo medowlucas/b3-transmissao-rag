@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 21.97,
+ "key": "d37e3a7d4822946a148dd9590482349970d56a190e5826835ecba2bd99eee418",
+ "name": "v1:018376IPE021220260170242174-22-v1",
+ "response": {
+  "data_evento": "2026-12-02",
+  "indexador": null,
+  "resumo": "Aumento de participação acionária em ações preferenciais da ISA ENERGIA BRASIL S.A. pela SPX Gestão de Recursos Ltda.",
+  "spread_aa_pct": null,
+  "taxa_fixa_aa_pct": null,
+  "tipo": "mudanca_gestao",
+  "valor_brl": null
+ }
+}

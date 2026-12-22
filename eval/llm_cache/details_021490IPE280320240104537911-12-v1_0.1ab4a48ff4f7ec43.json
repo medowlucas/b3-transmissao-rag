@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 1.33,
+ "key": "1ab4a48ff4f7ec4365248393780cce9f0d719410f63275cf8cb200cc6a9da4eb",
+ "name": "details:021490IPE280320240104537911-12-v1:0",
+ "response": {
+  "annual_revenue_brl": 154400000.0,
+  "auction": "Leilão 01/2024 - ANEEL",
+  "capex_brl": 139058086152.0,
+  "discount_pct": -33.5,
+  "lot": "15",
+  "type": "auction_won"
+ }
+}

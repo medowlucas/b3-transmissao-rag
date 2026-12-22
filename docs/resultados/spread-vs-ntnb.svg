@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Spread das debêntures em IPCA das transmissoras sobre a NTN-B, 2019 a 2026">
+<rect width="960" height="520" fill="#ffffff"/>
+<text x="64" y="32" font-size="19" font-weight="600" fill="#191919">As transmissoras passaram a captar abaixo do Tesouro IPCA+</text>
+<text x="64" y="56" font-size="13.5" fill="#666666">Taxa de cada série de debênture em IPCA menos a NTN-B de vencimento mais próximo, na data do bookbuilding (pontos percentuais)</text>
+<line x1="64" x2="936" y1="456.0" y2="456.0" stroke="#e6e6e6"/>
+<text x="56" y="460.0" font-size="12" fill="#666666" text-anchor="end">-1,5</text>
+<line x1="64" x2="936" y1="411.0" y2="411.0" stroke="#e6e6e6"/>
+<text x="56" y="415.0" font-size="12" fill="#666666" text-anchor="end">-1,0</text>
+<line x1="64" x2="936" y1="366.0" y2="366.0" stroke="#e6e6e6"/>
+<text x="56" y="370.0" font-size="12" fill="#666666" text-anchor="end">-0,5</text>
+<line x1="64" x2="936" y1="321.0" y2="321.0" stroke="#e6e6e6"/>
+<text x="56" y="325.0" font-size="12" fill="#666666" text-anchor="end">0</text>
+<line x1="64" x2="936" y1="276.0" y2="276.0" stroke="#e6e6e6"/>
+<text x="56" y="280.0" font-size="12" fill="#666666" text-anchor="end">+0,5</text>
+<line x1="64" x2="936" y1="231.0" y2="231.0" stroke="#e6e6e6"/>
+<text x="56" y="235.0" font-size="12" fill="#666666" text-anchor="end">+1,0</text>
+<line x1="64" x2="936" y1="186.0" y2="186.0" stroke="#e6e6e6"/>
+<text x="56" y="190.0" font-size="12" fill="#666666" text-anchor="end">+1,5</text>
+<line x1="64" x2="936" y1="141.0" y2="141.0" stroke="#e6e6e6"/>
+<text x="56" y="145.0" font-size="12" fill="#666666" text-anchor="end">+2,0</text>
+<line x1="64" x2="936" y1="96.0" y2="96.0" stroke="#e6e6e6"/>
+<text x="56" y="100.0" font-size="12" fill="#666666" text-anchor="end">+2,5</text>
+<text x="118.0" y="478" font-size="12" fill="#666666" text-anchor="middle">2019</text>
+<line x1="64.0" x2="64.0" y1="456" y2="461" stroke="#666666"/>
+<text x="227.2" y="478" font-size="12" fill="#666666" text-anchor="middle">2020</text>
+<line x1="172.9" x2="172.9" y1="456" y2="461" stroke="#666666"/>
+<text x="336.2" y="478" font-size="12" fill="#666666" text-anchor="middle">2021</text>
+<line x1="282.1" x2="282.1" y1="456" y2="461" stroke="#666666"/>
+<text x="445.1" y="478" font-size="12" fill="#666666" text-anchor="middle">2022</text>
+<line x1="391.1" x2="391.1" y1="456" y2="461" stroke="#666666"/>
+<text x="554.0" y="478" font-size="12" fill="#666666" text-anchor="middle">2023</text>
+<line x1="500.0" x2="500.0" y1="456" y2="461" stroke="#666666"/>
+<text x="663.2" y="478" font-size="12" fill="#666666" text-anchor="middle">2024</text>
+<line x1="608.9" x2="608.9" y1="456" y2="461" stroke="#666666"/>
+<text x="772.2" y="478" font-size="12" fill="#666666" text-anchor="middle">2025</text>
+<line x1="718.1" x2="718.1" y1="456" y2="461" stroke="#666666"/>
+<text x="881.1" y="478" font-size="12" fill="#666666" text-anchor="middle">2026</text>
+<line x1="827.1" x2="827.1" y1="456" y2="461" stroke="#666666"/>
+<line x1="64" x2="936" y1="456" y2="456" stroke="#666666"/>
+<line x1="64" x2="936" y1="321.0" y2="321.0" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="936" y="314.0" font-size="12" fill="#666666" text-anchor="end">mesma taxa da NTN-B (spread 0)</text>
+<circle cx="79.2" cy="311.1" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA 1ª emissão, 2019-02-21: +0.11 p.p.</title></circle>
+<circle cx="107.6" cy="213.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA, 2019-05-27: +1.20 p.p.</title></circle>
+<circle cx="167.9" cy="215.7" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA 1ª emissão, 2019-12-15: +1.17 p.p.</title></circle>
+<circle cx="171.1" cy="203.1" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA 2ª emissão, 2019-12-26: +1.31 p.p.</title></circle>
+<circle cx="177.7" cy="207.2" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA, 2020-01-17: +1.26 p.p.</title></circle>
+<circle cx="323.9" cy="259.8" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA 10ª emissão, 2021-05-21: +0.68 p.p.</title></circle>
+<circle cx="426.0" cy="316.5" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA 12ª emissão, 2022-04-28: +0.05 p.p.</title></circle>
+<circle cx="426.0" cy="303.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA 12ª emissão, 2022-04-28: +0.20 p.p.</title></circle>
+<circle cx="426.0" cy="294.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA 12ª emissão, 2022-04-28: +0.30 p.p.</title></circle>
+<circle cx="579.7" cy="281.9" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA, 2023-09-25: +0.43 p.p.</title></circle>
+<circle cx="579.7" cy="264.7" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA, 2023-09-25: +0.63 p.p.</title></circle>
+<circle cx="579.7" cy="246.2" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA, 2023-09-25: +0.83 p.p.</title></circle>
+<circle cx="640.9" cy="341.4" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA 15ª emissão, 2024-04-17: -0.23 p.p.</title></circle>
+<circle cx="722.3" cy="353.5" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA 17ª emissão, 2025-01-15: -0.36 p.p.</title></circle>
+<circle cx="780.8" cy="369.6" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA 18ª emissão, 2025-07-30: -0.54 p.p.</title></circle>
+<circle cx="780.8" cy="355.5" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA 18ª emissão, 2025-07-30: -0.38 p.p.</title></circle>
+<circle cx="822.3" cy="399.2" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>TAESA 20ª emissão, 2025-12-16: -0.87 p.p.</title></circle>
+<circle cx="160.1" cy="232.8" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA, 2019-11-19: +0.98 p.p.</title></circle>
+<circle cx="171.4" cy="186.2" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 1ª emissão, 2019-12-27: +1.50 p.p.</title></circle>
+<circle cx="273.5" cy="207.6" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 9ª emissão, 2020-12-03: +1.26 p.p.</title></circle>
+<circle cx="292.0" cy="144.6" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 10ª emissão, 2021-02-03: +1.96 p.p.</title></circle>
+<circle cx="579.7" cy="247.1" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 14ª emissão, 2023-09-25: +0.82 p.p.</title></circle>
+<circle cx="579.7" cy="247.5" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 14ª emissão, 2023-09-25: +0.82 p.p.</title></circle>
+<circle cx="697.3" cy="319.9" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 17ª emissão, 2024-10-23: +0.01 p.p.</title></circle>
+<circle cx="697.3" cy="329.5" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 17ª emissão, 2024-10-23: -0.09 p.p.</title></circle>
+<circle cx="742.6" cy="331.6" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 18ª emissão, 2025-03-24: -0.12 p.p.</title></circle>
+<circle cx="742.6" cy="331.6" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 18ª emissão, 2025-03-24: -0.12 p.p.</title></circle>
+<circle cx="772.5" cy="358.8" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 19ª emissão, 2025-07-02: -0.42 p.p.</title></circle>
+<circle cx="804.4" cy="417.3" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 20ª emissão, 2025-10-17: -1.07 p.p.</title></circle>
+<circle cx="804.4" cy="419.3" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 20ª emissão, 2025-10-17: -1.09 p.p.</title></circle>
+<circle cx="853.6" cy="422.5" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 22ª emissão, 2026-03-31: -1.13 p.p.</title></circle>
+<circle cx="853.6" cy="422.5" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>ISA 22ª emissão, 2026-03-31: -1.13 p.p.</title></circle>
+<circle cx="167.9" cy="215.7" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>ALUPAR 1ª emissão, 2019-12-15: +1.17 p.p.</title></circle>
+<circle cx="694.9" cy="314.8" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>ALUPAR 8ª emissão, 2024-10-15: +0.07 p.p.</title></circle>
+<circle cx="837.8" cy="366.6" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>ALUPAR 3ª emissão, 2026-02-06: -0.51 p.p.</title></circle>
+<circle cx="70" cy="76" r="5.5" fill="#257de0"/>
+<text x="81" y="80.5" font-size="13" fill="#191919">Taesa (17)</text>
+<circle cx="183.0" cy="76" r="5.5" fill="#f47230"/>
+<text x="194.0" y="80.5" font-size="13" fill="#191919">ISA Energia (15)</text>
+<circle cx="340.4" cy="76" r="5.5" fill="#00b894"/>
+<text x="351.4" y="80.5" font-size="13" fill="#191919">Alupar (3)</text>
+<text x="64" y="506" font-size="11.5" fill="#666666">Fonte: fatos relevantes e comunicados da CVM (extraídos pelo qwen3-14b e conferidos à mão) e taxas do Tesouro Direto. Não é recomendação de investimento.</text>
+</svg>

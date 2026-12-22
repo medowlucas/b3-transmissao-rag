@@ -158,7 +158,9 @@ def cmd_debt_review_template(args: argparse.Namespace, settings: Settings) -> in
                 key = (ev.filing_id, ev.index, i)
                 if key not in reviews:
                     reviews[key] = DebtReview(filing_id=ev.filing_id, event_index=ev.index, series_index=i,
-                                              verified=False, corrected=series)
+                                              issue_number=ev.details.issue_number, verified=False, corrected=series)
+                elif reviews[key].issue_number is None:  # older reviews: record which issue they were made for
+                    reviews[key] = reviews[key].model_copy(update={"issue_number": ev.details.issue_number})
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("".join(r.model_dump_json() + "\n" for _, r in sorted(reviews.items())), encoding="utf-8")
     print(f"series={len(reviews)} new={len(reviews) - len(existing)} -> {out}")

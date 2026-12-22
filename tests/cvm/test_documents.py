@@ -80,3 +80,9 @@ def test_transient_error_then_success(tmp_path, pdf_bytes):
     responses = iter([httpx.Response(500), httpx.Response(200, content=pdf_bytes)])
     r = download_document(FILING, tmp_path, mock_client(lambda req: next(responses)))
     assert r.ok
+
+
+def test_zip_body_is_failure_and_nothing_is_saved(tmp_path):
+    zipped = b"PK\x03\x04" + b"\x00" * 40
+    r = download_document(FILING, tmp_path, mock_client(lambda req: httpx.Response(200, content=zipped)))
+    assert r.ok is False and r.error == "not a PDF" and not (tmp_path / f"{FILING.id}.pdf").exists()

@@ -1,5 +1,5 @@
 {
- "chunks_sha256": "513cd52bffc0c9ad35110e4a59a80918ed9fb96b78579f300cb356a233f86fc9",
+ "chunks_sha256": "3d2111f071da7c937c633f52ac390931fd7e7ec6696047d2e9da660a185fc4a0",
  "dim": 1024,
  "model": "text-embedding-bge-m3",
  "rows": 3743

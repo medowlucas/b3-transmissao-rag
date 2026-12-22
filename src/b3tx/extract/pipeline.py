@@ -48,6 +48,15 @@ def _norm(text: str) -> str:
     return re.sub(r"\s+", " ", text.translate(_QUOTE_MARKS)).strip().casefold()
 
 
+_NUMBER = re.compile(r"\d+")
+
+
+def _same_numbers(needle: str, window: str) -> bool:
+    """A near match may differ in a letter, never in a number: 6,4721% is not 6,4712%."""
+    in_window = set(_NUMBER.findall(window))
+    return all(n in in_window for n in _NUMBER.findall(needle))
+
+
 def _contains(page: str, needle: str) -> bool:
     if needle in page:
         return True
@@ -58,7 +67,7 @@ def _contains(page: str, needle: str) -> bool:
     for start in range(0, max(1, len(page) - len(needle) // 2), step):
         window = page[start:start + size]
         blocks = SequenceMatcher(None, needle, window, autojunk=False).get_matching_blocks()
-        if sum(b.size for b in blocks) >= EVIDENCE_MIN_RATIO * len(needle):
+        if sum(b.size for b in blocks) >= EVIDENCE_MIN_RATIO * len(needle) and _same_numbers(needle, window):
             return True
     return False
 

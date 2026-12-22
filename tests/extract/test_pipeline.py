@@ -118,3 +118,11 @@ def test_evidence_rejects_invented_sentence_on_a_long_page():
             "resgate antecipado da décima terceira emissão e aos projetos da Companhia, conforme a Escritura. ") * 20
     assert not evidence_found("A Companhia aprovou a distribuição de dividendos intercalares aos acionistas.", [page], 1)
     assert not evidence_found("A Emissora emitiu debêntures da décima quinta emissão em duas séries.", [page], 1)
+
+
+def test_evidence_rejects_a_quote_with_a_swapped_digit():
+    from b3tx.extract.pipeline import evidence_found
+    page = "Sobre o Valor Nominal incidirão juros remuneratórios correspondentes a 6,4712% ao ano, base 252 Dias Úteis."
+    assert evidence_found("juros remuneratórios correspondentes a 6,4712% ao ano", [page], 1)
+    assert not evidence_found("juros remuneratórios correspondentes a 6,4721% ao ano", [page], 1)
+    assert not evidence_found("juros remuneratorios correspondentes a 6,4721% ao ano", [page], 1)

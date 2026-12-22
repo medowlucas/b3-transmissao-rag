@@ -6,7 +6,7 @@ import json
 from datetime import date
 from pathlib import Path
 
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 from b3tx.cvm.index import Filing
 from b3tx.extract.pipeline import ExtractedEvent
@@ -23,6 +23,8 @@ class DebtReview(BaseModel):
     filing_id: str
     event_index: int
     series_index: int
+    # The issue the review was made for: the key is a position, and a new extraction can move the events.
+    issue_number: int | None = None
     verified: bool
     corrected: DebtSeries | None = None
     exclude: bool = False
@@ -36,7 +38,8 @@ class SpreadPoint(BaseModel):
     ref_date: date
     ref_date_is_fallback: bool
     indexer: str
-    debt_rate_pct: float
+    # Read it with `indexer`: the spread over IPCA or over CDI, or the whole rate of a fixed-rate series.
+    debt_rate_pct: float = Field(description="IPCA: spread over IPCA; CDI: spread over CDI; fixed: the whole rate")
     ntnb_rate_pct: float | None
     spread_over_ntnb_pct: float | None
     ntnb_maturity: date | None
@@ -67,6 +70,7 @@ def debt_spreads(
     reviews: dict[ReviewKey, DebtReview] | None = None,
 ) -> list[SpreadPoint]:
     reviews = reviews or {}
+    used: set[ReviewKey] = set()
     points = []
     for ev in events:
         if not isinstance(ev.details, DebtIssuance):
@@ -75,6 +79,12 @@ def debt_spreads(
         ref_date = ev.details.bookbuilding_date or filing.delivered
         for i, extracted in enumerate(ev.details.series):
             review = reviews.get((ev.filing_id, ev.index, i))
+            if review is not None:
+                used.add((ev.filing_id, ev.index, i))
+                if review.issue_number is not None and review.issue_number != ev.details.issue_number:
+                    raise ValueError(f"a revisão de {ev.filing_id}, evento {ev.index}, série {i} é da "
+                                     f"{review.issue_number}ª emissão, e o evento extraído ali é da "
+                                     f"{ev.details.issue_number}ª: a extração mudou, refaça o modelo de revisão")
             verified = bool(review and review.verified)
             if verified and review.exclude:
                 continue
@@ -93,4 +103,9 @@ def debt_spreads(
                 ntnb_maturity=quote.maturity if quote else None, approximated=approximated,
                 incentivized=series.incentivized, verified=verified,
             ))
+    stray = sorted(set(reviews) - used)
+    if stray:
+        where = "; ".join(f"{f}, evento {e}, série {s}" for f, e, s in stray[:5])
+        raise ValueError(f"{len(stray)} revisões da dívida não apontam para uma série extraída ({where}): "
+                         "a extração mudou ou é de outro modelo")
     return points

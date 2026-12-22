@@ -114,6 +114,8 @@ def test_debt_review_template_keeps_existing_reviews(tmp_path, monkeypatch):
     reviews = load_debt_reviews(out)
     assert reviews[("F1-v1", 0, 0)].verified is True and reviews[("F1-v1", 0, 0)].corrected is None
     assert reviews[("F1-v1", 0, 1)].verified is False and reviews[("F1-v1", 0, 1)].corrected.spread_pct == 5.8438
+    from conftest import debt_event
+    assert reviews[("F1-v1", 0, 1)].issue_number == debt_event().details.issue_number  # catches a moved event later
 
 
 def test_spreads_command_writes_csv(tmp_path, monkeypatch):

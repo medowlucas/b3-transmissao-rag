@@ -41,6 +41,19 @@ class Chunk(BaseModel):
         return f"{SHORT_NAMES.get(self.company_key, self.company_key)} · {self.subject}\n{self.text}"
 
 
+_EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+# Mailboxes of a role (investor relations, the CVM's departments, a trustee's desk), kept: they are part of the
+# document. Any other address is a person's and is removed, even though the filing is public.
+_ROLE_MAILBOX = re.compile(r"^(ri|sep|smi|vfr|gea-?\d*|\d+|emissores|assembleias|investor\.relations|"
+                           r"valores\.mobiliarios|legal\.br|escrituracao\..+|dg\.projeto_.+)$", re.IGNORECASE)
+PERSONAL_EMAIL = "[e-mail pessoal removido]"
+
+
+def redact_personal_emails(text: str) -> str:
+    return _EMAIL.sub(lambda m: m.group(0) if _ROLE_MAILBOX.match(m.group(0).split("@")[0]) else PERSONAL_EMAIL,
+                      text)
+
+
 def split_text(text: str, size: int = CHUNK_SIZE, overlap: int = CHUNK_OVERLAP) -> list[str]:
     """Pack paragraphs up to `size` characters; a paragraph longer than that is cut with `overlap`."""
     paragraphs = [p.strip() for p in re.split(r"\n\s*\n", text) if p.strip()]
@@ -72,7 +85,7 @@ def build_chunks(filings: list[Filing], pages_of: Callable[[str], list[str]], si
             for n, piece in enumerate(split_text(text, size, overlap)):
                 chunks.append(Chunk(id=f"{f.id}:p{page}:{n}", filing_id=f.id, company_key=f.company_key,
                                     delivered=f.delivered, category=f.category, subject=f.subject, url=f.url,
-                                    page=page, text=piece))
+                                    page=page, text=redact_personal_emails(piece)))
     return chunks
 
 

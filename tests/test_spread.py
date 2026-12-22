@@ -87,3 +87,23 @@ def test_series_without_indexer_is_skipped():
     unknown = DebtSeries(indexer=None, spread_pct=0.6, fixed_rate_pct=None, maturity=None, amount_brl=None,
                          incentivized=False)
     assert debt_spreads([debt_event(series=[unknown])], FILINGS, QUOTES) == []
+
+
+def test_a_review_that_points_to_no_debt_series_is_an_error():
+    # reviews are keyed by position: if a new extraction moved the events, a review must not land on another series
+    review = DebtReview(filing_id="F1", event_index=3, series_index=0, verified=True, corrected=ipca(9.9))
+    with pytest.raises(ValueError, match="F1.*3.*0"):
+        debt_spreads([debt_event([ipca(6.4986)])], FILINGS, QUOTES, {("F1", 3, 0): review})
+
+
+def test_a_review_made_for_another_issue_is_an_error():
+    review = DebtReview(filing_id="F1", event_index=0, series_index=0, verified=True, corrected=ipca(9.9),
+                        issue_number=15)
+    with pytest.raises(ValueError, match="15.*8"):
+        debt_spreads([debt_event([ipca(6.4986)])], FILINGS, QUOTES, {("F1", 0, 0): review})
+
+
+def test_a_review_without_issue_number_still_applies():
+    review = DebtReview(filing_id="F1", event_index=0, series_index=0, verified=True, corrected=ipca(7.0))
+    [p] = debt_spreads([debt_event([ipca(6.4986)])], FILINGS, QUOTES, {("F1", 0, 0): review})
+    assert p.debt_rate_pct == 7.0

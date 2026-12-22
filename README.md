@@ -49,7 +49,7 @@ Com o [LM Studio](https://lmstudio.ai/) ligado (`qwen3-14b` e `text-embedding-bg
 uv run b3tx serve                      # a tela com o modelo local
 uv run b3tx ask "Qual o deságio da Taesa no leilão de 2024?"
 uv run b3tx mcp                        # servidor MCP no stdio (ver abaixo)
-uv run pytest -q                       # 258 testes, nenhum usa rede ou modelo
+uv run pytest -q                       # 287 testes, nenhum usa rede ou modelo
 ```
 
 ## O que o projeto mostra
@@ -158,7 +158,8 @@ O projeto foi feito em etapas, com um diário por etapa:
 [04 dados e extração](docs/diario/04-dados-e-extracao.md) ·
 [05 busca e respostas](docs/diario/05-busca-e-respostas.md) ·
 [06 tela e demonstração](docs/diario/06-tela-e-demo.md) ·
-[07 gráficos e Langfuse](docs/diario/07-graficos-e-langfuse.md).
+[07 gráficos e Langfuse](docs/diario/07-graficos-e-langfuse.md) ·
+[08 pendências](docs/diario/08-pendencias.md).
 O desenho está em [`docs/design/`](docs/design/) e os planos em [`docs/plano/`](docs/plano/).
 
 > Dados públicos da CVM e do Tesouro Direto. Não é recomendação de investimento.

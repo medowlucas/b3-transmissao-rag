@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 1.82,
+ "key": "5ecf3f0c1817f3181c70f2a68d7a8794cf77b2b7ce97819e437e9a8c83a8cc38",
+ "name": "answer:openai/gpt-oss-20b:q-020257IPE161220250142004770-64-v1:p2:7",
+ "response": {
+  "answer": "A remuneração definida no procedimento de bookbuilding da 20ª emissão de debêntures da Taesa é de 6,4712% ao ano.",
+  "citations": [
+   5
+  ],
+  "found": true
+ }
+}

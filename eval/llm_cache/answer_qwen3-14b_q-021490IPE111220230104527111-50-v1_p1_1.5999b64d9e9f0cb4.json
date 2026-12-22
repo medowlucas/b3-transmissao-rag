@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 9.01,
+ "key": "5999b64d9e9f0cb4363d953807287451c43d8e37896c4ecd471de2136d04c6e7",
+ "name": "answer:qwen3-14b:q-021490IPE111220230104527111-50-v1:p1:1",
+ "response": {
+  "answer": "A mudança do auditor independente da Alupar em 11 de dezembro de 2023 ocorreu devido ao rodízio obrigatório de auditores independentes após o decurso do prazo de 5 anos previsto na regulamentação, com a anuência dos auditores substituídos.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 1.47,
+ "key": "4c04511da945343fce8b2d4b2721d0a98742440b9565d3780e9cb320e0348301",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE291020210204449810-66-v2:p1:2",
+ "response": {
+  "answer": "seis quilômetros",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

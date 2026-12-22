@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 1.91,
+ "key": "a42a62d2d16ef3cc87678b958d541e461e7ace8f31bdecd25db15d188e9eade1",
+ "name": "answer:openai/gpt-oss-20b:q-021490IPE180520260184981952-60-v1:p1:1",
+ "response": {
+  "answer": "15.775.846 ações preferenciais",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

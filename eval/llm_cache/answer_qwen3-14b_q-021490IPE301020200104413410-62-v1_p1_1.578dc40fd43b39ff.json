@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 6.72,
+ "key": "578dc40fd43b39ff580b1c906c411318d42cdaf8c62ada64a49966d28f3da9ad",
+ "name": "answer:qwen3-14b:q-021490IPE301020200104413410-62-v1:p1:1",
+ "response": {
+  "answer": "A TPE obteve o Termo de Liberação de Receita (TLR) em 30 de outubro de 2020 e o projeto adiciona uma Receita Anual Permitida (RAP) de R$ 243,4 milhões ao ano.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

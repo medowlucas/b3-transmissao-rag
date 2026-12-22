@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.99,
+ "key": "3ebf4a4e47b55d2d2982a6e39c9829c65593074ff6aeab13581428e263af32ff",
+ "name": "judge:qwen3-14b:q-018376IPE281220230104528811-01-v1:p1:2",
+ "response": {
+  "faithful": true,
+  "reason": "A data está presente no trecho citado."
+ }
+}

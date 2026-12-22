@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 7.66,
+ "key": "c3f08238d0c9816c47cee7493e6d98a8ea0444aca2009586d32f0bbdbe9589e1",
+ "name": "judge:openai/gpt-oss-20b:q-021490IPE061220230104526611-33-v1:p1:0",
+ "response": {
+  "faithful": false,
+  "reason": "A data citada na resposta (2023-12-06) não está presente nos trechos fornecidos."
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 9.0,
+ "key": "3b1f3fa150f8408372157a800c7ab069f940a6cd95b13b7490b8b3a18e8ad8bd",
+ "name": "answer:qwen3-14b:q-020257IPE210520210304433706-02-v3:p2:3",
+ "response": {
+  "answer": "O Valor Nominal Unitário das Debêntures da Segunda Série da 10ª emissão de debêntures da Taesa é atualizado monetariamente pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), apurado e divulgado mensalmente pelo Instituto Brasileiro de Geografia e Estatística.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.89,
+ "key": "3c8bf1d84a9b72fc3c23e3826ca3a8f07b8c403897f8100cf30f20712f8312c8",
+ "name": "judge:openai/gpt-oss-20b:q-020257IPE161220250142004770-64-v1:p2:7",
+ "response": {
+  "faithful": true,
+  "reason": "A resposta cita corretamente a remuneração de 6,4712% ao ano."
+ }
+}

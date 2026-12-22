@@ -74,8 +74,9 @@ def render_answer_report(metrics: dict[str, dict[str, Summary]], agreement: dict
     if agreement is not None:
         acc, kappa = agreement["accuracy"], agreement["kappa"]
         lines += ["## O juiz concorda com a marcação à mão?", "",
-                  f"Em {agreement['n_labels']} respostas marcadas pelo autor: concordância **{_cell(acc)}**, "
-                  f"kappa de Cohen **{_cell(kappa)}**."
+                  f"Em {agreement['n_labels']} respostas pré-marcadas por subagentes do Claude e aprovadas pelo "
+                  f"autor: concordância **{_cell(acc)}**, kappa de Cohen **{_cell(kappa)}**. O texto do juiz foi "
+                  "ajustado contra essas mesmas marcações, o que tende a inflar a concordância."
                   + (f" {agreement['ignored']} marcações ignoradas porque a resposta mudou." if agreement["ignored"]
                      else ""), ""]
     if comparison is not None:

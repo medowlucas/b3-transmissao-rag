@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 10.02,
+ "key": "72e75d5eedba1e9b677ca0012b5402d54df9bc8a08f4c45490ac2412387ff0fd",
+ "name": "answer:qwen3-14b:q-018376IPE150120260181972796-66-v1:p2:5",
+ "response": {
+  "answer": "A data estimada da coleta de intenções de investimento é 28 de janeiro de 2026 e a data estimada da primeira integralização das debêntures é 02 de fevereiro de 2026.",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

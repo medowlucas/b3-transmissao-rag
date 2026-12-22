@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 8.81,
+ "key": "94b755226fcb9292e02aebffd494d5fa340b97badc34c794a1e412592eebeb86",
+ "name": "answer:qwen3-14b:q-021490IPE081220210104453805-40-v1:p1:0",
+ "response": {
+  "answer": "A Sharp Capital atingiu uma participação relevante de 6,05% nas ações preferenciais (ALUP4) da Alupar Investimento S.A. em 2021.",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

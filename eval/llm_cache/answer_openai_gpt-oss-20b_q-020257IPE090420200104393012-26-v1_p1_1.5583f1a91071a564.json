@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 3.22,
+ "key": "5583f1a91071a564dfb40e1553e2819c857c10cd1f3403fa940e392a84944bb5",
+ "name": "answer:openai/gpt-oss-20b:q-020257IPE090420200104393012-26-v1:p1:1",
+ "response": {
+  "answer": "As Licenças de Instalação (LI) de Sant'Ana que a Taesa obteve antecipadamente em abril de 2020 estavam previstas para 23 de março de 2021 no cronograma da ANEEL.",
+  "citations": [
+   4
+  ],
+  "found": true
+ }
+}

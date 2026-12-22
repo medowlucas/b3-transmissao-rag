@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 10.57,
+ "key": "a9488bc0721b7e60e4d2afda75759347045c7f3a0c4809dfedbae499b3843288",
+ "name": "answer:qwen3-14b:q-021490IPE140220220104460611-29-v1:p1:2",
+ "response": {
+  "answer": "O montante pago por Alupar na Opção de Compra TPE em 14 de fevereiro de 2022 foi de R$ 26.348.819,29.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

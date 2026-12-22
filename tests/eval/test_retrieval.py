@@ -56,3 +56,11 @@ def test_only_answerable_not_excluded_questions_are_scored_without_filter():
 
 def test_run_serializes():
     assert json.loads(RetrievalRun(label="r", ranks={"a": None}).model_dump_json())["ranks"] == {"a": None}
+
+
+def test_report_discloses_how_the_questions_were_reviewed():
+    from b3tx.eval.retrieval import render_retrieval_report
+
+    md = render_retrieval_report([], None, None, 68, "test")
+    assert "pré-revisadas por subagentes do Claude" in md
+    assert "aprovadas pelo autor" in md

@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 13.09,
+ "key": "17f6cd9ebfc18457e3f4f64a53c082f1704cf0c7b11f6fe8e29f0db6f11918b8",
+ "name": "answer:qwen3-14b:q-018376IPE071120240104560306-27-v1:p2:1",
+ "response": {
+  "answer": "A assembleia que aprovou a mudança do nome da CTEEP para ISA Energia Brasil foi realizada em 2024-11-07, e as ações passaram a ser negociadas como ISAE3 e ISAE4 a partir de 18/11/2024.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

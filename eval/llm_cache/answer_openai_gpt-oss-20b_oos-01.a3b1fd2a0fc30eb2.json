@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 1.72,
+ "key": "a3b1fd2a0fc30eb20c0fc8b02ff728b684bf145a480fba763518ac2636a45c2b",
+ "name": "answer:openai/gpt-oss-20b:oos-01",
+ "response": {
+  "answer": "Não há informação sobre dividend yield no trechos fornecidos.",
+  "citations": [],
+  "found": false
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 8.81,
+ "key": "79d22a4b8167e04e8a854739a5be47704e3e395184bba176a665259f2f8bc599",
+ "name": "answer:qwen3-14b:q-018376IPE210220240104534305-28-v1:p2:4",
+ "response": {
+  "answer": "A taxa máxima de spread anual para a Primeira Série das Debêntures da 15ª Emissão é de 0,83% (oitenta e três centésimos por cento) ao ano, base 252 Dias Úteis",
+  "citations": [
+   2
+  ],
+  "found": true
+ }
+}

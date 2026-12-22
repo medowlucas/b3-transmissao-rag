@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.32,
+ "key": "61891d53dc6144d10c4ed98fa420d177560ee24027c6ec7f2667ac0d1b9db210",
+ "name": "judge:qwen3-14b:q-018376IPE300620200104401211-37-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "O valor da RAP revisada para o ciclo 18/19 está presente no trecho citado."
+ }
+}

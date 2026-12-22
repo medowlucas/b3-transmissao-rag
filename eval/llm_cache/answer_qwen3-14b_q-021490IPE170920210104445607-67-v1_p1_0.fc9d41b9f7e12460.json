@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 25.6,
+ "key": "fc9d41b9f7e12460daed7004711e570fad2645a6456b6e9484e1d04afcd9d935",
+ "name": "answer:qwen3-14b:q-021490IPE170920210104445607-67-v1:p1:0",
+ "response": {
+  "answer": "O Primeiro Termo Aditivo ao Contrato de Concessão nº 003/2012 aumentou a Receita Anual Permitida (RAP) para R$ 329.061.673,66 [1].",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

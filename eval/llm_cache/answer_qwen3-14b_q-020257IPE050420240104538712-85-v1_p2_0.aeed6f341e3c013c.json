@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 6.31,
+ "key": "aeed6f341e3c013ccf88ec0323e0e089b53405b094571c8e128e8613fd2471dd",
+ "name": "answer:qwen3-14b:q-020257IPE050420240104538712-85-v1:p2:0",
+ "response": {
+  "answer": "A Taesa alterou o prazo limite de envio dos BVD para 22 de abril de 2024.",
+  "citations": [
+   2
+  ],
+  "found": true
+ }
+}

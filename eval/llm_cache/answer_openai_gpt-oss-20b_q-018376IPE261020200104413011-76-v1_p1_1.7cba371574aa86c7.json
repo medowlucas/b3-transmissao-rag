@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 1.7,
+ "key": "7cba371574aa86c7d835785b9b1469c4b1c332fb83c2d62b51a8fa10c3775c95",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE261020200104413011-76-v1:p1:1",
+ "response": {
+  "answer": "18 km",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

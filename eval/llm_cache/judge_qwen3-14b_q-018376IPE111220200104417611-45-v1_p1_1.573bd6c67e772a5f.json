@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.39,
+ "key": "573bd6c67e772a5fae1182cc19e4aa7538e1b906d7cddf77baa60976e933ca4c",
+ "name": "judge:qwen3-14b:q-018376IPE111220200104417611-45-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "A data citada na resposta está presente no trecho."
+ }
+}

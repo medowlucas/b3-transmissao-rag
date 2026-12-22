@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 1.98,
+ "key": "e740fe24a2aa6fd86123c81e604a711420be69729851f3a6809cea7e2090d624",
+ "name": "answer:openai/gpt-oss-20b:q-021490IPE161020230104521511-60-v1:p1:3",
+ "response": {
+  "answer": "Vinicius Casagrande Canheu",
+  "citations": [
+   3
+  ],
+  "found": true
+ }
+}

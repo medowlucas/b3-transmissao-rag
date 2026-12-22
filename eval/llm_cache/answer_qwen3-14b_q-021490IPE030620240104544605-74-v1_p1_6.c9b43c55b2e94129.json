@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 23.99,
+ "key": "c9b43c55b2e9412979d1934c6ba07313f70f8dc8af108573b5cb09ed8ca107c2",
+ "name": "answer:qwen3-14b:q-021490IPE030620240104544605-74-v1:p1:6",
+ "response": {
+  "answer": "US$ 289,7 milhões até 2027 nos 3 países em que está presente (Chile, Peru e Colômbia)",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

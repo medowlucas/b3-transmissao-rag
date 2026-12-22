@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 7.94,
+ "key": "c73a8dd99c54c565b0d116433df4c7e4f32dd85db2a1ab431d66486f0d4a101d",
+ "name": "answer:qwen3-14b:q-018376IPE040720220204465805-91-v2:p1:2",
+ "response": {
+  "answer": "O despacho ANEEL nº 1.762 de 2022 buscava suspender a eficácia da Resolução Homologatória nº 2.258, de 2017.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

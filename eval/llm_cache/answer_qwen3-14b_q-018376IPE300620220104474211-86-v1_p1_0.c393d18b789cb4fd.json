@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 6.78,
+ "key": "c393d18b789cb4fd10ae37f60b5f654ff52e929a2304485ed36d1db52234a5cb",
+ "name": "answer:qwen3-14b:q-018376IPE300620220104474211-86-v1:p1:0",
+ "response": {
+  "answer": "R$ 299 MILHÕES",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

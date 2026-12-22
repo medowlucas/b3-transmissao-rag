@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 4.63,
+ "key": "1daf5340747745b6876cc1bf8ae3732357b4e1cf2726f6460bc626415e95e92f",
+ "name": "judge:openai/gpt-oss-20b:q-018376IPE040720220204465805-91-v2:p1:2",
+ "response": {
+  "faithful": true,
+  "reason": "A resposta está correta e fiel ao trecho citado."
+ }
+}

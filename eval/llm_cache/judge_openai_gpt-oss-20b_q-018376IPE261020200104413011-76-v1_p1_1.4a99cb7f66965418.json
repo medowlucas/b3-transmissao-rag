@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.35,
+ "key": "4a99cb7f669654185238219b1c0c36070aef892eea7414a404ef1df941ed0c7d",
+ "name": "judge:openai/gpt-oss-20b:q-018376IPE261020200104413011-76-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "O comprimento da linha de transmissão Nova Porto Primavera (PR) – Rosana (SP) citado na resposta está presente nos trechos."
+ }
+}

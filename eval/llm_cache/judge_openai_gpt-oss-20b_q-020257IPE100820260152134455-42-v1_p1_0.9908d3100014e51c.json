@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 12.74,
+ "key": "9908d3100014e51cd6c8174a1c39dbc509c0691839e489f9ecdd95e4c573bac9",
+ "name": "judge:openai/gpt-oss-20b:q-020257IPE100820260152134455-42-v1:p1:0",
+ "response": {
+  "faithful": false,
+  "reason": "O órgão concedente está correto, mas o prazo de energização não está nos trechos."
+ }
+}

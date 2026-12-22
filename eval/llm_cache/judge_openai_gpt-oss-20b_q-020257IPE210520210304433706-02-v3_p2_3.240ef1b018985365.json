@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.89,
+ "key": "240ef1b0189853656490a6d96cc117c29e3c6f2c56eae16cc610eaa373120c4b",
+ "name": "judge:openai/gpt-oss-20b:q-020257IPE210520210304433706-02-v3:p2:3",
+ "response": {
+  "faithful": true,
+  "reason": "O trecho citado menciona explicitamente que o Valor Nominal Unitário das Debêntures da Segunda Série será atualizado monetariamente pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA)."
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.87,
+ "key": "1259de55c22c5deb1ccb95d68a52d0a6aa96615d8248c12583cc46fa532667d6",
+ "name": "judge:openai/gpt-oss-20b:q-021490IPE141220210104454411-75-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "Todas as afirmações da resposta estão presentes nos trechos citados."
+ }
+}

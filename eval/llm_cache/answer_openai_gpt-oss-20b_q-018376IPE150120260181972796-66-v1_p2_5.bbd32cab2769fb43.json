@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 3.43,
+ "key": "bbd32cab2769fb435d44c49b0e5c4e53c2f0d27b17c2e0af8981db30e3dad99b",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE150120260181972796-66-v1:p2:5",
+ "response": {
+  "answer": "Coleta de Intenções de Investimento: 28 de janeiro de 2026; Primeira Integralização das Debêntures: 02 de fevereiro de 2026.",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

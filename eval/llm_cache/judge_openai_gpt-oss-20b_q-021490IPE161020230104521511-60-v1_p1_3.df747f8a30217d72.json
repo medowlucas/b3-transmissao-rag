@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.94,
+ "key": "df747f8a30217d72fff6f86812b8d6206aa2fc3c0afe9b91316a9715a6369e99",
+ "name": "judge:openai/gpt-oss-20b:q-021490IPE161020230104521511-60-v1:p1:3",
+ "response": {
+  "faithful": true,
+  "reason": "O nome Vinicius Casagrande Canheu está presente no trecho citado."
+ }
+}

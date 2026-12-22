@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 3.1,
+ "key": "162bb44ccdb82c011729b0d8628fbc93a1b239ce7adb31b22c1ad56d8cac2a3f",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE180620190104363410-63-v1:p1:1",
+ "response": {
+  "answer": "O órgão que expediu a Licença de Instalação da linha de transmissão 230 kV Sarandi – Paranavaí Norte da IE Ivaí, da ISA Energia é o Instituto Ambiental do Paraná (IAP). A extensão dessa linha é de 81,2 km.",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

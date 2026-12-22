@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.6,
+ "key": "17c229a7d89684594c5c9169f9f6e3ef018fa9724d76193f708d83d22e433f1f",
+ "name": "judge:openai/gpt-oss-20b:q-020257IPE090420200104393012-26-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "A data 23 de março de 2021 está presente no trecho citado."
+ }
+}

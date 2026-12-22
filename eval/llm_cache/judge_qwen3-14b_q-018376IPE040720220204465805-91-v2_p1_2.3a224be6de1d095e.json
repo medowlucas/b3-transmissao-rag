@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.03,
+ "key": "3a224be6de1d095e7f08cd82714dc37bb9e263fd28d078ba301bd9b7a805e2b3",
+ "name": "judge:qwen3-14b:q-018376IPE040720220204465805-91-v2:p1:2",
+ "response": {
+  "faithful": true,
+  "reason": "A resposta está correta e fiel aos trechos citados."
+ }
+}

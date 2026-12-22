@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 9.03,
+ "key": "1656d8052b69b3b52ea2e5076962324351ce7972ea748be446bf9b5667de70f3",
+ "name": "answer:qwen3-14b:q-021490IPE141220210104454411-75-v1:p1:1",
+ "response": {
+  "answer": "A Alupar assumiu os compromissos de: (1) Apoiar e respeitar a proteção de direitos humanos reconhecidos internacionalmente; (2) Assegurar-se de sua não participação em violações destes direitos [4].",
+  "citations": [
+   4
+  ],
+  "found": true
+ }
+}

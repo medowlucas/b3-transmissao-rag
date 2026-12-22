@@ -97,3 +97,15 @@ def test_run_serializes():
 def test_all_metrics_present(missing):
     [run] = run_answer_eval(QUESTIONS, [Answerer()], Judge(), Search(), CHUNKS)
     assert missing in answer_metrics(run, QUESTIONS)
+
+
+def test_report_discloses_how_the_judge_labels_were_made():
+    from b3tx.eval.run_answers import render_answer_report
+    from b3tx.eval.stats import bootstrap_mean
+
+    s = bootstrap_mean([1.0, 0.0], "accuracy")
+    md = render_answer_report({}, {"accuracy": s, "kappa": s, "n_labels": 30, "ignored": 0}, None, None, 75, "test",
+                              "j", "r")
+    assert "pré-marcadas por subagentes do Claude" in md
+    assert "aprovadas pelo autor" in md
+    assert "mesmas marcações" in md  # the judge prompt was tuned on them

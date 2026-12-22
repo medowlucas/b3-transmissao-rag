@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.65,
+ "key": "ec3a255fa4630ccdeea66b15eb53244cb5999e23501f331c67cb474ce3aaa234",
+ "name": "judge:qwen3-14b:q-021490IPE301020200104413410-62-v1:p1:1",
+ "response": {
+  "faithful": false,
+  "reason": "A data citada na resposta (30 de outubro de 2020) não está presente nos trechos."
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 8.4,
+ "key": "aa61cbf550eeb0067973334418520fb9a2ab4b9c5144a050226f0c7318cb6adb",
+ "name": "answer:qwen3-14b:q-020257IPE151020260129510075-17-v1:p1:1",
+ "response": {
+  "answer": "O Sr. Jell Lima de Andrade deixou de exercer o cargo de Diretor de Implantação da Companhia em 14 de outubro de 2026.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

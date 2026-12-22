@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 10.09,
+ "key": "a4be6e29b9060b45588c399abb51f1bfd59594a0b54b2eb1df06a9a249846269",
+ "name": "answer:qwen3-14b:q-020257IPE100820260152134455-42-v1:p1:0",
+ "response": {
+  "answer": "A Licença de Instalação do empreendimento Juruá (SE Estância 440/138 kV) foi concedida pela Companhia Ambiental do Estado de São Paulo (CETESB). O prazo estipulado pela ANEEL para sua energização é junho de 2028.",
+  "citations": [
+   2,
+   1
+  ],
+  "found": true
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 7.63,
+ "key": "9da6ba986d3fe3d896b7e7bb432de867ce0b07dda7927e59041840082e3f8200",
+ "name": "judge:qwen3-14b:q-018376IPE281120230104525810-91-v1:p1:3",
+ "response": {
+  "faithful": true,
+  "reason": "O valor de R$ 350 milhões e a relação RAP/CAPEX de 18% estão presentes no trecho citado."
+ }
+}

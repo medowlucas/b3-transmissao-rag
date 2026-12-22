@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 2.86,
+ "key": "95e0dfd12df19a94cbd90450b9d823f2ec12c8f20eff00a40ad18d82bf59618b",
+ "name": "answer:openai/gpt-oss-20b:q-021490IPE070520250158797020-88-v1:p1:1",
+ "response": {
+  "answer": "A Opportunity adquiriu 200.000 units (ALUP11) em 02 de maio de 2025 e passou a deter 5,01% das ações ordinárias da Alupar.",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

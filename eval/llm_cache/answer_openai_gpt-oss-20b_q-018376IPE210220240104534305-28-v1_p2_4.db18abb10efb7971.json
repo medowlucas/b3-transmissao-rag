@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.27,
+ "key": "db18abb10efb7971db8a67b06d5ea7c37a3de4d6c34de689d30f0b012e26c97f",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE210220240104534305-28-v1:p2:4",
+ "response": {
+  "answer": "O spread máximo anual para a Primeira Série das Debêntures da 15ª Emissão é de 0,83% ao ano.",
+  "citations": [
+   2
+  ],
+  "found": true
+ }
+}

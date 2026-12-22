@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 4.83,
+ "key": "55e3c05d55a5ec7a0ec23465833067227bd26f35c29aea7f459e028b73224512",
+ "name": "judge:openai/gpt-oss-20b:q-020257IPE020220220104459411-60-v1:p2:0",
+ "response": {
+  "faithful": true,
+  "reason": "A data de vencimento está correta no trecho citado."
+ }
+}

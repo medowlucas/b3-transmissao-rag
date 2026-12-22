@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 7.76,
+ "key": "6a38b9a336766dd14cb73904fc6a1506564275b93179882fac47cecc32ec3c5b",
+ "name": "answer:qwen3-14b:q-018376IPE150720260147499534-83-v1:p16:1",
+ "response": {
+  "answer": "O prazo de lock-up das Pessoas Sujeitas ao Lock-up é de 90 (noventa) dias contados da data de divulgação do Anúncio de Início.",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 3.3,
+ "key": "442efaf405154d74103a7b8d839691aadb62d34ed7cd8f5311e55b2324bc4009",
+ "name": "answer:openai/gpt-oss-20b:q-021490IPE311020250127906046-47-v1:p1:2",
+ "response": {
+  "answer": "A TECP recebeu do ONS os Termos de Liberação Definitivos da Fase I em 30 de outubro de 2025, representando uma Receita Anual Permitida (RAP) de R$ 16.872.340,01.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

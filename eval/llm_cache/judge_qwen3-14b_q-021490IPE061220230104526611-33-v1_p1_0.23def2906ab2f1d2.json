@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 7.07,
+ "key": "23def2906ab2f1d22324241b586e1248b17693cde8c9aceab2c81eef8690fae0",
+ "name": "judge:qwen3-14b:q-021490IPE061220230104526611-33-v1:p1:0",
+ "response": {
+  "faithful": true,
+  "reason": "A data e o valor da RAP vencedora estão corretamente citados nos trechos."
+ }
+}

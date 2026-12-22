@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.6,
+ "key": "7c9af41c890eb4209aabe2405d19b67fac003e95c08751f55dbe794cf2ffe1bb",
+ "name": "judge:qwen3-14b:q-020257IPE120320210104426712-01-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "O nome e a data citados na resposta estão presentes nos trechos."
+ }
+}

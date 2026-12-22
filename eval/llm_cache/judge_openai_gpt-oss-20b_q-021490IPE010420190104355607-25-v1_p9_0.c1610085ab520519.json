@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.42,
+ "key": "c1610085ab520519fe8692931145bce83aa6afb99611fd96dd112e932d426a35",
+ "name": "judge:openai/gpt-oss-20b:q-021490IPE010420190104355607-25-v1:p9:0",
+ "response": {
+  "faithful": false,
+  "reason": "O número citado na resposta é 1,079, mas no trecho está escrito 1.079."
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.24,
+ "key": "0f9e71a588221f34c620325ec2a0683436531a1b9945f54cf3500cc3c68cac33",
+ "name": "judge:qwen3-14b:q-018376IPE180620190104363410-63-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "A resposta cita corretamente o órgão expedidor e a extensão da linha de transmissão conforme os trechos fornecidos."
+ }
+}

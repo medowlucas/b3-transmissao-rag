@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 6.82,
+ "key": "6d5ed38ed2dcdbe2f9d408c1b0c2c98118461dd83d8125629c3a3b73cf523fe1",
+ "name": "answer:qwen3-14b:q-021490IPE231020200104412711-31-v1:p1:1",
+ "response": {
+  "answer": "A LT Juazeiro III – Ourolândia II da ETB entrou em operação comercial em jul/20 (julho de 2020)",
+  "citations": [
+   2,
+   4
+  ],
+  "found": true
+ }
+}

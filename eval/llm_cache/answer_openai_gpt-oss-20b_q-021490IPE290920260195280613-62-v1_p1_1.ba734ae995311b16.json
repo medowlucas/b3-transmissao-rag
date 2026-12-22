@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 3.66,
+ "key": "ba734ae995311b16c49ef1aa7e983a35e58bc39fa00d865afd1c80397e232771",
+ "name": "answer:openai/gpt-oss-20b:q-021490IPE290920260195280613-62-v1:p1:1",
+ "response": {
+  "answer": "A controlada Alupar Peru S.A.C. recebeu a Licença Ambiental do Projeto Puno Sur em 28 de setembro de 2026, expedida pela Diretoria Regional de Energia e Minas – DREM Puno.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

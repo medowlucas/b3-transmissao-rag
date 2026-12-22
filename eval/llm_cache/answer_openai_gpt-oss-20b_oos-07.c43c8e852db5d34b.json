@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 1.62,
+ "key": "c43c8e852db5d34baafc1f7212330cd6d9627492d926d700e59251fd9db39cff",
+ "name": "answer:openai/gpt-oss-20b:oos-07",
+ "response": {
+  "answer": "Não há informações nos trechos fornecidos sobre o rating de crédito da Sabesp.",
+  "citations": [],
+  "found": false
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.95,
+ "key": "0a0416de559edf597260bf23cf90e49d914e8ce262a5791b0e0883e2d525816f",
+ "name": "judge:qwen3-14b:q-020257IPE101120220104487505-54-v1:p1:2",
+ "response": {
+  "faithful": true,
+  "reason": "O valor da RAP total para o ciclo 2022-2023 está explicitamente mencionado no trecho citado."
+ }
+}

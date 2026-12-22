@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 8.26,
+ "key": "6ab03b7cd9a56dff2493522ccda7df4e221a3376b71d3668adb8462c7d2377e6",
+ "name": "answer:qwen3-14b:q-018376IPE221220250106475027-21-v1:p1:0",
+ "response": {
+  "answer": "A primeira etapa do sistema FACTS do tipo M-SSSC da ISA Energia tem CAPEX autorizado de R$ 75 milhões e Receita Anual Permitida (RAP) de cerca de R$ 12 milhões para o ciclo 2025/2026, instalado na subestação Ribeirão Preto.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

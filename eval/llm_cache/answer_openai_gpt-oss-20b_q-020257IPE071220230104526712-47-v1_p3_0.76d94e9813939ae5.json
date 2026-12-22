@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.39,
+ "key": "76d94e9813939ae5bea55b3b55bbbf3dca03f7443fbda177e7198dc69d54ab3d",
+ "name": "answer:openai/gpt-oss-20b:q-020257IPE071220230104526712-47-v1:p3:0",
+ "response": {
+  "answer": "Não, a incorporação de Sant'Ana, ATE III e Saíra pela Taesa não dá direito de recesso aos acionistas da Taesa.",
+  "citations": [
+   3
+  ],
+  "found": true
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 3.09,
+ "key": "e0db1c2ed1a3bcc3c6b80e5957bb4c3f8800716d870aee322f74f65e9b4302a1",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE111120240104560706-04-v1:p2:0",
+ "response": {
+  "answer": "Não há informação nos trechos fornecidos sobre a data em que a ISA Energia obteve do ONS o Termo de Liberação Parcial do projeto Minuano nem sobre a parcela da RAP garantida.",
+  "citations": [],
+  "found": false
+ }
+}

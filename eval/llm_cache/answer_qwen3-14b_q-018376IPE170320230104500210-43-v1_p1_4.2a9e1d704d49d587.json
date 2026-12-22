@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 8.0,
+ "key": "2a9e1d704d49d58730d830f919e965fd4d9e301a2ba1af16beea7c75c770b7e3",
+ "name": "answer:qwen3-14b:q-018376IPE170320230104500210-43-v1:p1:4",
+ "response": {
+  "answer": "O spread (sobretaxa) sobre o DI das debêntures da 13ª emissão é de 1,50% ao ano, base 252 dias úteis.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

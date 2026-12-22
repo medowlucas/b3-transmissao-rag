@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 8.92,
+ "key": "fa24ac86b97ec5b84fb5e9a160b586f523b8f93025864d268b61729e655be80c",
+ "name": "answer:qwen3-14b:q-020257IPE210220190104351711-31-v1:p1:0",
+ "response": {
+  "answer": "O volume da 1ª emissão de debêntures da Janaúba foi R$224.000.000,00, com remuneração de IPCA + 4,5% ao ano e vencimento em 15 de julho de 2033 [2].",
+  "citations": [
+   2
+  ],
+  "found": true
+ }
+}

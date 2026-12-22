@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 10.95,
+ "key": "78392113700aab758a2f60ab71f13cdd2e76a3368db27771cb9fefa84b105212",
+ "name": "answer:qwen3-14b:q-018376IPE111120240104560706-04-v1:p2:0",
+ "response": {
+  "answer": "A ISA Energia obteve do ONS o Termo de Liberação Provisório (TLP) para o projeto Minuano em 08 de novembro de 2024, mas os trechos não especificam a parcela da RAP garantida por esse termo.",
+  "citations": [
+   1,
+   3
+  ],
+  "found": true
+ }
+}

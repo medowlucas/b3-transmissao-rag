@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 7.37,
+ "key": "c74ad4a10e3ff6d578523681743ad993097b7c97316ea2be7091cbc1b9ed66fe",
+ "name": "judge:qwen3-14b:q-021490IPE081220210104453805-40-v1:p1:0",
+ "response": {
+  "faithful": true,
+  "reason": "A porcentagem de participação relevante de 6,05% está claramente mencionada nos trechos citados."
+ }
+}

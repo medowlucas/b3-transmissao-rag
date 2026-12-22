@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.56,
+ "key": "958ed272aa39ad4f87f0055d6fa9714033b85f8a0146e0c13b165fb8478253ae",
+ "name": "judge:qwen3-14b:q-021490IPE170920210104445607-67-v1:p1:0",
+ "response": {
+  "faithful": true,
+  "reason": "O valor da RAP citado na resposta está presente no trecho."
+ }
+}

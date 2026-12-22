@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 3.67,
+ "key": "c66e0ebec768fab550b26eef6b1f4712faa307c5172af84b5a43eaf38cf53a76",
+ "name": "answer:openai/gpt-oss-20b:q-021490IPE061220230104526611-33-v1:p1:0",
+ "response": {
+  "answer": "A Alupar comunicou que sua controlada Alupar Colombia S.A.S. venceu o leilão UPME 07/21 na Colômbia em 2023-12-06 e a RAP vencedora foi US$ 6.178.000,00.",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

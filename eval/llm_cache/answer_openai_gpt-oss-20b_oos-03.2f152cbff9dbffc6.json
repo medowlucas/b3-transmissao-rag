@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 1.88,
+ "key": "2f152cbff9dbffc63a461c68ed101054b0c5bb3a76d5941d34370cf0c9e7c55a",
+ "name": "answer:openai/gpt-oss-20b:oos-03",
+ "response": {
+  "answer": "Não há informação sobre o P/L atual da Taesa nos trechos fornecidos.",
+  "citations": [],
+  "found": false
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.26,
+ "key": "8494b4813ee45f58a0b2044f32e416fe6e9f5655b6f0f8043080ccae5cc627de",
+ "name": "judge:openai/gpt-oss-20b:q-021490IPE180520260184981952-60-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "O número de ações preferenciais citado na resposta está presente nos trechos."
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.72,
+ "key": "dc784d56b1efc378f06d9b37d621b83ea2b98cd32e8ca6a37e049b41539a56e8",
+ "name": "judge:qwen3-14b:q-021490IPE231020200104412711-31-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "A data de operação comercial está presente no trecho citado."
+ }
+}

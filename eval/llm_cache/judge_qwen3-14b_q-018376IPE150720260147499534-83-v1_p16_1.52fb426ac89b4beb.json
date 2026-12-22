@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 7.08,
+ "key": "52fb426ac89b4beb9f4ab7e42e6825eefa9e79d51a8e46c7d1205e700c316b9b",
+ "name": "judge:qwen3-14b:q-018376IPE150720260147499534-83-v1:p16:1",
+ "response": {
+  "faithful": true,
+  "reason": "O prazo de lock-up de 90 dias está claramente mencionado nos trechos citados."
+ }
+}

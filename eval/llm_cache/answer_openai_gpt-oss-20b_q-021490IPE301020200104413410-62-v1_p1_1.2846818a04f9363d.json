@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.6,
+ "key": "2846818a04f9363d4c27555bbccc9e4500739da976d6aeca2a60940511ee24ae",
+ "name": "answer:openai/gpt-oss-20b:q-021490IPE301020200104413410-62-v1:p1:1",
+ "response": {
+  "answer": "A Transmissora Paraíso de Energia (TPE) obteve o Termo de Liberação de Receita (TLR) em 30 de outubro de 2020 e o projeto adiciona uma Receita Anual Permitida (RAP) de R$ 243,4 milhões ao ano.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

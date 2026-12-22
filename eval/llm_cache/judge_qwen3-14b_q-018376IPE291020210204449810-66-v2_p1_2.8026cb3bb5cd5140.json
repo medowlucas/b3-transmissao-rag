@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.23,
+ "key": "8026cb3bb5cd51404e0ae2d0e23a50590705c03ef85e6669fe5bc80305077337",
+ "name": "judge:qwen3-14b:q-018376IPE291020210204449810-66-v2:p1:2",
+ "response": {
+  "faithful": true,
+  "reason": "O comprimento das linhas de transmissão associadas ao projeto é de seis quilômetros está presente nos trechos citados."
+ }
+}

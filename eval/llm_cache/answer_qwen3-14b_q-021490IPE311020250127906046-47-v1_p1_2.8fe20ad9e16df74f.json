@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 16.89,
+ "key": "8fe20ad9e16df74f744336271b0640af2dbf4b6b2933180dc4a3f215697e2634",
+ "name": "answer:qwen3-14b:q-021490IPE311020250127906046-47-v1:p1:2",
+ "response": {
+  "answer": "A TECP recebeu os Termos de Liberação Definitivos da Fase I em 30 de outubro de 2025, correspondentes a uma Receita Anual Permitida (RAP) de R$ 16.872.340,01 (equivalente a 21,24% da RAP do ciclo tarifário 2025/2026)",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

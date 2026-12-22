@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 1.99,
+ "key": "e5f5a9a739cd98c0c07f8cfbe27a3b96ca6572ab051ad77a086e38cf2844614d",
+ "name": "answer:openai/gpt-oss-20b:q-020257IPE300620220104474211-41-v1:p1:1",
+ "response": {
+  "answer": "R$ 243.153.130,38",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

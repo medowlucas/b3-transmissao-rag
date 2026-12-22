@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.84,
+ "key": "4453d73a910406bcf1c450580ee3b55db2026ba09232b04fea090376d7f963f3",
+ "name": "judge:qwen3-14b:q-020257IPE100820260152134455-42-v1:p1:0",
+ "response": {
+  "faithful": false,
+  "reason": "O órgão concedente está correto, mas o prazo de energização não está nos trechos."
+ }
+}

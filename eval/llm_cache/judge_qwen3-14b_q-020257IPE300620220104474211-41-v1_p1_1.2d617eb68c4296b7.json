@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 19.29,
+ "key": "2d617eb68c4296b7cf44aaf16907df69dbe27be569fdc42d2339c47c3d6c92a9",
+ "name": "judge:qwen3-14b:q-020257IPE300620220104474211-41-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "O valor do CAPEX ANEEL para o lote 10 está claramente indicado no trecho citado como R$ 243.153.130,38."
+ }
+}

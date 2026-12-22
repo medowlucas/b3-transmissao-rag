@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 4.7,
+ "key": "69c78aabf046f850719d05ebfb8dceee55374cf4f7159610a4c82eb1e245d62d",
+ "name": "judge:qwen3-14b:q-021490IPE141220210104454411-75-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "A resposta cita fielmente os trechos mencionados."
+ }
+}

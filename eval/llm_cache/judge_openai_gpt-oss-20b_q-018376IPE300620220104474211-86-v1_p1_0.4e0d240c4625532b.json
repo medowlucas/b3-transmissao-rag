@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.13,
+ "key": "4e0d240c4625532b9eb3df80ca15b8a248ff8599c41b292ec34461f0f1ced4a4",
+ "name": "judge:openai/gpt-oss-20b:q-018376IPE300620220104474211-86-v1:p1:0",
+ "response": {
+  "faithful": true,
+  "reason": "O valor do RAP adicionado está claramente mencionado nos trechos citados."
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 11.08,
+ "key": "c2b33ea7f99dc9deb38dcd4081af7919070b460505eec86e7675893762073e1e",
+ "name": "judge:openai/gpt-oss-20b:q-018376IPE300620200104401211-37-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "O valor da RAP revisada para o ciclo 18/19 está presente no trecho citado."
+ }
+}

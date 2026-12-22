@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 1.5,
+ "key": "de5586e9029b37201675cdc161fa46742d06330378de2ceba8a76c0166f9b8c4",
+ "name": "answer:openai/gpt-oss-20b:q-021490IPE131120190104378211-36-v1:p1:3",
+ "response": {
+  "answer": "",
+  "citations": [],
+  "found": false
+ }
+}

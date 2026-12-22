@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.79,
+ "key": "725a46b212d62e605fcda9b6a5fe257b5f2f3ce440a7f166b827dd51f6ad093d",
+ "name": "judge:qwen3-14b:q-020257IPE090420200104393012-26-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "A data citada na resposta (23 de março de 2021) está presente no trecho."
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 8.24,
+ "key": "6391d5eed76dac777f7ffc6bc12f736dd4beec4d45c01b5c9caeceda2639eb0d",
+ "name": "answer:qwen3-14b:q-020257IPE280820190104370505-30-v1:p2:0",
+ "response": {
+  "answer": "A porcentagem estimada do financiamento destinada ao projeto Aimorés na 7ª emissão de debêntures simples, não conversíveis em ações, da Taesa é de 26,67%.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

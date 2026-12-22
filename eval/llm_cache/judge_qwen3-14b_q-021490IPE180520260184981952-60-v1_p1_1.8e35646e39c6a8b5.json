@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.14,
+ "key": "8e35646e39c6a8b56802216967d980acbf1a813d3d8c3f6ea0d6643121e10d8c",
+ "name": "judge:qwen3-14b:q-021490IPE180520260184981952-60-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "O número de ações preferenciais da Alupar detidas pela BlackRock em 13 de maio de 2026 está claramente mencionado no trecho citado."
+ }
+}

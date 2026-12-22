@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 4.27,
+ "key": "9b5115f76fe70995b764477d55b40509092063bcaeb5dd700f7f72041da88ea3",
+ "name": "answer:openai/gpt-oss-20b:q-020257IPE270420240104537811-30-v1:p1:2",
+ "response": {
+  "answer": "Na assembleia de debenturistas da 6ª emissão, o penhor de ações da Miracema foi substituído por um penhor pela Companhia sobre a totalidade das ações de emissão da Tangará Transmissora de Energia Elétrica S.A. e por uma conta vinculada onde serão depositados os recursos oriundos dos Direitos Adicionais a serem pagos/distribuídos pela Tangará.",
+  "citations": [
+   2
+  ],
+  "found": true
+ }
+}

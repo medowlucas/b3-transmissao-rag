@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 7.15,
+ "key": "cf046499b1348023a42373d7a4b664a846bd3a70ab0b5f6f437b63aba4a3acd7",
+ "name": "judge:qwen3-14b:q-018376IPE191120190104378805-11-v1:p1:3",
+ "response": {
+  "faithful": true,
+  "reason": "O número de debêntures inicialmente oferecidas está presente nos trechos citados."
+ }
+}

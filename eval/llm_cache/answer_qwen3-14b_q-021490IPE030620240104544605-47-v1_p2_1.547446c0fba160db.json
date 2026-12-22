@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 10.15,
+ "key": "547446c0fba160db417e53903ba79cd4cad2aac32f360a9010af980eeb7e717c",
+ "name": "answer:qwen3-14b:q-021490IPE030620240104544605-47-v1:p2:1",
+ "response": {
+  "answer": "",
+  "citations": [],
+  "found": false
+ }
+}

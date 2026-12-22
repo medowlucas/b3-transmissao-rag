@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.4,
+ "key": "78f60be5ef9b53ac24ca650cbaa599cf8fa4fa2c76fe80992bcc2405f3bd590f",
+ "name": "answer:qwen3-14b:q-021490IPE090420210104429600-70-v1:p6:1",
+ "response": {
+  "answer": "A garantia firme de liquidação é uma obrigação individual e não solidária dos Coordenadores da Oferta, que se comprometem a liquidar as Units subscritas/adquiridas, porém não liquidadas pelos investidores na Data de Liquidação, na proporção e até os limites individuais assumidos por cada um, conforme indicado no Contrato de Colocação.",
+  "citations": [
+   1,
+   2,
+   4
+  ],
+  "found": true
+ }
+}

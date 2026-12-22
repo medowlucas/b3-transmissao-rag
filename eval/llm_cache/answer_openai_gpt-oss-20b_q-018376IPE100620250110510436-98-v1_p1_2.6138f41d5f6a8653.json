@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 1.38,
+ "key": "6138f41d5f6a865354d0488e65c7f3fe1b2aac88a6e6d931deb91c26483540a4",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE100620250110510436-98-v1:p1:2",
+ "response": {
+  "answer": "R$ 1.220 milhões",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

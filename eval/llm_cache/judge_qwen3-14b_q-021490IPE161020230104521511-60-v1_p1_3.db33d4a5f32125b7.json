@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.25,
+ "key": "db33d4a5f32125b7aa6e651f2d11f9e3f088d0e2562972dc173355ea030756da",
+ "name": "judge:qwen3-14b:q-021490IPE161020230104521511-60-v1:p1:3",
+ "response": {
+  "faithful": true,
+  "reason": "O nome Vinicius Casagrande Canheu está presente nos trechos citados."
+ }
+}

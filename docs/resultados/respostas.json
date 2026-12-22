@@ -1,0 +1,693 @@
+{
+  "agreement": {
+    "accuracy": {
+      "ci_high": 1.0,
+      "ci_low": 0.9,
+      "metric": "accuracy",
+      "value": 0.9666666666666667
+    },
+    "ignored": 0,
+    "kappa": {
+      "ci_high": 1.0,
+      "ci_low": 0.0,
+      "metric": "kappa",
+      "value": 0.6511627906976744
+    },
+    "n_labels": 30
+  },
+  "answers": {
+    "openai/gpt-oss-20b": {
+      "oos-01": {
+        "faithful": null,
+        "found": false
+      },
+      "oos-02": {
+        "faithful": null,
+        "found": false
+      },
+      "oos-03": {
+        "faithful": null,
+        "found": false
+      },
+      "oos-07": {
+        "faithful": null,
+        "found": false
+      },
+      "oos-08": {
+        "faithful": null,
+        "found": false
+      },
+      "oos-09": {
+        "faithful": null,
+        "found": false
+      },
+      "oos-10": {
+        "faithful": null,
+        "found": false
+      },
+      "q-018376IPE031220200104416805-11-v1:p1:3": {
+        "faithful": null,
+        "found": false
+      },
+      "q-018376IPE040720220204465805-91-v2:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE051220250152903260-49-v1:p1:4": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE061120230104523605-76-v1:p2:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE071120240104560306-27-v1:p2:1": {
+        "faithful": false,
+        "found": true
+      },
+      "q-018376IPE100620250110510436-98-v1:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE111120240104560706-04-v1:p2:0": {
+        "faithful": null,
+        "found": false
+      },
+      "q-018376IPE111220200104417611-45-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE150120260181972796-66-v1:p2:5": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE150720260147499534-83-v1:p16:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE170320230104500210-43-v1:p1:4": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE180620190104363410-63-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE191120190104378805-11-v1:p1:3": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE210220240104534305-28-v1:p2:4": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE221220250106475027-21-v1:p1:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE261020200104413011-76-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE280120260173918996-23-v1:p1:4": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE280620190104364409-57-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE281120230104525810-91-v1:p1:3": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE281220230104528811-01-v1:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE291020210104449810-66-v1:p1:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE291020210204449810-66-v2:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE300620200104401211-37-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE300620220104474211-86-v1:p1:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE020220220104459411-60-v1:p2:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE050420240104538712-85-v1:p2:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE071220230104526712-47-v1:p3:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE090420200104393012-26-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE091020250142698583-50-v1:p4:2": {
+        "faithful": null,
+        "found": false
+      },
+      "q-020257IPE100820260152134455-42-v1:p1:0": {
+        "faithful": false,
+        "found": true
+      },
+      "q-020257IPE101120220104487505-54-v1:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE120320210104426712-01-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE140220190104387511-35-v1:p1:3": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE151020260129510075-17-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE161220250142004770-64-v1:p2:7": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE181120200104415312-73-v1:p2:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE200320240104537112-02-v1:p2:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE201220190104381911-15-v1:p2:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE210220190104351711-31-v1:p1:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE210520210304433706-02-v3:p2:3": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE270320260116978449-34-v1:p2:0": {
+        "faithful": null,
+        "found": false
+      },
+      "q-020257IPE270420240104537811-30-v1:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE280820190104370505-30-v1:p2:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE300620220104474211-41-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE010420190104355607-25-v1:p9:0": {
+        "faithful": false,
+        "found": true
+      },
+      "q-021490IPE030620240104544605-47-v1:p2:1": {
+        "faithful": null,
+        "found": false
+      },
+      "q-021490IPE030620240104544605-74-v1:p1:6": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE050920240104554005-71-v1:p1:1": {
+        "faithful": null,
+        "found": false
+      },
+      "q-021490IPE061220230104526611-33-v1:p1:0": {
+        "faithful": false,
+        "found": true
+      },
+      "q-021490IPE070520250158797020-88-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE081220210104453805-40-v1:p1:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE090420210104429600-70-v1:p6:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE111220230104527111-50-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE131020260144643354-89-v1:p2:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE131120190104378211-36-v1:p1:3": {
+        "faithful": null,
+        "found": false
+      },
+      "q-021490IPE140220220104460611-29-v1:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE141220210104454411-75-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE150120250104567206-27-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE151020190104375310-90-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE161020230104521511-60-v1:p1:3": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE170920210104445607-67-v1:p1:0": {
+        "faithful": null,
+        "found": false
+      },
+      "q-021490IPE180520260184981952-60-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE191220220104491411-22-v1:p2:5": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE231020200104412711-31-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE250820230104516311-07-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE290920260195280613-62-v1:p1:1": {
+        "faithful": false,
+        "found": true
+      },
+      "q-021490IPE301020200104413410-62-v1:p1:1": {
+        "faithful": false,
+        "found": true
+      },
+      "q-021490IPE311020250127906046-47-v1:p1:2": {
+        "faithful": true,
+        "found": true
+      }
+    },
+    "qwen3-14b": {
+      "oos-01": {
+        "faithful": null,
+        "found": false
+      },
+      "oos-02": {
+        "faithful": null,
+        "found": false
+      },
+      "oos-03": {
+        "faithful": null,
+        "found": false
+      },
+      "oos-07": {
+        "faithful": null,
+        "found": false
+      },
+      "oos-08": {
+        "faithful": null,
+        "found": false
+      },
+      "oos-09": {
+        "faithful": null,
+        "found": false
+      },
+      "oos-10": {
+        "faithful": null,
+        "found": false
+      },
+      "q-018376IPE031220200104416805-11-v1:p1:3": {
+        "faithful": null,
+        "found": false
+      },
+      "q-018376IPE040720220204465805-91-v2:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE051220250152903260-49-v1:p1:4": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE061120230104523605-76-v1:p2:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE071120240104560306-27-v1:p2:1": {
+        "faithful": false,
+        "found": true
+      },
+      "q-018376IPE100620250110510436-98-v1:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE111120240104560706-04-v1:p2:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE111220200104417611-45-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE150120260181972796-66-v1:p2:5": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE150720260147499534-83-v1:p16:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE170320230104500210-43-v1:p1:4": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE180620190104363410-63-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE191120190104378805-11-v1:p1:3": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE210220240104534305-28-v1:p2:4": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE221220250106475027-21-v1:p1:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE261020200104413011-76-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE280120260173918996-23-v1:p1:4": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE280620190104364409-57-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE281120230104525810-91-v1:p1:3": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE281220230104528811-01-v1:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE291020210104449810-66-v1:p1:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE291020210204449810-66-v2:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE300620200104401211-37-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-018376IPE300620220104474211-86-v1:p1:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE020220220104459411-60-v1:p2:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE050420240104538712-85-v1:p2:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE071220230104526712-47-v1:p3:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE090420200104393012-26-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE091020250142698583-50-v1:p4:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE100820260152134455-42-v1:p1:0": {
+        "faithful": false,
+        "found": true
+      },
+      "q-020257IPE101120220104487505-54-v1:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE120320210104426712-01-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE140220190104387511-35-v1:p1:3": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE151020260129510075-17-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE161220250142004770-64-v1:p2:7": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE181120200104415312-73-v1:p2:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE200320240104537112-02-v1:p2:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE201220190104381911-15-v1:p2:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE210220190104351711-31-v1:p1:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE210520210304433706-02-v3:p2:3": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE270320260116978449-34-v1:p2:0": {
+        "faithful": null,
+        "found": false
+      },
+      "q-020257IPE270420240104537811-30-v1:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE280820190104370505-30-v1:p2:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-020257IPE300620220104474211-41-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE010420190104355607-25-v1:p9:0": {
+        "faithful": null,
+        "found": false
+      },
+      "q-021490IPE030620240104544605-47-v1:p2:1": {
+        "faithful": null,
+        "found": false
+      },
+      "q-021490IPE030620240104544605-74-v1:p1:6": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE050920240104554005-71-v1:p1:1": {
+        "faithful": null,
+        "found": false
+      },
+      "q-021490IPE061220230104526611-33-v1:p1:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE070520250158797020-88-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE081220210104453805-40-v1:p1:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE090420210104429600-70-v1:p6:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE111220230104527111-50-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE131020260144643354-89-v1:p2:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE131120190104378211-36-v1:p1:3": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE140220220104460611-29-v1:p1:2": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE141220210104454411-75-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE150120250104567206-27-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE151020190104375310-90-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE161020230104521511-60-v1:p1:3": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE170920210104445607-67-v1:p1:0": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE180520260184981952-60-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE191220220104491411-22-v1:p2:5": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE231020200104412711-31-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE250820230104516311-07-v1:p1:1": {
+        "faithful": true,
+        "found": true
+      },
+      "q-021490IPE290920260195280613-62-v1:p1:1": {
+        "faithful": false,
+        "found": true
+      },
+      "q-021490IPE301020200104413410-62-v1:p1:1": {
+        "faithful": false,
+        "found": true
+      },
+      "q-021490IPE311020250127906046-47-v1:p1:2": {
+        "faithful": true,
+        "found": true
+      }
+    }
+  },
+  "comparison": {
+    "ci_high": 0.0,
+    "ci_low": -0.05084745762711865,
+    "label": "openai/gpt-oss-20b − qwen3-14b",
+    "metric": "faithful_difference",
+    "value": -0.01694915254237288
+  },
+  "failures": {
+    "openai/gpt-oss-20b": {},
+    "qwen3-14b": {}
+  },
+  "judge": "mistral-small-3.2-24b-instruct-2506",
+  "n": 75,
+  "retriever": "hybrid:text-embedding-bge-m3",
+  "runs": {
+    "openai/gpt-oss-20b": {
+      "answered": {
+        "ci_high": 0.9558823529411765,
+        "ci_low": 0.7941176470588235,
+        "metric": "answered",
+        "value": 0.8823529411764706
+      },
+      "cites_source": {
+        "ci_high": 0.9666666666666667,
+        "ci_low": 0.8166666666666667,
+        "metric": "cites_source",
+        "value": 0.9
+      },
+      "faithful": {
+        "ci_high": 0.9666666666666667,
+        "ci_low": 0.8166666666666667,
+        "metric": "faithful",
+        "value": 0.9
+      },
+      "refuses_out_of_scope": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "metric": "refuses_out_of_scope",
+        "value": 1.0
+      }
+    },
+    "qwen3-14b": {
+      "answered": {
+        "ci_high": 0.9852941176470589,
+        "ci_low": 0.8529411764705882,
+        "metric": "answered",
+        "value": 0.9264705882352942
+      },
+      "cites_source": {
+        "ci_high": 0.9841269841269841,
+        "ci_low": 0.8571428571428571,
+        "metric": "cites_source",
+        "value": 0.9206349206349206
+      },
+      "faithful": {
+        "ci_high": 0.9841269841269841,
+        "ci_low": 0.873015873015873,
+        "metric": "faithful",
+        "value": 0.9365079365079365
+      },
+      "refuses_out_of_scope": {
+        "ci_high": 1.0,
+        "ci_low": 1.0,
+        "metric": "refuses_out_of_scope",
+        "value": 1.0
+      }
+    }
+  },
+  "split": "test"
+}

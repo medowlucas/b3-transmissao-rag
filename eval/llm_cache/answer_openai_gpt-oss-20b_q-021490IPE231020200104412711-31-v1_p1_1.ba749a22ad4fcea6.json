@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.75,
+ "key": "ba749a22ad4fcea69eb4d5964c47142ea1fa630a1dc826ce6098f48ef8f47e9f",
+ "name": "answer:openai/gpt-oss-20b:q-021490IPE231020200104412711-31-v1:p1:1",
+ "response": {
+  "answer": "A LT Juazeiro III – Ourolândia II entrou em operação comercial em 24 de julho de 2020.",
+  "citations": [
+   4
+  ],
+  "found": true
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 7.4,
+ "key": "f7362692ab0c36d501ec7eb35ee2b76a881414cdaad954de40a5a9476e781946",
+ "name": "judge:openai/gpt-oss-20b:q-021490IPE301020200104413410-62-v1:p1:1",
+ "response": {
+  "faithful": false,
+  "reason": "A data citada na resposta é 30 de outubro de 2020, mas o trecho menciona 25 de outubro de 2020."
+ }
+}

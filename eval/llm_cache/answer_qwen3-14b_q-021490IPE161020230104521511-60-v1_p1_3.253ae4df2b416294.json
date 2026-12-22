@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 8.43,
+ "key": "253ae4df2b41629454dff31f772f908a29b1d2023ba2efe7b8998138e7ec7427",
+ "name": "answer:qwen3-14b:q-021490IPE161020230104521511-60-v1:p1:3",
+ "response": {
+  "answer": "O nome do novo conselheiro de administração eleito pela Alupar em 16 de outubro de 2023 foi Sr. Vinicius Casagrande Canheu",
+  "citations": [
+   2,
+   3
+  ],
+  "found": true
+ }
+}

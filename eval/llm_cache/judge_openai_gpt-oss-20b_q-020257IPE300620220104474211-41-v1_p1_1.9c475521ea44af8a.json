@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.6,
+ "key": "9c475521ea44af8a232ab5b8eb7de31fe7931a5ecc310d5d4cedf8d749a28a90",
+ "name": "judge:openai/gpt-oss-20b:q-020257IPE300620220104474211-41-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "O valor do CAPEX ANEEL para o lote 10 está claramente indicado no trecho citado."
+ }
+}

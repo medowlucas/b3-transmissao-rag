@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 3.81,
+ "key": "22e59d203dab541fa345ae64c4689d7943e8f6b2b72f339d566c6482f74d6621",
+ "name": "answer:openai/gpt-oss-20b:q-020257IPE210220190104351711-31-v1:p1:0",
+ "response": {
+  "answer": "Volume da oferta: R$224.000.000,00; Remuneração: IPCA + 4,5% ao ano; Vencimento: 15 de julho de 2033.",
+  "citations": [
+   2
+  ],
+  "found": true
+ }
+}

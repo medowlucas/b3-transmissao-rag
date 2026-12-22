@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 10.98,
+ "key": "92076b495199a9b74a9ff2f669dc95e57bce572fb14ce7e29c3afbcd2bfab8ce",
+ "name": "judge:openai/gpt-oss-20b:q-020257IPE101120220104487505-54-v1:p1:2",
+ "response": {
+  "faithful": true,
+  "reason": "O valor da RAP total para o ciclo 2022-2023 está presente no trecho citado."
+ }
+}

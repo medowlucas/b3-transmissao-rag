@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 7.24,
+ "key": "d8545799368957127773e1da1d40dd309a53fa8d3b83076294a8b15b644b2532",
+ "name": "judge:openai/gpt-oss-20b:q-018376IPE061120230104523605-76-v1:p2:1",
+ "response": {
+  "faithful": true,
+  "reason": "A participação de 35,7% está explicitamente mencionada no trecho citado."
+ }
+}

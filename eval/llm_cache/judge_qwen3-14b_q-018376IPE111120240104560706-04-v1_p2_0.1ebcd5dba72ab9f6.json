@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.37,
+ "key": "1ebcd5dba72ab9f6a24457f75cf70e07317f3d57bacdf05892364a78bf677e2d",
+ "name": "judge:qwen3-14b:q-018376IPE111120240104560706-04-v1:p2:0",
+ "response": {
+  "faithful": true,
+  "reason": "A data citada na resposta está presente nos trechos e a omissão da parcela da RAP não torna a resposta infiel."
+ }
+}

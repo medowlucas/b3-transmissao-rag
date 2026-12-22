@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.87,
+ "key": "1cab196df14d3006c01b60b0eaf3a712ae6dc7ff79baa4cdf4228001b1d30b6c",
+ "name": "judge:openai/gpt-oss-20b:q-018376IPE291020210204449810-66-v2:p1:2",
+ "response": {
+  "faithful": true,
+  "reason": "O trecho menciona explicitamente 'seis quilômetros de linhas de transmissão'."
+ }
+}

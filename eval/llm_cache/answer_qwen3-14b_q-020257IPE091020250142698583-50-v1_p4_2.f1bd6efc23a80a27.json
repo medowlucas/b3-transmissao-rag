@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.06,
+ "key": "f1bd6efc23a80a274fe7af4c710e7e7c8e6b3f19873dc419d1d3559f4c6196e6",
+ "name": "answer:qwen3-14b:q-020257IPE091020250142698583-50-v1:p4:2",
+ "response": {
+  "answer": "O valor nominal unitário das debêntures é R$ 1.000,00 (mil reais). A remuneração acumulada não está especificada numericamente nos trechos fornecidos, apenas mencionada como calculada pro rata temporis desde a data de pagamento da remuneração imediatamente anterior até a data de liquidação da aquisição.",
+  "citations": [
+   1,
+   3,
+   4
+  ],
+  "found": true
+ }
+}

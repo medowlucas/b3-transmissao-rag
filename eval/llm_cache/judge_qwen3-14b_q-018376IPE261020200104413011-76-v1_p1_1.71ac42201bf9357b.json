@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 10.06,
+ "key": "71ac42201bf9357b88c41e490a02f6c4e4c38749cf3cb639a6537265882f0dbc",
+ "name": "judge:qwen3-14b:q-018376IPE261020200104413011-76-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "O comprimento da linha de transmissão Nova Porto Primavera (PR) – Rosana (SP), executada pela IE Tibagi, é de 18km está escrito nos trechos citados."
+ }
+}

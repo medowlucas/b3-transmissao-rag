@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.6,
+ "key": "f10e179b7e41e9a925b615d2780e960c67b54e1813607498e9ac3f26813ca562",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE051220250152903260-49-v1:p1:4",
+ "response": {
+  "answer": "07 de abril de 2022",
+  "citations": [
+   3
+  ],
+  "found": true
+ }
+}

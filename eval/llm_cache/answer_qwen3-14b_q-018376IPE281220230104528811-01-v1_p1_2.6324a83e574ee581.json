@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 11.46,
+ "key": "6324a83e574ee5812b8e7dd580ea40c9151c8f5f631112d96fe43e04653a82f1",
+ "name": "answer:qwen3-14b:q-018376IPE281220230104528811-01-v1:p1:2",
+ "response": {
+  "answer": "A data de efetivação da renúncia do Sr. Juan Emilio Posada Echeverri ao Conselho de Administração é 02 de janeiro de 2024.",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

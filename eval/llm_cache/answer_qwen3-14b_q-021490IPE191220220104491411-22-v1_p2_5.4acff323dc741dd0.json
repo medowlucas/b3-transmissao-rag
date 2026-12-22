@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 9.69,
+ "key": "4acff323dc741dd02b69c88d8e795a67d93086c6792c60b69ae8a67e4743bdec",
+ "name": "answer:qwen3-14b:q-021490IPE191220220104491411-22-v1:p2:5",
+ "response": {
+  "answer": "A Alupar disse ter divulgado fatos relevantes: (i) em 6 de dezembro de 2022, a aprovação da alteração do percentual do lucro líquido a ser distribuído como dividendo obrigatório; e (ii) em 16 de dezembro de 2022, a vitória no Lote 06 do Leilão 02/2022 – ANEEL pelo consórcio Olympus XIV.",
+  "citations": [
+   3
+  ],
+  "found": true
+ }
+}

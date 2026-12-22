@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 10.34,
+ "key": "a17ad0b84bdacf0e69733ee764f89a1677ed2d56a8978f7790cf50f02bb04177",
+ "name": "answer:qwen3-14b:q-018376IPE291020210104449810-66-v1:p1:0",
+ "response": {
+  "answer": "A subestação Lorena passou a ter direito a receita retroativa ao dia 22 de outubro, conforme o TLD complementar emitido pelo ONS em 29 de outubro de 2021.",
+  "citations": [
+   2,
+   4
+  ],
+  "found": true
+ }
+}

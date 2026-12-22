@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 1.85,
+ "key": "bfe7653536c326b61fabf86d2a887c147f3b9a2cdc26ff8a48424605468d58ad",
+ "name": "answer:openai/gpt-oss-20b:q-020257IPE201220190104381911-15-v1:p2:0",
+ "response": {
+  "answer": "R$ 3,5 bilhões de investimentos e R$ 607 milhões de RAP",
+  "citations": [
+   2
+  ],
+  "found": true
+ }
+}

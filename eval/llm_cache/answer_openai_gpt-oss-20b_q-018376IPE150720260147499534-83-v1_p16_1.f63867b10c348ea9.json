@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 1.92,
+ "key": "f63867b10c348ea947e7716998c85353e34680720c5a0d9d9791500e2d1c79fd",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE150720260147499534-83-v1:p16:1",
+ "response": {
+  "answer": "90 (noventa) dias contados da data de divulgação do Anúncio de Início",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

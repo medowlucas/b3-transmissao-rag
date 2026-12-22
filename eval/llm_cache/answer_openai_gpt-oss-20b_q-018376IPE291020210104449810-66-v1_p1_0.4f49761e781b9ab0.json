@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.23,
+ "key": "4f49761e781b9ab0af046e6ef966c562172fe506d2666655dabf6bb212cb8f63",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE291020210104449810-66-v1:p1:0",
+ "response": {
+  "answer": "A subestação Lorena passou a ter direito à receita retroativa ao dia 22 de outubro.",
+  "citations": [
+   2
+  ],
+  "found": true
+ }
+}

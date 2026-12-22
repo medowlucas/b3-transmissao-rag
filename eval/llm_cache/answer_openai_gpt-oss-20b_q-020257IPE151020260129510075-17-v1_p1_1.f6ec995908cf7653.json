@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.13,
+ "key": "f6ec995908cf76537949f671356696d2c378269352c6a7ef608e5c2ee045fbe9",
+ "name": "answer:openai/gpt-oss-20b:q-020257IPE151020260129510075-17-v1:p1:1",
+ "response": {
+  "answer": "Diretor de Implantação",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

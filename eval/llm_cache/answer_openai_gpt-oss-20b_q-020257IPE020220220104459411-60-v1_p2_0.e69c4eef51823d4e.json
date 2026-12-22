@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 1.87,
+ "key": "e69c4eef51823d4e7a5994be0dd5b83c62547b5d642bbf88caefba2e18381a0f",
+ "name": "answer:openai/gpt-oss-20b:q-020257IPE020220220104459411-60-v1:p2:0",
+ "response": {
+  "answer": "15 de janeiro de 2027",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

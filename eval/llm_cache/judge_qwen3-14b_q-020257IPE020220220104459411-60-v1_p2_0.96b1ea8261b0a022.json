@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.26,
+ "key": "96b1ea8261b0a022997fc8df4155c7a23fa24c82a93f7bcb87a8d53bdf67cb37",
+ "name": "judge:qwen3-14b:q-020257IPE020220220104459411-60-v1:p2:0",
+ "response": {
+  "faithful": true,
+  "reason": "A data de vencimento está correta no trecho citado."
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.74,
+ "key": "627de5c7c127ee8ec0ca04a097368180f5f447b36f5286a75d360fc981da8387",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE280620190104364409-57-v1:p1:1",
+ "response": {
+  "answer": "O investimento ANEEL previsto é de R$ 602 milhões, com Receita Anual Permitida (RAP) de R$ 54 milhões.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

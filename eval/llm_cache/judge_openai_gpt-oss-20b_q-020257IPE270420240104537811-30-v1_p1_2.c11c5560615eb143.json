@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 4.96,
+ "key": "c11c5560615eb14322f778fc9673f48b6e74b1a052a457d9e5f4d78bf94d1e78",
+ "name": "judge:openai/gpt-oss-20b:q-020257IPE270420240104537811-30-v1:p1:2",
+ "response": {
+  "faithful": true,
+  "reason": "A resposta está completamente baseada nos trechos citados."
+ }
+}

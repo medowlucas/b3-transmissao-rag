@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 7.17,
+ "key": "e1c5539cf7d476cc5c1e2940364f95e16649d49ac8829b8726c17ecd1ed53428",
+ "name": "judge:qwen3-14b:q-021490IPE111220230104527111-50-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "A mudança ocorreu devido ao rodízio obrigatório de auditores independentes após o decurso do prazo de 5 anos previsto na regulamentação."
+ }
+}

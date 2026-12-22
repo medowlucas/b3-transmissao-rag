@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 9.25,
+ "key": "192f47f208eda0e79d39461c3a3e0dce6743f9b42eef541c5c7d772cd4b949d7",
+ "name": "answer:qwen3-14b:q-021490IPE131020260144643354-89-v1:p2:0",
+ "response": {
+  "answer": "A BlackRock passou a deter 16.488.242 ações preferenciais da Alupar, representando aproximadamente 5,195% do total de ações preferenciais de emissão da Companhia.",
+  "citations": [
+   1,
+   3
+  ],
+  "found": true
+ }
+}

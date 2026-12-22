@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 4.69,
+ "key": "3f1d1da223860f2c0fe744956c6f0adb02ad8546af41b4acb878fc5be8beae65",
+ "name": "answer:openai/gpt-oss-20b:q-021490IPE010420190104355607-25-v1:p9:0",
+ "response": {
+  "answer": "O número total estimado de propriedades no fundiário da transmissora TCE é 1,079.",
+  "citations": [
+   2
+  ],
+  "found": true
+ }
+}

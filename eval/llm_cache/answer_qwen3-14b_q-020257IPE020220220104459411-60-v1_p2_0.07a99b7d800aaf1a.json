@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 10.0,
+ "key": "07a99b7d800aaf1a3f76957afc2418cc899f66cc496aca012b67222d6e794167",
+ "name": "answer:qwen3-14b:q-020257IPE020220220104459411-60-v1:p2:0",
+ "response": {
+  "answer": "A data de vencimento das debêntures da segunda série da 11ª emissão de debêntures da Taesa é 15 de janeiro de 2027.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

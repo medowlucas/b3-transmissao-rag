@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.12,
+ "key": "c6853d7d61a00bff0e06e3caf565e621a9aa9aa53465f3a0f17fbd426aa5626a",
+ "name": "judge:qwen3-14b:q-021490IPE140220220104460611-29-v1:p1:2",
+ "response": {
+  "faithful": true,
+  "reason": "O valor citado na resposta está presente no trecho."
+ }
+}

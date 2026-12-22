@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.96,
+ "key": "025aa103f8dd69f5fd7522ec69fa5d3c47166f276d344afb7106959f2c1a822f",
+ "name": "answer:openai/gpt-oss-20b:q-020257IPE181120200104415312-73-v1:p2:0",
+ "response": {
+  "answer": "Em novembro de 2020 a Taesa tinha 6 projetos em construção, totalizando R$ 3,2 bilhões em investimentos e R$ 567,5 milhões em RAP (considerando apenas o stake Taesa).",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

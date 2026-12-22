@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.3,
+ "key": "febd59b2eed8b2d2276da22ade730f41c9d0c1f8e727ff2f8ece1b275f30e22a",
+ "name": "judge:qwen3-14b:q-021490IPE250820230104516311-07-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "O valor da RAP Vencedora está presente no trecho citado."
+ }
+}

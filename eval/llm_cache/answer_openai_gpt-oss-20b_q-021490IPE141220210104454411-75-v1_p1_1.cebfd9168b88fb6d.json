@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 3.75,
+ "key": "cebfd9168b88fb6d77589665c277a15b9d0f0df639ca9b71d227bcc856d14625",
+ "name": "answer:openai/gpt-oss-20b:q-021490IPE141220210104454411-75-v1:p1:1",
+ "response": {
+  "answer": "Ao aderir ao Pacto Global da ONU em dezembro de 2021, a Alupar assumiu os seguintes compromissos de Direitos Humanos: \n- Apoiar e respeitar a proteção de direitos humanos reconhecidos internacionalmente. \n- Assegurar-se de sua não participação em violações destes direitos.",
+  "citations": [
+   1,
+   4
+  ],
+  "found": true
+ }
+}

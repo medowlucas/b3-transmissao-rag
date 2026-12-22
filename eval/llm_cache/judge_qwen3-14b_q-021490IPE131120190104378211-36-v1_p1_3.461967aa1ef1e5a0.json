@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.03,
+ "key": "461967aa1ef1e5a0ae4aa95c57f827e1ad58ef687c1a02eb228b4da6b4ce0cbd",
+ "name": "judge:qwen3-14b:q-021490IPE131120190104378211-36-v1:p1:3",
+ "response": {
+  "faithful": true,
+  "reason": "O valor de R$ 118,9 milhões está explicitamente mencionado no trecho citado."
+ }
+}

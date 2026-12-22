@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 4.21,
+ "key": "af08ab0f475ffa9130e19fab7d51e49305745eac6f95f54127a3f35555ecc022",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE280120260173918996-23-v1:p1:4",
+ "response": {
+  "answer": "O valor total da 21ª emissão de debêntures da ISA Energia pode chegar a até R$3.855.000.000,00.",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

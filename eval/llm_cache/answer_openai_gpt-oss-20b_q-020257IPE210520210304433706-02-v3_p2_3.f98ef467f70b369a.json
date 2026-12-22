@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.02,
+ "key": "f98ef467f70b369af818e085e634656ba57398e7e10d13d38597e6b8f0339076",
+ "name": "answer:openai/gpt-oss-20b:q-020257IPE210520210304433706-02-v3:p2:3",
+ "response": {
+  "answer": "Índice Nacional de Preços ao Consumidor Amplo (IPCA)",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

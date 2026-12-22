@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 9.26,
+ "key": "fe0daab9925fe681114e86d22b1115650ff2d9c8d3fba6bb723b55fdc8f2e0de",
+ "name": "answer:qwen3-14b:q-021490IPE131120190104378211-36-v1:p1:3",
+ "response": {
+  "answer": "R$ 118,9 milhões",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

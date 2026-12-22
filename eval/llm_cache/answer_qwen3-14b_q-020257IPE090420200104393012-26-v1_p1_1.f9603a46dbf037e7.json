@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 9.54,
+ "key": "f9603a46dbf037e7aeddda8278bdb32cf514e8be656ad8abc4e382d0f8eb3a0a",
+ "name": "answer:qwen3-14b:q-020257IPE090420200104393012-26-v1:p1:1",
+ "response": {
+  "answer": "As Licenças de Instalação (LI) de Sant'Ana estavam previstas para 23 de março de 2021 no cronograma da ANEEL [4].",
+  "citations": [
+   4
+  ],
+  "found": true
+ }
+}

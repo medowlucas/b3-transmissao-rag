@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.37,
+ "key": "596b0092f28d1348b2bd6b15fe43a3a9df0169807a1419248bf04b140bed180e",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE221220250106475027-21-v1:p1:0",
+ "response": {
+  "answer": "CAPEX autorizado: R$ 75 milhões; Receita Anual Permitida (RAP): cerca de R$ 12 milhões.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

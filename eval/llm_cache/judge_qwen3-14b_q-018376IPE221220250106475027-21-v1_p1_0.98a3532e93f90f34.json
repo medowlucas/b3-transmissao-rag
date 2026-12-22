@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.78,
+ "key": "98a3532e93f90f34294f66469172ca57a0f7a577c187ab0052234b2637caa523",
+ "name": "judge:qwen3-14b:q-018376IPE221220250106475027-21-v1:p1:0",
+ "response": {
+  "faithful": true,
+  "reason": "Todos os valores e informações citados na resposta estão presentes nos trechos fornecidos."
+ }
+}

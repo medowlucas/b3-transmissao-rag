@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 8.68,
+ "key": "30b9bab58e9b2d497ffb33be5ab416bddbecad5d0116bc211d8c43a6adb4a9d5",
+ "name": "answer:qwen3-14b:q-021490IPE180520260184981952-60-v1:p1:1",
+ "response": {
+  "answer": "A BlackRock detinha 15.775.846 ações preferenciais da Alupar em 13 de maio de 2026 após a alienação [1].",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.12,
+ "key": "76bed22639780e45d8cc01cc6f232b71b786bab73fd056d9822fcfeb977ab8a4",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE300620220104474211-86-v1:p1:0",
+ "response": {
+  "answer": "RAP adicionado: R$ 299 milhões",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

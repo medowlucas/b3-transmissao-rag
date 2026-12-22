@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.76,
+ "key": "c58554822e3ef690dfcc347dc7e983a6f98f6d132ace194fa2360a8295c82c75",
+ "name": "judge:qwen3-14b:q-021490IPE090420210104429600-70-v1:p6:1",
+ "response": {
+  "faithful": true,
+  "reason": "Todas as afirmações da resposta estão presentes nos trechos citados."
+ }
+}

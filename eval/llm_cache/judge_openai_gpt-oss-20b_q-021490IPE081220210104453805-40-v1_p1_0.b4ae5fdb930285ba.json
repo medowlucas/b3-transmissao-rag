@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.61,
+ "key": "b4ae5fdb930285ba67004e75badeac78d9df49bb7fa576c6d96b8590687b6718",
+ "name": "judge:openai/gpt-oss-20b:q-021490IPE081220210104453805-40-v1:p1:0",
+ "response": {
+  "faithful": true,
+  "reason": "O valor de 6,05% está presente no trecho citado."
+ }
+}

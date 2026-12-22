@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 9.27,
+ "key": "51cbacab140d24ac831410388afcd08b47010373c1c74bf3b9f7bd5a93aadc61",
+ "name": "answer:qwen3-14b:q-020257IPE071220230104526712-47-v1:p3:0",
+ "response": {
+  "answer": "A incorporação não acarretará o direito de recesso dos acionistas da Companhia (Taesa).",
+  "citations": [
+   3,
+   5
+  ],
+  "found": true
+ }
+}

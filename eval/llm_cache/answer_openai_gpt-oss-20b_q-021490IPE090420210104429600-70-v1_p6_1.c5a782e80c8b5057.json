@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 2.61,
+ "key": "c5a782e80c8b5057027d0b18657232e3d942df9cee31e4a615394589bfab953e",
+ "name": "answer:openai/gpt-oss-20b:q-021490IPE090420210104429600-70-v1:p6:1",
+ "response": {
+  "answer": "A garantia firme de liquidação prestada pelos Coordenadores consiste na obrigação individual e não solidária de liquidar as Units que tenham sido subscritas/adquiridas, porém não liquidadas, pelos investidores, na Data de Liquidação, na proporção e até os limites individuais de garantia firme de cada um dos Coordenadores da Oferta.",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

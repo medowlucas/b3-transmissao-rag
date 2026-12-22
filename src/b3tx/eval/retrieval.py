@@ -73,7 +73,9 @@ def render_retrieval_report(runs: list[RetrievalRun], comparison: Summary | None
     lines += [
         "",
         f"Cada célula: valor [intervalo de 95% por bootstrap das perguntas]. Amostra: n = {n} perguntas da parte "
-        f"`{split}`, geradas pelo modelo local a partir de trechos sorteados e revisadas. A busca roda sem filtro "
+        f"`{split}`, geradas pelo modelo local a partir de trechos sorteados, pré-revisadas por subagentes do "
+        "Claude contra o "
+        "texto da página e aprovadas pelo autor. A busca roda sem filtro "
         "de empresa ou período; um resultado conta como certo quando vem do mesmo documento e da mesma página.",
         "",
         "- **Acerto nos 5 primeiros:** a página de onde a pergunta saiu está entre os 5 primeiros trechos.",

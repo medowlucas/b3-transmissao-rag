@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 7.58,
+ "key": "99ed183f80caa84f309c86a16f40d5d1cf31aa59d7e80ca11b3931d2fede5714",
+ "name": "judge:openai/gpt-oss-20b:q-018376IPE191120190104378805-11-v1:p1:3",
+ "response": {
+  "faithful": true,
+  "reason": "O número de debêntures inicialmente oferecidas está claramente mencionado nos trechos citados como 400.000."
+ }
+}

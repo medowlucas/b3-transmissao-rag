@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.29,
+ "key": "d99367539dc30df26b050525a05eb3cdc83871114e80b4a3f3a593e88f1776c8",
+ "name": "answer:openai/gpt-oss-20b:q-020257IPE101120220104487505-54-v1:p1:2",
+ "response": {
+  "answer": "RAP total da concessão Interligação Elétrica Ivaí para o ciclo 2022‑2023 é de R$ 398,5 milhões.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

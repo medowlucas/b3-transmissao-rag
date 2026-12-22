@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 2.99,
+ "key": "ec2ccb5a5b8c48a7a2559bd72e322982d30c073fe9dc7eed18be8e2c02fed75c",
+ "name": "answer:openai/gpt-oss-20b:q-020257IPE270320260116978449-34-v1:p2:0",
+ "response": {
+  "answer": "Não há informação suficiente nos trechos fornecidos para determinar a data de vencimento das Debêntures da Segunda Série emitidas na 21ª Emissão.",
+  "citations": [],
+  "found": false
+ }
+}

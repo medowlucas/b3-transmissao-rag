@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.06,
+ "key": "e46e7977f48c785477f6e8a45401981952fa232c1ea7e99763c887a889f01d8e",
+ "name": "judge:openai/gpt-oss-20b:q-018376IPE071120240104560306-27-v1:p2:1",
+ "response": {
+  "faithful": false,
+  "reason": "A data da assembleia citada na resposta é 07 de novembro de 2024, mas o trecho não menciona essa data."
+ }
+}

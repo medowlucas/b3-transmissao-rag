@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.38,
+ "key": "cad55207aed02f545457e2e0f733f0034c687c45546aa765ad452ed97faaa076",
+ "name": "answer:qwen3-14b:q-018376IPE061120230104523605-76-v1:p2:1",
+ "response": {
+  "answer": "A Eletrobras detém 35,7% das ações de emissão da CTEEP (ISA Energia).",
+  "citations": [
+   1,
+   2,
+   5
+  ],
+  "found": true
+ }
+}

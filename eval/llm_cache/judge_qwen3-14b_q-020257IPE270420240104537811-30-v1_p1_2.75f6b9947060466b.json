@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.64,
+ "key": "75f6b9947060466b0ab74b0a5b8ec152c41a17a45135eff68c9166502cca801f",
+ "name": "judge:qwen3-14b:q-020257IPE270420240104537811-30-v1:p1:2",
+ "response": {
+  "faithful": true,
+  "reason": "A resposta repete fielmente as informações contidas nos trechos citados."
+ }
+}

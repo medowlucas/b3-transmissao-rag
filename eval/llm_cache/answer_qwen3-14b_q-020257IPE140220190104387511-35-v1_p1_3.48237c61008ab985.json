@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 7.64,
+ "key": "48237c61008ab985c7e0f1b468fe18afba96a139290d9838359e4c60c245f037",
+ "name": "answer:qwen3-14b:q-020257IPE140220190104387511-35-v1:p1:3",
+ "response": {
+  "answer": "R$ 753.168.061,88",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "elapsed_s": 3.0,
+ "key": "a1cad5e1f1000f4473dc47c05b68ec40563edf37fe7932dd95c5699ace66dfaf",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE281120230104525810-91-v1:p1:3",
+ "response": {
+  "answer": "O investimento realizado na IE Itaúnas foi de aproximadamente R$ 350 milhões, perfazendo uma relação RAP/CAPEX de 18%.",
+  "citations": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "found": true
+ }
+}

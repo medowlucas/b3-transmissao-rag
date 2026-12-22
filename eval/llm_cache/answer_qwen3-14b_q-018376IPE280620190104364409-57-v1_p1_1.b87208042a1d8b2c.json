@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 8.97,
+ "key": "b87208042a1d8b2cebed29e26f48f1faa0cd59c049e0a3ad9cdfc85015274597",
+ "name": "answer:qwen3-14b:q-018376IPE280620190104364409-57-v1:p1:1",
+ "response": {
+  "answer": "O investimento ANEEL previsto para a IE Aguapeí é de R$ 602 milhões e a Receita Anual Permitida (RAP) é de R$ 54 milhões.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

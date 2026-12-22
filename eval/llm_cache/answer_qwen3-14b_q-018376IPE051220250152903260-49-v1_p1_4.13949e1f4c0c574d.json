@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 10.29,
+ "key": "13949e1f4c0c574db1353c0b256f2c40cbfc15b57b9fbb7fe0df93a7665c6381",
+ "name": "answer:qwen3-14b:q-018376IPE051220250152903260-49-v1:p1:4",
+ "response": {
+  "answer": "A escritura da 12ª emissão de debêntures foi celebrada em 07 de abril de 2022",
+  "citations": [
+   2,
+   3
+  ],
+  "found": true
+ }
+}

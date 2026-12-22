@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.82,
+ "key": "1ff11e960d72c22bedbec3178d7e11d0fc6344b565005977c4dc4d354f4d6976",
+ "name": "judge:openai/gpt-oss-20b:q-018376IPE170320230104500210-43-v1:p1:4",
+ "response": {
+  "faithful": true,
+  "reason": "O spread de 1,50% ao ano está claramente mencionado no trecho citado."
+ }
+}

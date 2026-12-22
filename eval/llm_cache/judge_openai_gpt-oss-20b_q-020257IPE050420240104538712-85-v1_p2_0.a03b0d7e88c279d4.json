@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 12.6,
+ "key": "a03b0d7e88c279d4dc75e59a2dd1e365309c622153cbe865fa6c504ac26aae50",
+ "name": "judge:openai/gpt-oss-20b:q-020257IPE050420240104538712-85-v1:p2:0",
+ "response": {
+  "faithful": true,
+  "reason": "A data citada na resposta está presente no trecho."
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.27,
+ "key": "32e72399fbf9974298bc3f17cca963a7be9d67a951455edfc23d65c31f958c74",
+ "name": "judge:qwen3-14b:q-021490IPE290920260195280613-62-v1:p1:1",
+ "response": {
+  "faithful": false,
+  "reason": "A data citada na resposta é 29 de setembro de 2026, mas no trecho está escrito 28 de setembro de 2026."
+ }
+}

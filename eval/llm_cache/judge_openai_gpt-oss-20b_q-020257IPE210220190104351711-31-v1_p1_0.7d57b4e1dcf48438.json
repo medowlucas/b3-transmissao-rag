@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.63,
+ "key": "7d57b4e1dcf484389175acbaf119e5b786aa43a67870b5344c38ac3705ac9d5e",
+ "name": "judge:openai/gpt-oss-20b:q-020257IPE210220190104351711-31-v1:p1:0",
+ "response": {
+  "faithful": true,
+  "reason": "Todos os valores citados na resposta estão presentes nos trechos fornecidos."
+ }
+}

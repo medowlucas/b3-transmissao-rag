@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 7.12,
+ "key": "d91bda9d92e43d29191ab616b616621b13ec27ad644a08343544c7404691e964",
+ "name": "judge:qwen3-14b:q-018376IPE061120230104523605-76-v1:p2:1",
+ "response": {
+  "faithful": true,
+  "reason": "A porcentagem de 35,7% está presente no trecho citado."
+ }
+}

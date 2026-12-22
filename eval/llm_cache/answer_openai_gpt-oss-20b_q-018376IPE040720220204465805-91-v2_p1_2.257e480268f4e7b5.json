@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 1.49,
+ "key": "257e480268f4e7b5d4f1f41b25664b4cdd1e8309cb0791d6e137fb64d6628116",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE040720220204465805-91-v2:p1:2",
+ "response": {
+  "answer": "A Resolução Homologatória nº 2.258, de 2017.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

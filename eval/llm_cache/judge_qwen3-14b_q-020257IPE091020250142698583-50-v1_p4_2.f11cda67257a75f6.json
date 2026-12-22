@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.21,
+ "key": "f11cda67257a75f6794eb8c1f1512467e16c9f1c6ee531c4d89a3690c7882c66",
+ "name": "judge:qwen3-14b:q-020257IPE091020250142698583-50-v1:p4:2",
+ "response": {
+  "faithful": true,
+  "reason": "O valor nominal unitário das debêntures está claramente especificado como R$ 1.000,00 nos trechos citados."
+ }
+}

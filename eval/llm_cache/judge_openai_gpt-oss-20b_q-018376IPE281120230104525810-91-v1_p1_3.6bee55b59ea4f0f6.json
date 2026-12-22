@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.29,
+ "key": "6bee55b59ea4f0f69c3c5a5a5fe76769618abc5d58bc8ae71a3c9cc069c632c5",
+ "name": "judge:openai/gpt-oss-20b:q-018376IPE281120230104525810-91-v1:p1:3",
+ "response": {
+  "faithful": true,
+  "reason": "O valor do investimento e a relação RAP/CAPEX estão presentes nos trechos citados."
+ }
+}

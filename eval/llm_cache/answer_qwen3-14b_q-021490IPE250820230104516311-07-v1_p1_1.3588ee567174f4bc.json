@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 6.48,
+ "key": "3588ee567174f4bc328ce92c57e7456c2d98da3581729c43e6709c1c49d77f20",
+ "name": "answer:qwen3-14b:q-021490IPE250820230104516311-07-v1:p1:1",
+ "response": {
+  "answer": "US$ 4.891.481,43",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 1.48,
+ "key": "c2ab276eda052801b29150482f259ed0a4f958f5068820010be1bf9df6e8de43",
+ "name": "answer:openai/gpt-oss-20b:q-021490IPE030620240104544605-74-v1:p1:6",
+ "response": {
+  "answer": "US$ 270,0 milhões",
+  "citations": [
+   3
+  ],
+  "found": true
+ }
+}

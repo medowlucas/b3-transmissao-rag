@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 7.34,
+ "key": "778045c3e68bcaca4f482a45666cf3e0028aaf104969f2c16c4a491bbab88972",
+ "name": "judge:openai/gpt-oss-20b:q-018376IPE150720260147499534-83-v1:p16:1",
+ "response": {
+  "faithful": true,
+  "reason": "O prazo de lock-up de 90 dias está claramente mencionado nos trechos citados."
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 11.23,
+ "key": "2512a6c0220bfa26b64a83c495114483b1da73f891e1118f6239c3461fa38034",
+ "name": "judge:openai/gpt-oss-20b:q-018376IPE280120260173918996-23-v1:p1:4",
+ "response": {
+  "faithful": true,
+  "reason": "O valor total da 21ª emissão de debêntures da ISA Energia, incluindo o lote adicional, está claramente mencionado como R$3.855.000.000,00 nos trechos citados."
+ }
+}

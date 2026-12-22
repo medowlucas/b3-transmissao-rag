@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 11.3,
+ "key": "37639f0cc4af7e6c9ad192832ba6ae01b1fe671112c8f0740b6a757be00b3428",
+ "name": "answer:qwen3-14b:q-018376IPE180620190104363410-63-v1:p1:1",
+ "response": {
+  "answer": "O Instituto Ambiental do Paraná (IAP) expediu a Licença de Instalação da linha de transmissão 230 kV Sarandi – Paranavaí Norte, com extensão de 81,2 km [1].",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

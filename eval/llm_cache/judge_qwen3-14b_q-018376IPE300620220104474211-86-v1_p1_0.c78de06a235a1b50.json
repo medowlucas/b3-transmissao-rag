@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.99,
+ "key": "c78de06a235a1b509fdc49e37e781e1a47911d6267e03a89a6ed7558beaf31ee",
+ "name": "judge:qwen3-14b:q-018376IPE300620220104474211-86-v1:p1:0",
+ "response": {
+  "faithful": true,
+  "reason": "O valor de R$ 299 MILHÕES está presente no trecho citado."
+ }
+}

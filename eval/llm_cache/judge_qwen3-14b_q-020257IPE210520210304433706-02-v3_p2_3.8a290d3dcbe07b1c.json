@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 15.92,
+ "key": "8a290d3dcbe07b1c63c04a5147d12f6363a4571fbb3f6c3dccfb9b27869ffebe",
+ "name": "judge:qwen3-14b:q-020257IPE210520210304433706-02-v3:p2:3",
+ "response": {
+  "faithful": true,
+  "reason": "A resposta está fiel aos trechos citados, pois menciona corretamente o IPCA como índice de atualização monetária para a segunda série da 10ª emissão de debêntures da Taesa."
+ }
+}

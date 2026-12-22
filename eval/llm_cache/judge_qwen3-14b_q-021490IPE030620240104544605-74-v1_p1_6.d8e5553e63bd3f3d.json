@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 5.62,
+ "key": "d8e5553e63bd3f3d7e43ca4c95a0d3f4fb2030d1d99303122b29a902d0da926d",
+ "name": "judge:qwen3-14b:q-021490IPE030620240104544605-74-v1:p1:6",
+ "response": {
+  "faithful": true,
+  "reason": "O valor de US$ 289,7 milhões está presente no trecho citado."
+ }
+}

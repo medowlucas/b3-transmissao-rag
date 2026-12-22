@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 9.05,
+ "key": "3935ef4ddad38c20b89af6d575af0753dfca3120ef573de92a5c3c17b66da15a",
+ "name": "answer:qwen3-14b:q-020257IPE201220190104381911-15-v1:p2:0",
+ "response": {
+  "answer": "R$ 3,5 bilhões de investimentos e R$ 607 milhões de RAP",
+  "citations": [
+   2
+  ],
+  "found": true
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 2.77,
+ "key": "6ce600cfb22a9b4aedc251000fe98a51bbce639c7e3383976cc8022d6c7bdbc7",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE061120230104523605-76-v1:p2:1",
+ "response": {
+  "answer": "A participação da Eletrobras nas ações da ISA Energia é de 35,7%.",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

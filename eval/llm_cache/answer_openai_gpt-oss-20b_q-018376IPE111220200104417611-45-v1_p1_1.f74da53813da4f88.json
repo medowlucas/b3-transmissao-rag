@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 2.97,
+ "key": "f74da53813da4f88b2fccd355fa9b0157d7f06284d555e6dda3a63805914d5a9",
+ "name": "answer:openai/gpt-oss-20b:q-018376IPE111220200104417611-45-v1:p1:1",
+ "response": {
+  "answer": "O terceiro compensador síncrono da IE Itaquerê foi energizado em 15 de setembro de 2020.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 7.43,
+ "key": "1f01a5d83c06085ce077d78e8ff5cf9e9749b2e98f7f845af56736fb77a8ca89",
+ "name": "answer:qwen3-14b:q-018376IPE191120190104378805-11-v1:p1:3",
+ "response": {
+  "answer": "Foram inicialmente oferecidas 400.000 (quatrocentas mil) debêntures na 8ª emissão de debêntures da ISA Energia (ex-CTEEP)",
+  "citations": [
+   1,
+   2
+  ],
+  "found": true
+ }
+}

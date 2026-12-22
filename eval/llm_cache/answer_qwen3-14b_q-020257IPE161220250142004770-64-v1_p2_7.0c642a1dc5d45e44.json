@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 8.94,
+ "key": "0c642a1dc5d45e4444adea03b0623162b25e1a9936e630911c46eb00bcaca5e6",
+ "name": "answer:qwen3-14b:q-020257IPE161220250142004770-64-v1:p2:7",
+ "response": {
+  "answer": "A remuneração definida foi de 6,4712% (seis inteiros, quatro mil setecentos e doze décimos de milésimos por cento) ao ano, base 252 Dias Úteis [5].",
+  "citations": [
+   5
+  ],
+  "found": true
+ }
+}

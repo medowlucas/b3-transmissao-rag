@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.57,
+ "key": "203e43686fa2639f489ba6c6f43c70a8e930a5d6cfd013304cd66d5a941d61d4",
+ "name": "judge:openai/gpt-oss-20b:q-020257IPE280820190104370505-30-v1:p2:0",
+ "response": {
+  "faithful": true,
+  "reason": "A porcentagem de 26,67% está presente no trecho citado."
+ }
+}

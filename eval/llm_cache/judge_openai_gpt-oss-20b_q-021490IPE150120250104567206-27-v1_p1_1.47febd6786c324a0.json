@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 13.54,
+ "key": "47febd6786c324a056d718ffc36b2930e3b64c5d3c3a96918a23b978878627d2",
+ "name": "judge:openai/gpt-oss-20b:q-021490IPE150120250104567206-27-v1:p1:1",
+ "response": {
+  "faithful": true,
+  "reason": "O número de units ALUP11 adquiridas pela Opportunity em 13 de janeiro de 2025 está presente nos trechos citados."
+ }
+}

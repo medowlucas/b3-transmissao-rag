@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 6.71,
+ "key": "61c6fbd915f9f74f08adf2caf483337cb77675a00f789adcd0b66d79dbccaf29",
+ "name": "judge:qwen3-14b:q-018376IPE280120260173918996-23-v1:p1:4",
+ "response": {
+  "faithful": true,
+  "reason": "O valor total da emissão com o lote adicional está presente no trecho citado."
+ }
+}

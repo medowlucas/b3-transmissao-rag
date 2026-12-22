@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 5.87,
+ "key": "0aeb8a6cf1d743586cb6c3f3196add86fd1cebf5d38b69766c488da838ffc3ea",
+ "name": "answer:qwen3-14b:q-021490IPE151020190104375310-90-v1:p1:1",
+ "response": {
+  "answer": "A Alupar Investimento S.A. aprovou a 7ª emissão de debêntures simples, não conversíveis em ações em 15 de outubro de 2019.",
+  "citations": [
+   1
+  ],
+  "found": true
+ }
+}

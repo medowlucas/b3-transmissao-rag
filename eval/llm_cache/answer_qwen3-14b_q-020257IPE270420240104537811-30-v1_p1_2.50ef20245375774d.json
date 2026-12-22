@@ -1,0 +1,12 @@
+{
+ "elapsed_s": 8.99,
+ "key": "50ef20245375774dcd4476b82279e284375a9e8668c856a158dd98b33048247f",
+ "name": "answer:qwen3-14b:q-020257IPE270420240104537811-30-v1:p1:2",
+ "response": {
+  "answer": "A substituição do penhor de ações da Miracema foi feita pelo penhor, pela Companhia, (a) da totalidade das ações de emissão da Tangará Transmissora de Energia Elétrica S.A., inscrita no CNPJ sob o nº 45.690.276/0001-87 de sua titularidade; e (b) de conta vinculada onde serão depositados os recursos oriundos dos Direitos Adicionais a serem pagos/distribuídos pela Tangará",
+  "citations": [
+   2
+  ],
+  "found": true
+ }
+}

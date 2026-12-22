@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 8.97,
+ "key": "1ca8f4474b25472e7b71b0122ca9b1bd8da2369d888950fffdf2cd47536d077e",
+ "name": "judge:openai/gpt-oss-20b:q-021490IPE030620240104544605-74-v1:p1:6",
+ "response": {
+  "faithful": true,
+  "reason": "O valor de US$ 270,0 milhões está presente no trecho citado."
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "elapsed_s": 10.26,
+ "key": "34381c2e20b12f613509ac6292627e59a507cae9b8eb7ab7b732304d97ab4f80",
+ "name": "judge:openai/gpt-oss-20b:q-021490IPE290920260195280613-62-v1:p1:1",
+ "response": {
+  "faithful": false,
+  "reason": "A data da licença ambiental está incorreta no trecho citado."
+ }
+}

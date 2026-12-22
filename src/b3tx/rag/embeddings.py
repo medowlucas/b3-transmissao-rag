@@ -108,7 +108,11 @@ def vectors_path(model: str) -> Path:
 
 
 def _chunks_sha(chunks: list[Chunk]) -> str:
-    return hashlib.sha256("\n".join(c.id for c in chunks).encode("utf-8")).hexdigest()
+    """Hash of what was embedded: ids alone miss a text change (new SHORT_NAMES, re-extracted page)."""
+    h = hashlib.sha256()
+    for c in chunks:
+        h.update(c.id.encode("utf-8") + b"\0" + c.search_text.encode("utf-8") + b"\0")
+    return h.hexdigest()
 
 
 def save_vectors(path: Path, model: str, matrix: np.ndarray, chunks: list[Chunk]) -> None:

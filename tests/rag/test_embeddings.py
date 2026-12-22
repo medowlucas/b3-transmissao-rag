@@ -115,3 +115,11 @@ def test_vector_search_ranks_by_cosine_and_filters():
     assert index.search("leilao lote", k=1)[0].chunk_id == "auction"
     hits = index.search("debentures ipca", k=5, flt=SearchFilter(companies=frozenset({"ALUPAR"})))
     assert [h.chunk_id for h in hits] == ["alupar"]
+
+
+def test_vectors_are_stale_when_only_the_embedded_text_changes(tmp_path):
+    matrix = FakeEmbedder().embed_documents([c.text for c in CHUNKS])
+    save_vectors(tmp_path / "v.npy", "fake", matrix, CHUNKS)
+    edited = [CHUNKS[0].model_copy(update={"subject": "Outro assunto"}), *CHUNKS[1:]]
+    with pytest.raises(StaleVectors, match="chunks"):
+        load_vectors(tmp_path / "v.npy", "fake", edited)

@@ -63,3 +63,26 @@ def test_search_rejects_years_out_of_range():
     index, by_id = BM25Index(CHUNKS), {c.id: c for c in CHUNKS}
     with pytest.raises(ValueError, match="ano"):
         search_documents(index, by_id, "leilão", start_year=-5)
+
+
+def test_company_is_accepted_in_any_case_or_by_its_name():
+    index, by_id = BM25Index(CHUNKS), {c.id: c for c in CHUNKS}
+    for name in ("taesa", "Taesa", " TAESA "):
+        assert [e["filing_id"] for e in list_events(DATA, company=name)] == ["D"], name
+        assert len(search_documents(index, by_id, "deságio do leilão", company=name)) == 1, name
+    assert [s["filing_id"] for s in debt_spread(DATA, company="taesa")] == ["D"]
+    assert list_events(DATA, company="ISA Energia") == list_events(DATA, company="cteep") == []
+
+
+def test_unknown_company_or_event_type_says_so_instead_of_an_empty_list():
+    import pytest
+
+    index, by_id = BM25Index(CHUNKS), {c.id: c for c in CHUNKS}
+    with pytest.raises(ValueError, match="empresa desconhecida.*TAESA, ISA ou ALUPAR"):
+        list_events(DATA, company="Eletrobras")
+    with pytest.raises(ValueError, match="empresa desconhecida"):
+        search_documents(index, by_id, "leilão", company="Eletrobras")
+    with pytest.raises(ValueError, match="empresa desconhecida"):
+        debt_spread(DATA, company="Eletrobras")
+    with pytest.raises(ValueError, match="tipo de evento desconhecido.*auction_won"):
+        list_events(DATA, event_type="leilao")

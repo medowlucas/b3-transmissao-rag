@@ -70,3 +70,16 @@ def test_demo_questions_are_listed():
 def test_ask_without_an_asker_is_503():
     r = _client().post("/api/ask", json={"question": "Qual a RAP?"})
     assert r.status_code == 503 and "modelo" in r.json()["detail"]
+
+
+def test_links_that_are_not_http_never_reach_the_page():
+    bad = _event("X", "TAESA", date(2020, 6, 1)).model_copy(update={"url": "javascript:alert(1)"})
+    data = AppData(events=[bad], ntnb=[], spreads=[_spread("X", "TAESA", date(2020, 6, 1))])
+    body = TestClient(create_app(data, asker=None, demo_questions=[])).get("/api/timeline").json()
+    assert body["events"][0]["url"] is None and body["spreads"][0]["url"] is None
+
+
+def test_https_links_pass_unchanged():
+    good = _event("Y", "TAESA", date(2020, 6, 1)).model_copy(update={"url": "https://www.rad.cvm.gov.br/x"})
+    body = TestClient(create_app(AppData(events=[good], ntnb=[], spreads=[]), None, [])).get("/api/timeline").json()
+    assert body["events"][0]["url"] == "https://www.rad.cvm.gov.br/x"

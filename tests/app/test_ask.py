@@ -105,3 +105,72 @@ def test_model_not_loaded_is_503_not_500():
     app = create_app(AppData(events=[], ntnb=[], spreads=[]), _asker(_Model(raises=error)), [])
     r = TestClient(app).post("/api/ask", json={"question": "deságio do leilão"})
     assert r.status_code == 503 and "LM Studio" in r.json()["detail"]
+
+
+def test_blank_question_is_422_not_a_search():
+    app = create_app(AppData(events=[], ntnb=[], spreads=[]), _asker(_Model()), [])
+    assert TestClient(app).post("/api/ask", json={"question": "   "}).status_code == 422
+
+
+class _CitesTooFar(_Model):
+    def __call__(self, name, messages, schema):
+        return AnswerOut(found=True, answer="Deságio de 47,94% [1] e lote 3 [7].", citations=[1, 7])
+
+
+def test_screen_drops_a_citation_the_answer_discarded():
+    r = _asker(_CitesTooFar()).ask(AskRequest(question="deságio do leilão"))
+    assert r.answer == "Deságio de 47,94% [1] e lote 3." and [s.n for s in r.sources] == [1]
+
+
+def test_malformed_model_answer_is_502_in_portuguese_not_500():
+    from pydantic import ValidationError
+
+    try:
+        AnswerOut.model_validate({"found": True})
+    except ValidationError as e:
+        broken = e
+    app = create_app(AppData(events=[], ntnb=[], spreads=[]), _asker(_Model(raises=broken)), [])
+    r = TestClient(app).post("/api/ask", json={"question": "deságio do leilão"})
+    assert r.status_code == 502 and "modelo" in r.json()["detail"]
+
+
+class _CountingRetriever:
+    name = "counting"
+
+    def __init__(self):
+        import threading
+
+        self.lock, self.now, self.most = threading.Lock(), 0, 0
+
+    def search(self, query, k, flt=None):
+        import time
+
+        with self.lock:
+            self.now += 1
+            self.most = max(self.most, self.now)
+        time.sleep(0.05)
+        with self.lock:
+            self.now -= 1
+        return BM25Index(CHUNKS).search(query, k, flt)
+
+
+def test_questions_from_the_screen_run_one_at_a_time():
+    # the recordings and the embedding cache keep state per call: two at once could cross them
+    from concurrent.futures import ThreadPoolExecutor
+
+    retriever = _CountingRetriever()
+    asker = _asker(_Model(), retriever)
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda _: asker.ask(AskRequest(question="deságio do leilão")), range(4)))
+    assert retriever.most == 1
+
+
+def test_serve_in_record_mode_writes_recordings_outside_the_repository(tmp_path):
+    from b3tx.app.main import screen_settings
+    from b3tx.config import load_settings
+
+    record = screen_settings(load_settings({"LLM_CACHE_MODE": "record", "DATA_DIR": str(tmp_path)}))
+    assert record.llm_cache_dir == tmp_path / "screen_cache" / "llm"
+    assert record.embed_cache_dir == tmp_path / "screen_cache" / "embed"
+    replay = load_settings({"LLM_CACHE_MODE": "replay"})
+    assert screen_settings(replay) == replay

@@ -6,12 +6,14 @@ from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
-from b3tx.app.ask import YEAR_MAX, YEAR_MIN, Asker, AskRequest, AskResult, ModelOffline
+from b3tx.app.ask import YEAR_MAX, YEAR_MIN, Asker, AskRequest, AskResult, ModelBadAnswer, ModelOffline
+from b3tx.app.links import safe_url
 from b3tx.app.snapshot import AppData
 from b3tx.companies import COMPANIES
 
 STATIC_DIR = Path(__file__).parent / "static"
 OFFLINE = "O modelo local não respondeu. Ligue o LM Studio com o modelo carregado, ou use o modo demonstração."
+BAD_ANSWER = "O modelo local respondeu fora do formato esperado. Tente de novo ou reformule a pergunta."
 
 
 def _years(start: int | None, end: int | None):
@@ -28,7 +30,7 @@ def _company(company: str | None):
 
 def create_app(data: AppData, asker: Asker | None, demo_questions: list[dict]) -> FastAPI:
     app = FastAPI(title="b3-transmissao-rag")
-    links = {e.filing_id: (e.url, e.subject) for e in data.events}
+    links = {e.filing_id: (safe_url(e.url), e.subject) for e in data.events}
 
     @app.get("/api/timeline")
     def timeline(company: str | None = None, start: int | None = Query(None, ge=YEAR_MIN, le=YEAR_MAX),
@@ -44,7 +46,7 @@ def create_app(data: AppData, asker: Asker | None, demo_questions: list[dict]) -
         return {
             "ntnb": [p.model_dump(mode="json") for p in data.ntnb if in_years(p.month)],
             "spreads": spreads,
-            "events": [e.model_dump(mode="json") for e in data.events
+            "events": [{**e.model_dump(mode="json"), "url": safe_url(e.url)} for e in data.events
                        if in_company(e.company_key) and in_years(e.delivered)],
         }
 
@@ -63,6 +65,8 @@ def create_app(data: AppData, asker: Asker | None, demo_questions: list[dict]) -
             return asker.ask(request)
         except ModelOffline as e:
             raise HTTPException(503, OFFLINE) from e
+        except ModelBadAnswer as e:
+            raise HTTPException(502, BAD_ANSWER) from e
 
     @app.get("/", include_in_schema=False)
     def index() -> FileResponse:

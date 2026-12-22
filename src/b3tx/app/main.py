@@ -1,5 +1,6 @@
 """`uv run demo` (recordings only, no LM Studio) and `b3tx serve` (live, with the local model)."""
 
+import dataclasses
 import json
 import os
 import threading
@@ -19,6 +20,15 @@ from b3tx.rag.lexical import BM25Index
 DEMO_QUESTIONS_PATH = SNAPSHOT_DIR / "demo_questions.json"
 
 
+def screen_settings(settings: Settings) -> Settings:
+    """In record mode the screen's questions are recorded under DATA_DIR (ignored by git), not next to the code:
+    what someone types on the screen must not land in the repository's recordings."""
+    if settings.llm_cache_mode != "record":
+        return settings
+    root = settings.data_dir / "screen_cache"
+    return dataclasses.replace(settings, llm_cache_dir=root / "llm", embed_cache_dir=root / "embed")
+
+
 def build_asker(settings: Settings, model: str = APP_MODEL) -> DocumentsAsker:
     from b3tx.llm.client import make_llm
 
@@ -35,7 +45,7 @@ def build_app(settings: Settings) -> FastAPI:
 def run(port: int = 8000, open_browser: bool = True) -> None:
     import uvicorn
 
-    settings = load_settings()
+    settings = screen_settings(load_settings())
     app = build_app(settings)
     url = f"http://127.0.0.1:{port}/"
     print(f"b3tx: {url} (gravações: {settings.llm_cache_mode}); Ctrl+C para sair")

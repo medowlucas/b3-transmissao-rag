@@ -150,8 +150,12 @@ function emptyDetail() {
     el("p", { className: "empty", textContent: "Clique num ponto de dívida ou num evento para ver o trecho do documento e o link para a CVM." }));
 }
 
+// Only web links become clickable (the API already drops the rest; this is the second fence).
+function safeHref(url) { return /^https?:\/\//i.test(url || "") ? url : null; }
+
 function docLink(url, text) {
-  return url ? el("p", {}, el("a", { href: url, target: "_blank", rel: "noopener", textContent: text })) : el("span");
+  const href = safeHref(url);
+  return href ? el("p", {}, el("a", { href, target: "_blank", rel: "noopener", textContent: text })) : el("span");
 }
 
 function showSpread(d) {
@@ -226,7 +230,8 @@ function showAnswer(r) {
   const text = el("div", { className: "text" });
   r.answer.split(/(\[\d+\])/).forEach(part => {
     const m = part.match(/^\[(\d+)\]$/);
-    text.append(m ? citeChip(+m[1], () => showSource(r, +m[1], right)) : part);
+    const known = m && r.sources.some(s => s.n === +m[1]);
+    text.append(known ? citeChip(+m[1], () => showSource(r, +m[1], right)) : part);
   });
   if (r.sources.length && !/\[\d+\]/.test(r.answer)) r.sources.forEach(s => text.append(" ", citeChip(s.n, () => showSource(r, s.n, right))));
   left.append(text, el("div", { className: "model", textContent: r.sources.length
@@ -240,7 +245,7 @@ function sourceCard(s) {
   return el("div", { className: "source" },
     el("div", { className: "meta", textContent: `[${s.n}] ${s.company} · ${br(s.delivered)} · ${s.subject} · página ${s.page}` }),
     el("div", { className: "body", textContent: s.text }),
-    el("p", { style: "margin:6px 0 0" }, el("a", { href: s.url, target: "_blank", rel: "noopener", textContent: "Abrir o documento na CVM" })));
+    safeHref(s.url) ? el("p", { style: "margin:6px 0 0" }, el("a", { href: safeHref(s.url), target: "_blank", rel: "noopener", textContent: "Abrir o documento na CVM" })) : el("span"));
 }
 
 function showSource(r, n, box) {

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transmissoras × Tesouro IPCA+</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="status" id="status" hidden></div>
+<header>
+  <div>
+    <h1>Transmissoras × Tesouro IPCA+</h1>
+    <p>Quanto Taesa, ISA Energia e Alupar pagam acima (ou abaixo) do Tesouro quando emitem dívida, e o que aconteceu em volta.</p>
+  </div>
+  <div class="controls">
+    <div class="chips" id="companies"></div>
+    <label><select id="start"></select></label>
+    <span style="color:var(--ink2)">até</span>
+    <label><select id="end"></select></label>
+  </div>
+</header>
+<main>
+  <section class="kpis">
+    <div class="card kpi"><div class="label">Spread médio sobre a NTN-B, 2019–2021</div><div class="value" id="k1"></div><div class="sub" id="k1s"></div></div>
+    <div class="card kpi"><div class="label">Spread médio sobre a NTN-B, 2024–2026</div><div class="value" id="k2"></div><div class="sub" id="k2s"></div></div>
+    <div class="card kpi"><div class="label">NTN-B de ~10 anos, último mês</div><div class="value" id="k3"></div><div class="sub" id="k3s"></div></div>
+  </section>
+  <section class="card">
+    <h2>Dívida em IPCA contra o Tesouro, com os eventos de cada empresa</h2>
+    <p class="hint">Cada ponto é uma série de debênture: taxa da série menos a NTN-B de vencimento mais próximo, na data do bookbuilding. Abaixo de zero, a empresa captou mais barato que o Tesouro. Ponto vazado: a NTN-B mais próxima vence a mais de 2 anos da série (comparação aproximada). Clique num ponto ou num evento.</p>
+    <div id="chart"></div>
+  </section>
+  <aside class="card side" id="detail"></aside>
+  <section class="card ask">
+    <h2>Pergunte aos documentos</h2>
+    <p class="hint">A resposta cita o documento e a página. Sem trecho que responda, o sistema diz que não encontrou. Nunca recomenda investimento.</p>
+    <form id="askform"><input id="q" placeholder="Ex.: qual foi a taxa da 20ª emissão da Taesa?" autocomplete="off"><button class="go" type="submit">Perguntar</button></form>
+    <div class="ready" id="ready"></div>
+    <div class="answer" id="answer"></div>
+  </section>
+</main>
+<footer>Dados públicos da CVM (fatos relevantes e comunicados) e do Tesouro Direto. Eventos extraídos por um modelo local (Qwen3 14B) e podem ter erros: confira no documento. Não é recomendação de investimento.</footer>
+
+<script src="/static/vendor/echarts.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

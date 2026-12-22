@@ -5,6 +5,7 @@ import pytest
 from b3tx.cvm.index import Filing
 from b3tx.extract.pipeline import ExtractedEvent
 from b3tx.extract.schemas import AuctionWon, DebtIssuance, DebtSeries, EventMention, EventType
+from b3tx.rag.chunks import Chunk
 
 
 def make_filing(fid: str = "F1", company: str = "TAESA", category: str = "Fato Relevante", subject: str = "x",
@@ -40,3 +41,9 @@ def ev_debt() -> ExtractedEvent:
 @pytest.fixture
 def ev_auction() -> ExtractedEvent:
     return auction_event()
+
+
+def make_chunk(cid: str, text: str, company: str = "TAESA", delivered: date = date(2024, 1, 1), page: int = 1,
+               filing_id: str | None = None, subject: str = "Comunicado") -> Chunk:
+    return Chunk(id=cid, filing_id=filing_id or f"{cid}-v1", company_key=company, delivered=delivered,
+                 category="Comunicado ao Mercado", subject=subject, url=f"http://cvm/{cid}", page=page, text=text)

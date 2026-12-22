@@ -110,6 +110,26 @@ def cmd_eval_retrieval(args: argparse.Namespace, settings: Settings) -> int:
     return 0
 
 
+def cmd_ask(args: argparse.Namespace, settings: Settings) -> int:
+    from datetime import date
+
+    from b3tx.llm.client import make_llm
+    from b3tx.rag.answer import answer_question
+    from b3tx.rag.search import SearchFilter
+
+    chunks = load_chunks(Path(args.chunks))
+    [retriever] = _retrievers(args.retriever or f"hybrid:{settings.embed_model}", chunks, settings, None)
+    flt = SearchFilter(companies=frozenset(args.company) if args.company else None,
+                       start=date.fromisoformat(args.start) if args.start else None,
+                       end=date.fromisoformat(args.end) if args.end else None)
+    answer = answer_question(make_llm(settings, args.model), retriever, {c.id: c for c in chunks}, args.question,
+                             flt=flt)
+    print(answer.text)
+    for s in answer.sources:
+        print(f"[{s.n}] {s.company_key} {s.delivered} {s.subject} (página {s.page}) {s.url}")
+    return 0
+
+
 def register(sub) -> None:
     p = sub.add_parser("chunks", help="split the stored pages into chunks and write the snapshot")
     p.add_argument("--size", type=int, default=CHUNK_SIZE)
@@ -140,3 +160,12 @@ def register(sub) -> None:
     p.add_argument("--check", action="store_true", help="recompute and compare with the published busca.json")
     p.add_argument("--no-langfuse", action="store_true")
     p.set_defaults(func=cmd_eval_retrieval)
+    p = sub.add_parser("ask", help="answer a question from the filings, citing document and page")
+    p.add_argument("question")
+    p.add_argument("--company", action="append", choices=["TAESA", "ISA", "ALUPAR"])
+    p.add_argument("--from", dest="start", help="AAAA-MM-DD")
+    p.add_argument("--to", dest="end", help="AAAA-MM-DD")
+    p.add_argument("--retriever", help="default: hybrid:<EMBED_MODEL>")
+    p.add_argument("--model")
+    p.add_argument("--chunks", default=str(CHUNKS_PATH))
+    p.set_defaults(func=cmd_ask)

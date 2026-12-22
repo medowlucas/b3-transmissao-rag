@@ -92,3 +92,21 @@ def test_eval_retrieval_defaults_to_the_published_set_of_retrievers():
     args = build_parser().parse_args(["eval-retrieval"])
     assert args.retrievers is None
     assert default_retrievers("m") == "bm25,vector:m,hybrid:m"
+
+
+def test_eval_answers_refuses_to_publish_when_a_question_failed(tmp_path, monkeypatch, capsys):
+    import b3tx.llm.client as client
+
+    class _Crashes(_FakeModel):
+        def __call__(self, name, messages, schema):
+            if name.endswith(":q1"):
+                raise RuntimeError("LM Studio caiu")
+            return super().__call__(name, messages, schema)
+
+    args = _answers_args(tmp_path, monkeypatch) + ["--models", "qwen", "--no-judge"]
+    monkeypatch.setattr(client, "make_llm", lambda settings, model=None: _Crashes(model))
+    assert main(["eval-answers", *args]) == 1
+    assert not (tmp_path / "out" / "respostas.json").exists()
+    assert "qwen: 1 failed" in capsys.readouterr().out
+    assert main(["eval-answers", *args, "--allow-failures"]) == 0
+    assert "1 pergunta" in (tmp_path / "out" / "respostas.md").read_text(encoding="utf-8")

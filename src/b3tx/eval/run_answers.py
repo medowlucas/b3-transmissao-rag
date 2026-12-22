@@ -69,7 +69,8 @@ def _cell(s: Summary) -> str:
 
 
 def render_answer_report(metrics: dict[str, dict[str, Summary]], agreement: dict | None, comparison: Summary | None,
-                         comparison_label: str | None, n: int, split: str, judge: str | None, retriever: str) -> str:
+                         comparison_label: str | None, n: int, split: str, judge: str | None, retriever: str,
+                         failures: dict[str, int] | None = None) -> str:
     lines = ["# Resultados das respostas", ""]
     if agreement is not None:
         acc, kappa = agreement["accuracy"], agreement["kappa"]
@@ -100,4 +101,8 @@ def render_answer_report(metrics: dict[str, dict[str, Summary]], agreement: dict
         "em que o modelo disse que não encontrou.",
         "",
     ]
+    for model, count in sorted((failures or {}).items()):
+        if count:
+            lines += [f"**Falhas:** em {model}, {count} pergunta{'s' if count > 1 else ''} deu erro no modelo e conta "
+                      "como não respondida.", ""]
     return "\n".join(lines)

@@ -203,8 +203,14 @@ def cmd_eval_answers(args: argparse.Namespace, settings: Settings) -> int:
             print(d)
         print("respostas: published numbers match" if not diffs else f"respostas: {len(diffs)} differences")
         return 1 if diffs else 0
+    failed = {r.model: len(r.failures) for r in runs}
+    for model, count in failed.items():
+        print(f"{model}: {count} failed")
+    if any(failed.values()) and not args.allow_failures:
+        print("nothing published: a model failed on some questions (rerun, or pass --allow-failures)")
+        return 1
     report = render_answer_report(metrics, agreement, comparison, label, n, args.split,
-                                  None if judge is None else args.judge, retriever.name)
+                                  None if judge is None else args.judge, retriever.name, failed)
     write_results(out, "respostas", report, data)
     if settings.langfuse_enabled and not args.no_langfuse:
         from langfuse import Langfuse
@@ -288,6 +294,7 @@ def register(sub) -> None:
     _answer_args(p)
     p.add_argument("--models", default="qwen3-14b,openai/gpt-oss-20b")
     p.add_argument("--judge", default="mistral-small-3.2-24b-instruct-2506")
+    p.add_argument("--allow-failures", action="store_true", help="publish even if some questions failed")
     p.add_argument("--no-judge", action="store_true", help="record the answers only (one model on the GPU at a time)")
     p.add_argument("--labels", default="eval/gold/judge_labels.jsonl")
     p.add_argument("--out-dir", default="docs/resultados")

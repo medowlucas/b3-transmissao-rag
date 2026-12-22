@@ -63,3 +63,12 @@ def test_read_spreads_turns_empty_cells_into_none(tmp_path):
                  "ntnb_rate_pct,spread_over_ntnb_pct,ntnb_maturity,approximated,incentivized,verified\n"
                  "F1-v1,TAESA,,0,2024-04-16,True,IPCA,5.8438,,,,False,,True\n", encoding="utf-8")
     assert read_spreads(p) == [_spread()]
+
+
+def test_the_committed_snapshot_loads():
+    # a fresh clone (and CI) reads the screen data straight from snapshot/
+    from b3tx.rag.chunks import SNAPSHOT_DIR
+
+    data = load_app_snapshot(SNAPSHOT_DIR)
+    assert len(data.events) > 500 and len(data.ntnb) > 90
+    assert sum(1 for s in data.spreads if s.indexer == "IPCA" and s.spread_over_ntnb_pct is not None) >= 30

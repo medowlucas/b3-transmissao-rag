@@ -282,6 +282,9 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--allow-unreviewed", action="store_true", help="preview run before the gold set is reviewed")
     p.add_argument("--no-langfuse", action="store_true")
     p.set_defaults(func=cmd_eval_extraction)
+    from b3tx.rag.cli import register
+
+    register(sub)
     return parser
 
 

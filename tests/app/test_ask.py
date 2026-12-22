@@ -1,0 +1,89 @@
+import httpx
+import pytest
+from conftest import make_chunk
+from fastapi.testclient import TestClient
+
+from b3tx.app.api import create_app
+from b3tx.app.ask import AskRequest, DocumentsAsker, ModelOffline, call_name_for
+from b3tx.app.snapshot import AppData
+from b3tx.llm.cache import CacheMiss
+from b3tx.rag.answer import AnswerOut
+from b3tx.rag.lexical import BM25Index
+
+CHUNKS = [make_chunk("D:p1:0", "Taesa venceu o lote 3 do leilão com deságio de 47,94%", filing_id="D"),
+          make_chunk("E:p1:0", "emissão de debêntures em IPCA + 6,47%", filing_id="E")]
+
+
+class _Model:
+    model = "qwen3-14b"
+
+    def __init__(self, raises=None):
+        self.raises, self.names = raises, []
+
+    def __call__(self, name, messages, schema):
+        self.names.append(name)
+        if self.raises:
+            raise self.raises
+        return AnswerOut(found=True, answer="Deságio de 47,94% [1].", citations=[1])
+
+
+class _MissingVectors:
+    name = "hybrid:fake"
+
+    def search(self, query, k, flt=None):
+        raise CacheMiss("no recorded embedding")
+
+
+def _asker(llm, retriever=None):
+    bm25 = BM25Index(CHUNKS)
+    return DocumentsAsker(CHUNKS, retriever or bm25, bm25, llm)
+
+
+def test_recorded_question_answers_with_sources():
+    llm = _Model()
+    r = _asker(llm).ask(AskRequest(question="deságio do leilão"))
+    assert r.mode == "answer" and r.answer == "Deságio de 47,94% [1]." and r.notice is None
+    assert r.sources[0].n == 1 and r.sources[0].company == "Taesa" and "47,94%" in r.sources[0].text
+    assert llm.names == [call_name_for("deságio do leilão")]
+
+
+def test_unrecorded_question_returns_bm25_sources_and_notice_without_calling_a_model():
+    llm = _Model(raises=AssertionError("the model must not be called"))
+    r = _asker(llm, _MissingVectors()).ask(AskRequest(question="deságio do leilão"))
+    assert r.mode == "search_only" and r.answer is None and llm.names == []
+    assert "LM Studio" in r.notice and r.sources[0].text.startswith("Taesa venceu")
+
+
+def test_unrecorded_answer_falls_back_to_the_sources_found():
+    r = _asker(_Model(raises=CacheMiss("no recording"))).ask(AskRequest(question="deságio do leilão"))
+    assert r.mode == "search_only" and r.sources and "LM Studio" in r.notice
+
+
+def test_model_offline_raises_and_the_api_says_503_in_portuguese():
+    asker = _asker(_Model(raises=httpx.ConnectError("refused")))
+    with pytest.raises(ModelOffline):
+        asker.ask(AskRequest(question="deságio do leilão"))
+    app = create_app(AppData(events=[], ntnb=[], spreads=[]), asker, [])
+    r = TestClient(app).post("/api/ask", json={"question": "deságio do leilão"})
+    assert r.status_code == 503 and "LM Studio" in r.json()["detail"]
+
+
+def test_call_name_is_stable_and_safe():
+    assert call_name_for("Qual a RAP?") == call_name_for("Qual a RAP?") != call_name_for("Qual a RAP")
+    assert call_name_for("x").startswith("ask_")
+
+
+def test_demo_questions_are_all_recorded(monkeypatch):
+    # the GIF and a fresh clone depend on this: every ready-made question replays without LM Studio
+    import json
+
+    from b3tx.app.main import DEMO_QUESTIONS_PATH, build_asker
+    from b3tx.config import load_settings
+
+    monkeypatch.setenv("LLM_CACHE_MODE", "replay")
+    asker = build_asker(load_settings())
+    questions = json.loads(DEMO_QUESTIONS_PATH.read_text(encoding="utf-8"))
+    assert len(questions) >= 8
+    for q in questions:
+        r = asker.ask(AskRequest(question=q["question"]))
+        assert r.mode == "answer", q["id"]

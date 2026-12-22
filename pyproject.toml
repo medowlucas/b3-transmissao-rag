@@ -20,6 +20,7 @@ dependencies = [
 
 [project.scripts]
 b3tx = "b3tx.cli:main"
+demo = "b3tx.app.main:demo"
 
 [dependency-groups]
 dev = ["pytest>=8", "ruff>=0.6"]

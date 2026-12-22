@@ -195,6 +195,13 @@ def cmd_app_snapshot(args: argparse.Namespace, settings: Settings) -> int:
     return 0
 
 
+def cmd_serve(args: argparse.Namespace, settings: Settings) -> int:
+    from b3tx.app.main import run
+
+    run(port=args.port, open_browser=not args.no_browser)
+    return 0
+
+
 def cmd_gold_template(args: argparse.Namespace, settings: Settings) -> int:
     out = Path(args.out)
     if out.exists() and not args.force:
@@ -285,6 +292,10 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--spreads", default=str(SPREADS_PATH))
     p.add_argument("--out", default="snapshot")
     p.set_defaults(func=cmd_app_snapshot)
+    p = sub.add_parser("serve", help="open the screen with the local model (LLM_CACHE_MODE decides the recordings)")
+    p.add_argument("--port", type=int, default=8000)
+    p.add_argument("--no-browser", action="store_true")
+    p.set_defaults(func=cmd_serve)
     p = sub.add_parser("gold-template", help="write the gold-set sample, pre-filled with the model's events")
     p.add_argument("--model")
     p.add_argument("--n", type=int, default=40)

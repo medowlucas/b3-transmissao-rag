@@ -1,4 +1,5 @@
-"""Evaluation questions: generated from sampled chunks by the local model, then reviewed by hand.
+"""Evaluation questions: generated from sampled chunks by the local model, then pre-reviewed
+by AI against the page text and approved by the author.
 
 A question is tied to the document and page it came from (not to the chunk), so changing the
 chunk size does not invalidate the review.

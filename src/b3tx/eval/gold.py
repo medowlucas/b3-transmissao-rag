@@ -1,4 +1,7 @@
-"""Gold set for the extraction: a fixed, stratified sample of filings, reviewed by hand."""
+"""Gold set for the extraction: a fixed, stratified sample of filings.
+
+The events were pre-reviewed by AI against the PDF text and approved by the author.
+"""
 
 from __future__ import annotations
 

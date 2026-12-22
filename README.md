@@ -82,9 +82,11 @@ flowchart LR
 
 ## Resultados
 
-Todos com intervalo de 95% por bootstrap. Definições e tabelas completas em [`docs/resultados/`](docs/resultados/).
+Todos com intervalo de 95% por bootstrap. Os gráficos saem de `scripts/graficos_avaliacao.py`, e um teste confere que batem com os números publicados. Definições e tabelas completas em [`docs/resultados/`](docs/resultados/).
 
 **Extração** (40 documentos do gabarito, [detalhes](docs/resultados/extracao.md))
+
+![Extração: acerto por modelo e esquema, com intervalo de 95%](docs/resultados/avaliacao-extracao.svg)
 
 | Modelo · esquema | Tipos certos | Campos certos | Campos inventados | Tempo por documento |
 |---|---|---|---|---|
@@ -96,6 +98,8 @@ O esquema pesa mais que o modelo: com o mesmo Qwen3, v2 sobe os campos certos em
 
 **Busca** (68 perguntas do `test`, [detalhes](docs/resultados/busca.md))
 
+![Busca: BM25, vetorial e híbrida, com intervalo de 95%](docs/resultados/avaliacao-busca.svg)
+
 | Busca | Acerto nos 5 primeiros | MRR@10 |
 |---|---|---|
 | BM25 | 0,85 | 0,70 |
@@ -104,10 +108,27 @@ O esquema pesa mais que o modelo: com o mesmo Qwen3, v2 sobe os campos certos em
 
 **Respostas** (75 perguntas do `test`, [detalhes](docs/resultados/respostas.md))
 
+![Respostas: Qwen3 e gpt-oss, com intervalo de 95%](docs/resultados/avaliacao-respostas.svg)
+
 | Modelo | Respondidas | Cita a página certa | Fiéis (juiz) | Recusa fora do acervo |
 |---|---|---|---|---|
 | Qwen3 14B | 0,93 | 0,92 | 0,94 | 1,00 |
 | gpt-oss 20B | 0,88 | 0,90 | 0,90 | 1,00 |
+
+### No Langfuse
+
+As três avaliações viram datasets e experimentos no Langfuse, um experimento por busca ou por modelo, com as notas de
+cada pergunta. Os números batem com as tabelas acima.
+
+![Experimentos da busca no Langfuse: BM25, vetorial e híbrida](docs/img/langfuse-busca.jpg)
+
+![Respostas do gpt-oss e do Qwen3 lado a lado no Langfuse, com as recusas das perguntas fora do acervo](docs/img/langfuse-respostas.jpg)
+
+O Langfuse roda na própria máquina, pelo `docker-compose.yml` oficial, sem conta na nuvem. Com as chaves do projeto
+local em `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY` e `LANGFUSE_HOST=http://localhost:3000`, os comandos
+`eval-extraction`, `eval-retrieval` e `eval-answers` com `LLM_CACHE_MODE=replay` enviam tudo a partir das gravações, sem
+modelo ligado. Por isso a latência aparece como quase zero e o custo como "not recorded": os experimentos são
+repetições das rodadas gravadas.
 
 ### O que esses números não dizem
 
@@ -116,7 +137,6 @@ O esquema pesa mais que o modelo: com o mesmo Qwen3, v2 sobe os campos certos em
 - **O juiz foi ajustado contra as mesmas 30 marcações** que medem a concordância (0,97, kappa 0,65 [0,00–1,00]), e essas
   respostas são do `test`.
 - **As perguntas da busca foram geradas a partir do trecho**, e repetem as palavras dele: isso favorece o BM25.
-- **O envio ao Langfuse está escrito e testado com um cliente falso**, mas os números acima saíram com `--no-langfuse`.
 
 ## Decisões
 
@@ -137,7 +157,8 @@ O projeto foi feito em etapas, com um diário por etapa:
 [03 teste dos dados e dos modelos](docs/diario/03-teste-dos-dados-e-modelos.md) ·
 [04 dados e extração](docs/diario/04-dados-e-extracao.md) ·
 [05 busca e respostas](docs/diario/05-busca-e-respostas.md) ·
-[06 tela e demonstração](docs/diario/06-tela-e-demo.md).
+[06 tela e demonstração](docs/diario/06-tela-e-demo.md) ·
+[07 gráficos e Langfuse](docs/diario/07-graficos-e-langfuse.md).
 O desenho está em [`docs/design/`](docs/design/) e os planos em [`docs/plano/`](docs/plano/).
 
 > Dados públicos da CVM e do Tesouro Direto. Não é recomendação de investimento.

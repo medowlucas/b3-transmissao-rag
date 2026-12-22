@@ -171,9 +171,21 @@ Três ferramentas (`search_documents`, `list_events`, `debt_spread`) sobre o mes
 
 - **Por quê:** era o primeiro item a cortar se atrasasse. O núcleo do projeto é a extração, a busca e a avaliação.
 
+### Langfuse rodando na máquina, alimentado pelas gravações
+
+O Langfuse sobe pelo `docker-compose.yml` oficial, com as portas presas ao `127.0.0.1`. As avaliações são enviadas a
+partir das gravações, sem modelo ligado.
+
+- **Deixei de lado** o Langfuse Cloud.
+- **Por quê:** sem conta e sem dado saindo da máquina, como o resto do projeto. E como o envio parte das gravações, o
+  que aparece no Langfuse é exatamente o que o CI confere.
+- **Custo:** latência e custo das rodadas não aparecem, porque são repetições. E o Langfuse completo são 7 contêineres
+  (Postgres, ClickHouse, Redis, MinIO e os serviços dele) para ver três datasets.
+
 ## O que eu faria diferente
 
 - **Perguntas escritas por pessoas** para a busca, para medir sem o viés das perguntas geradas a partir do trecho.
 - **Separar as debêntures incentivadas** no gráfico da dívida antes de tirar conclusão sobre a queda do spread.
 - **Mostrar ao juiz o cabeçalho dos trechos** (empresa, data, assunto), que quem responde vê e ele não.
-- **Langfuse ao vivo desde a primeira semana**, em vez de deixar para o fim.
+- **Langfuse desde a primeira semana**, em vez de deixar para o fim: o envio ficou semanas testado só com um cliente
+  falso, e a primeira rodada de verdade achou uma descrição errada no dataset da extração.

@@ -9,6 +9,7 @@ from b3tx.eval.run_extraction import RunResult
 from b3tx.eval.scoring import DocScore
 
 DATASET = "extraction-gold"
+DESCRIPTION = "CVM filings; gold events pre-reviewed by AI against the PDF text, approved by the author"
 
 
 def _evaluations(score: DocScore) -> list[Any]:
@@ -41,7 +42,7 @@ def _push_run(client: Any, items: list, run: RunResult) -> None:
 
 def push_to_langfuse(client: Any, gold: list[GoldDocument], runs: list[RunResult]) -> None:
     try:
-        client.create_dataset(name=DATASET, description="CVM filings, events reviewed by hand")
+        client.create_dataset(name=DATASET, description=DESCRIPTION)
     except Exception:  # the dataset already exists
         pass
     for doc in gold:

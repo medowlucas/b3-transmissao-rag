@@ -45,3 +45,14 @@ def test_push_creates_items_and_one_experiment_per_run():
     assert [e[0] for e in lf.experiments] == ["qwen3-14b · v1", "qwen3-14b · v2"] and lf.flushed
     names = {ev.name if hasattr(ev, "name") else ev["name"] for ev in lf.experiments[0][2][0]}
     assert {"event_recall", "invented_fields"} <= names
+
+
+def test_dataset_description_says_how_the_gold_set_was_made():
+    class Recorder(FakeLangfuse):
+        def create_dataset(self, *, name, **kw):
+            self.description = kw.get("description", "")
+
+    lf = Recorder()
+    push_to_langfuse(lf, [], [])
+    assert "by hand" not in lf.description
+    assert "pre-reviewed by AI" in lf.description and "approved by the author" in lf.description

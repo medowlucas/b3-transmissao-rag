@@ -202,6 +202,15 @@ def cmd_serve(args: argparse.Namespace, settings: Settings) -> int:
     return 0
 
 
+def cmd_mcp(args: argparse.Namespace, settings: Settings) -> int:
+    from b3tx.app.mcp_server import create_server
+    from b3tx.app.snapshot import load_app_snapshot
+    from b3tx.rag.chunks import CHUNKS_PATH, SNAPSHOT_DIR, load_chunks
+
+    create_server(load_app_snapshot(SNAPSHOT_DIR), load_chunks(CHUNKS_PATH)).run("stdio")
+    return 0
+
+
 def cmd_gold_template(args: argparse.Namespace, settings: Settings) -> int:
     out = Path(args.out)
     if out.exists() and not args.force:
@@ -296,6 +305,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--port", type=int, default=8000)
     p.add_argument("--no-browser", action="store_true")
     p.set_defaults(func=cmd_serve)
+    p = sub.add_parser("mcp", help="MCP server on stdio: search_documents, list_events, debt_spread")
+    p.set_defaults(func=cmd_mcp)
     p = sub.add_parser("gold-template", help="write the gold-set sample, pre-filled with the model's events")
     p.add_argument("--model")
     p.add_argument("--n", type=int, default=40)

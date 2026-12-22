@@ -63,5 +63,8 @@ def test_run_counts_a_failed_document_as_all_missed():
     assert run.failures == ["B-v1"] and run.summary["event_recall"].value == 0.5 and run.latency_s is None
 
 
-def test_report_discloses_prefill_bias():
-    assert "pré-preenchido" in render_report(RUNS, COMPARISON, {})
+def test_report_discloses_how_the_gold_set_was_made():
+    report = render_report(RUNS, COMPARISON, {})
+    assert "pré-revisado por subagentes do Claude" in report
+    assert "aprovado pelo autor" in report
+    assert "pré-preenchido com a saída do qwen3-14b" in report

@@ -47,15 +47,17 @@ def render_report(
     lines += [
         "",
         f"Cada célula: valor [intervalo de 95% por bootstrap de documentos]. Amostra: n = {n_docs} documentos "
-        "do gabarito, revisados à mão; com uma amostra desse tamanho, diferenças pequenas cabem no intervalo.",
+        "do gabarito; com uma amostra desse tamanho, diferenças pequenas cabem no intervalo.",
         "",
         "- **Tipos certos:** documentos em que o conjunto de tipos de evento bate com o gabarito.",
         "- **Campos certos:** campos preenchidos (no gabarito ou na previsão) com o valor certo, nos eventos casados.",
         "- **Campos inventados:** campos que o modelo preencheu e o documento não traz, entre os que ele preencheu.",
         "- **Eventos achados / corretos:** recall e precisão dos eventos.",
         "",
-        "Viés conhecido: o gabarito foi pré-preenchido com a saída do qwen3-14b no esquema v2 e depois revisado à mão, "
-        "o que pode favorecer esse modelo e esse esquema. Os prompts do v2 foram ajustados em três documentos de 2024 "
+        "Como o gabarito foi feito: pré-preenchido com a saída do qwen3-14b no esquema v2, depois pré-revisado por "
+        "subagentes do Claude, que releram o texto de cada documento sem partir dessa saída, e aprovado pelo autor. "
+        "É um gabarito revisado por IA, não anotado à mão; o ponto de partida ainda pode favorecer o qwen3-14b e o v2. "
+        "Os prompts do v2 foram ajustados em três documentos de 2024 "
         "do experimento 01 (a debênture e o leilão da Taesa e a oferta de ações da ISA).",
         "",
     ]

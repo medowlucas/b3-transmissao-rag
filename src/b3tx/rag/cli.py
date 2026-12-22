@@ -37,6 +37,20 @@ def cmd_embed(args: argparse.Namespace, settings: Settings) -> int:
     return 0
 
 
+def cmd_questions_template(args: argparse.Namespace, settings: Settings) -> int:
+    from b3tx.llm.client import make_llm
+    from b3tx.rag.questions import generate_questions, sample_chunks, write_questions_template
+
+    out = Path(args.out)
+    if out.exists() and not args.force:
+        raise SystemExit(f"{out} exists (it may hold a review); pass --force to replace it")
+    sample = sample_chunks(load_chunks(Path(args.chunks)), n=args.n, seed=args.seed)
+    questions = generate_questions(make_llm(settings, args.model), sample)
+    write_questions_template(out, questions, force=args.force)
+    print(f"questions={len(questions)} -> {out}")
+    return 0
+
+
 def register(sub) -> None:
     p = sub.add_parser("chunks", help="split the stored pages into chunks and write the snapshot")
     p.add_argument("--size", type=int, default=CHUNK_SIZE)
@@ -48,3 +62,11 @@ def register(sub) -> None:
     p.add_argument("--chunks", default=str(CHUNKS_PATH))
     p.add_argument("--out", help="default: snapshot/vectors-<model>.npy")
     p.set_defaults(func=cmd_embed)
+    p = sub.add_parser("questions-template", help="generate the evaluation questions for hand review")
+    p.add_argument("--n", type=int, default=100)
+    p.add_argument("--seed", type=int, default=21)
+    p.add_argument("--model")
+    p.add_argument("--chunks", default=str(CHUNKS_PATH))
+    p.add_argument("--out", default="eval/gold/questions.jsonl")
+    p.add_argument("--force", action="store_true")
+    p.set_defaults(func=cmd_questions_template)

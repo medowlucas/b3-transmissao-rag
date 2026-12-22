@@ -127,6 +127,8 @@ O esquema pesa mais que o modelo: com o mesmo Qwen3, v2 sobe os campos certos em
 - **O repositório é a fonte da verdade.** Gabaritos, perguntas, marcações e gravações ficam versionados; o Langfuse serve
   para ver os experimentos, não para guardar o que o CI confere.
 
+Todas as decisões, com o que cada uma custa, estão em [`DECISOES.md`](DECISOES.md).
+
 ## O caminho
 
 O projeto foi feito em etapas, com um diário por etapa:

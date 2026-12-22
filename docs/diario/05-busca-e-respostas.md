@@ -1,6 +1,6 @@
 # 05 · Busca e respostas com citação (22/12/2026)
 
-Fim do [plano 2](../plano/2026-12-22-plano-2-busca-e-respostas.md): o `b3tx ask` busca nos 571 documentos e responde com
+Fim do [plano 2](../plano/2026-12-22-plano-2-busca-e-respostas.md): o `b3tx ask` busca nos 570 documentos que têm texto (um dos 571 não gerou trecho) e responde com
 citação obrigatória, e duas avaliações medem a busca e as respostas. São 227 testes. O retrato da base (trechos e vetores,
 8 MB) está no repositório, e o CI refaz as duas avaliações a partir das gravações e confere se os números publicados batem.
 
@@ -17,7 +17,7 @@ citação obrigatória, e duas avaliações medem a busca e as respostas. São 2
 
 O Qwen3 gerou 100 perguntas a partir de trechos sorteados, equilibrados por empresa e ano. Somei 10 que os documentos não
 respondem: cotação, Selic, recomendação de compra e outras empresas. Subagentes do Claude conferiram cada pergunta contra o
-texto da página, e eu aprovei. O resultado: **30 mantidas, 57 corrigidas e 13 excluídas.**
+texto da página, e eu aprovei. Das 100 geradas: **30 mantidas, 57 corrigidas e 13 excluídas.**
 
 - **Excluídas:** cotação e oscilação de mercado, aviso legal repetido em toda oferta, contato do RI e o eixo de um gráfico
   lido como número.
@@ -28,7 +28,8 @@ texto da página, e eu aprovei. O resultado: **30 mantidas, 57 corrigidas e 13 e
   - perguntas que pediam "a data do comunicado", cuja resposta era só a data de entrega.
 
 As perguntas se dividem em `dev` (22) e `test` (75), por sorteio fixo. Tamanho do trecho e modelo de embeddings foram
-escolhidos só no dev, e os números abaixo são todos do test.
+escolhidos só no dev, e os números abaixo são todos do test. A exceção é o juiz: as 30 respostas usadas para ajustá-lo
+são do test (ver abaixo).
 
 ## Ajuste no dev
 
@@ -57,7 +58,9 @@ empresa ou período. Detalhes em [`docs/resultados/busca.md`](../resultados/busc
 | Qwen3 14B | 0,93 | 0,92 | 0,94 | 1,00 |
 | gpt-oss 20B | 0,88 | 0,90 | 0,90 | 1,00 |
 
-- **Os dois empatam em fidelidade:** −0,02 [−0,05–0,00]. O Qwen3 responde um pouco mais, e o gpt-oss é bem mais rápido.
+- **Fidelidade quase igual:** nas perguntas que os dois responderam, o gpt-oss fica 0,02 abaixo, com intervalo de −0,05 a
+  0,00. O intervalo encosta no zero, então é uma vantagem pequena do Qwen3, não um empate firme. O Qwen3 também responde um
+  pouco mais.
 - **Nenhum dos dois inventou resposta fora do acervo:** nas 7 do test (cotação, P/L, lucro da Eletrobras, "vale mais a pena comprar Taesa ou Alupar?"), os dois deram
   "Não encontrei".
 
@@ -82,7 +85,8 @@ Na rodada 1, as 3 discordâncias eram o juiz rigoroso demais:
 
 O texto do juiz passou a cobrir os três casos, e o kappa passou do mínimo de 0,6 do plano. Ressalvas:
 
-- **O juiz foi ajustado contra as mesmas 30 marcações que medem a concordância**, o que tende a inflar o número.
+- **O juiz foi ajustado contra as mesmas 30 marcações que medem a concordância**, o que tende a inflar o número. E essas
+  30 são respostas do Qwen3 no test: a coluna "Fiéis" do test também saiu de um juiz ajustado em parte nelas.
 - **Com só 2 infiéis, o kappa é frágil:** o intervalo vai de 0 a 1.
 - **O juiz não vê o cabeçalho dos trechos** (empresa, data de entrega, assunto), e quem responde vê. Na discordância que
   sobrou, a resposta trocou "nesta data" pela data de entrega do documento, o que é justo para quem viu o cabeçalho. Fica

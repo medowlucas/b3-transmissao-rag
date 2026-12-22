@@ -26,7 +26,7 @@ Cada ponto é uma debênture em IPCA: a taxa da série menos a NTN-B de vencimen
 ![Spread das debêntures sobre a NTN-B](docs/resultados/spread-vs-ntnb.svg)
 
 **As transmissoras passaram a captar abaixo do Tesouro IPCA+.** A explicação provável é a isenção de IR das debêntures
-incentivadas, que o gráfico ainda não separa. Em 20 das 35 séries, a NTN-B mais próxima vence a mais de 2 anos da série
+incentivadas, que o gráfico ainda não separa. Em 22 das 35 séries, a NTN-B mais próxima vence a mais de 2 anos da série
 (ponto vazado: comparação aproximada). As 171 séries que o modelo achou foram conferidas uma a uma contra o PDF, e 58
 ficaram; o porquê de cada exclusão está no [diário 04](docs/diario/04-dados-e-extracao.md).
 
@@ -37,7 +37,7 @@ Precisa só do [uv](https://docs.astral.sh/uv/).
 ```bash
 git clone https://github.com/medowlucas/b3-transmissao-rag
 cd b3-transmissao-rag
-uv run demo            # abre http://127.0.0.1:8000: sem LM Studio, sem chave, sem baixar nada
+uv run demo            # abre http://127.0.0.1:8000: sem LM Studio, sem chave e sem baixar dados ou modelos
 ```
 
 O modo demonstração responde as 10 perguntas prontas pelas gravações. Uma pergunta nova mostra os trechos que a busca
@@ -49,7 +49,7 @@ Com o [LM Studio](https://lmstudio.ai/) ligado (`qwen3-14b` e `text-embedding-bg
 uv run b3tx serve                      # a tela com o modelo local
 uv run b3tx ask "Qual o deságio da Taesa no leilão de 2024?"
 uv run b3tx mcp                        # servidor MCP no stdio (ver abaixo)
-uv run pytest -q                       # 255 testes, nenhum usa rede ou modelo
+uv run pytest -q                       # 258 testes, nenhum usa rede ou modelo
 ```
 
 ## O que o projeto mostra

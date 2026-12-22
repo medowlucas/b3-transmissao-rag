@@ -1,7 +1,7 @@
 # 06 · Tela, modo demonstração e MCP (22/12/2026)
 
 Fim do [plano 3](../plano/2026-12-22-plano-3-tela-e-demo.md): `uv run demo` abre a tela num clone novo, sem LM Studio,
-sem chave e sem baixar nada. São 255 testes.
+sem chave e sem baixar dados ou modelos (o primeiro `uv run` só instala o Python e as dependências). São 258 testes.
 
 ## A maquete antes da tela
 

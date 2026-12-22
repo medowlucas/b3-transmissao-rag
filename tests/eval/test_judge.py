@@ -110,3 +110,15 @@ def test_judge_prompt_covers_the_three_calibration_misses():
     assert "CTEEP" in JUDGE_SYSTEM
     assert "omitir" in JUDGE_SYSTEM.lower()
     assert "PDF" in JUDGE_SYSTEM
+
+
+def test_labels_of_models_or_questions_that_did_not_run_are_left_out_not_called_changed():
+    from b3tx.eval.judge import labels_for_runs
+
+    def label(qid, model):
+        return JudgeLabel(question_id=qid, model=model, answer_hash="h", question="?", answer="a", sources=[],
+                          faithful=True, reviewed=True)
+
+    labels = [label("q1", "m"), label("q2", "m"), label("q1", "other")]
+    kept = labels_for_runs(labels, {("q1", "m")})
+    assert [(x.question_id, x.model) for x in kept] == [("q1", "m")]

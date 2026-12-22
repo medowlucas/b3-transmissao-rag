@@ -109,3 +109,15 @@ def test_report_discloses_how_the_judge_labels_were_made():
     assert "pré-marcadas por subagentes do Claude" in md
     assert "aprovadas pelo autor" in md
     assert "mesmas marcações" in md  # the judge prompt was tuned on them
+
+
+def test_report_without_a_judge_shows_a_dash_for_faithfulness_not_zero():
+    from b3tx.eval.run_answers import render_answer_report
+    from b3tx.eval.stats import bootstrap_mean
+
+    s = bootstrap_mean([1.0], "x")
+    metrics = {"m": {"answered": s, "cites_source": s, "faithful": bootstrap_mean([], "faithful"),
+                     "refuses_out_of_scope": s}}
+    md = render_answer_report(metrics, None, None, None, 1, "test", None, "r")
+    row = next(line for line in md.splitlines() if line.startswith("| m |"))
+    assert row.split("|")[4].strip() == "—" and "0.00 [0.00–0.00]" not in row

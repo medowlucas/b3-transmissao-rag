@@ -123,3 +123,26 @@ def test_vectors_are_stale_when_only_the_embedded_text_changes(tmp_path):
     edited = [CHUNKS[0].model_copy(update={"subject": "Outro assunto"}), *CHUNKS[1:]]
     with pytest.raises(StaleVectors, match="chunks"):
         load_vectors(tmp_path / "v.npy", "fake", edited)
+
+
+def test_recording_a_query_returns_the_same_vector_a_replay_will(tmp_path):
+    # the recorder used to return the exact vector and the replay the rounded one: a near tie could flip order
+    exact = np.array([0.12345678901, -0.98765432109, 0.5], dtype=np.float32)
+    recorded = QueryCache(tmp_path / "q.json", "record").get_or_call("taxa", lambda: exact)
+    replayed = QueryCache(tmp_path / "q.json", "replay").get_or_call("taxa", lambda: pytest.fail("no call in replay"))
+    assert np.array_equal(recorded, replayed)
+
+
+def test_vectors_whose_shape_disagrees_with_the_sidecar_are_refused(tmp_path):
+    # the .npy and its .json are two files: a run stopped between them must not load half-new vectors
+    matrix = FakeEmbedder().embed_documents([c.text for c in CHUNKS])
+    save_vectors(tmp_path / "v.npy", "fake", matrix, CHUNKS)
+    np.save(tmp_path / "v.npy", matrix[:2].astype(np.float16), allow_pickle=False)
+    with pytest.raises(StaleVectors, match="2"):
+        load_vectors(tmp_path / "v.npy", "fake", CHUNKS)
+
+
+def test_saving_vectors_leaves_no_temporary_files(tmp_path):
+    matrix = FakeEmbedder().embed_documents([c.text for c in CHUNKS])
+    save_vectors(tmp_path / "v.npy", "fake", matrix, CHUNKS)
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["v.json", "v.npy"]

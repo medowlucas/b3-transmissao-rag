@@ -174,8 +174,9 @@ def cmd_eval_answers(args: argparse.Namespace, settings: Settings) -> int:
     agreement = None
     labels_path = Path(args.labels)
     if judge is not None and labels_path.exists():
-        labels = [x for x in judge_mod.load_judge_labels(labels_path, allow_unreviewed=True)
-                  if x.reviewed and x.faithful is not None]
+        ran = {(qid, r.model) for r in runs for qid in r.answers}
+        labels = [x for x in judge_mod.labels_for_runs(judge_mod.load_judge_labels(labels_path, allow_unreviewed=True),
+                                                       ran) if x.reviewed and x.faithful is not None]
         verdicts = {(qid, r.model): (judge_mod.answer_hash(r.answers[qid]), v)
                     for r in runs for qid, v in r.verdicts.items()}
         if labels:

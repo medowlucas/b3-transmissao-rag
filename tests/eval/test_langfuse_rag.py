@@ -19,6 +19,8 @@ class FakeLangfuse:
         self.items.append((dataset_name, id, input, expected_output))
 
     def get_dataset(self, name):
+        if not self.exists and name not in self.datasets:
+            raise RuntimeError("404 dataset not found")
         return type("D", (), {"items": [Item(i[2]) for i in self.items] + [Item({"id": "other"})]})()
 
     def run_experiment(self, *, name, data, task, evaluators, **kw):
@@ -48,3 +50,17 @@ def test_existing_dataset_is_reused():
     lf = FakeLangfuse(exists=True)
     push_experiments(lf, "d", {"q1": {}}, {"q1": None}, {"r": {"q1": ("x", {"s": 1.0})}})
     assert len(lf.experiments) == 1
+
+
+def test_a_failure_creating_the_question_dataset_is_not_swallowed():
+    import pytest
+
+    class Unauthorized(FakeLangfuse):
+        def get_dataset(self, name):
+            raise RuntimeError("404 dataset not found")
+
+        def create_dataset(self, *, name, **kw):
+            raise RuntimeError("401 unauthorized")
+
+    with pytest.raises(RuntimeError, match="401"):
+        push_experiments(Unauthorized(), "d", {}, {}, {})

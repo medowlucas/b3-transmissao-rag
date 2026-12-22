@@ -216,6 +216,8 @@ def _summary(metric: str, point: float, boot: np.ndarray) -> Summary:
 
 
 def summarize(scores: list[DocScore], n_boot: int = 2000, seed: int = 21) -> dict[str, Summary]:
+    if not scores:
+        raise ValueError("nenhum documento para resumir: o gabarito está vazio ou nenhum documento foi avaliado")
     m = _matrix(scores)
     sums, boot = m.sum(axis=0), _resampled_sums(m, n_boot, seed)
     return {metric: _summary(metric, _ratio(sums, metric), _ratio(boot, metric)) for metric in _METRICS}

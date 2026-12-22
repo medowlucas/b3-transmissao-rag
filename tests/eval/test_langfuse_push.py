@@ -49,6 +49,13 @@ def test_push_creates_items_and_one_experiment_per_run():
 
 def test_dataset_description_says_how_the_gold_set_was_made():
     class Recorder(FakeLangfuse):
+        description = None
+
+        def get_dataset(self, name):
+            if self.description is None:
+                raise RuntimeError("404 dataset not found")
+            return super().get_dataset(name)
+
         def create_dataset(self, *, name, **kw):
             self.description = kw.get("description", "")
 
@@ -56,3 +63,17 @@ def test_dataset_description_says_how_the_gold_set_was_made():
     push_to_langfuse(lf, [], [])
     assert "by hand" not in lf.description
     assert "pre-reviewed by AI" in lf.description and "approved by the author" in lf.description
+
+
+def test_a_failure_creating_the_dataset_is_not_swallowed():
+    import pytest
+
+    class Unauthorized(FakeLangfuse):
+        def get_dataset(self, name):
+            raise RuntimeError("404 dataset not found")
+
+        def create_dataset(self, *, name, **kw):
+            raise RuntimeError("401 unauthorized")
+
+    with pytest.raises(RuntimeError, match="401"):
+        push_to_langfuse(Unauthorized(), [], [])

@@ -89,6 +89,12 @@ def load_judge_labels(path: Path, allow_unreviewed: bool = False) -> list[JudgeL
     return labels
 
 
+def labels_for_runs(labels: list[JudgeLabel], ran: set[tuple[str, str]]) -> list[JudgeLabel]:
+    """Only the labels of (question, model) pairs this run answered: a label of a model or question that did not
+    run says nothing about the judge, and must not be counted as an answer that changed."""
+    return [x for x in labels if (x.question_id, x.model) in ran]
+
+
 def cohen_kappa(a: list[bool], b: list[bool]) -> float:
     if not a:
         return 0.0

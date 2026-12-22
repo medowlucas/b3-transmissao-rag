@@ -245,7 +245,8 @@ def cmd_eval_extraction(args: argparse.Namespace, settings: Settings) -> int:
     main_v1, main_v2 = by_label.get(f"{models[0]} · v1"), by_label.get(f"{models[0]} · v2")
     comparison = paired_difference(main_v1.scores, main_v2.scores, "field_accuracy") if main_v1 and main_v2 else None
     latency = {r.label: r.latency_s for r in results if r.latency_s is not None}
-    report = render_report({r.label: r.summary for r in results}, comparison, latency, n_docs=len(gold))
+    report = render_report({r.label: r.summary for r in results}, comparison, latency, n_docs=len(gold),
+                           comparison_model=models[0])
     if args.allow_unreviewed:
         report = report.replace("\n", "\n\n> Prévia: gabarito ainda não revisado à mão.\n", 1)
     out = Path(args.out_dir)

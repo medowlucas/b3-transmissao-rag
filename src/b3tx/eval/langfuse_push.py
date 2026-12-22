@@ -5,6 +5,7 @@ from __future__ import annotations
 from typing import Any
 
 from b3tx.eval.gold import GoldDocument
+from b3tx.eval.langfuse_rag import ensure_dataset
 from b3tx.eval.run_extraction import RunResult
 from b3tx.eval.scoring import DocScore
 
@@ -41,10 +42,7 @@ def _push_run(client: Any, items: list, run: RunResult) -> None:
 
 
 def push_to_langfuse(client: Any, gold: list[GoldDocument], runs: list[RunResult]) -> None:
-    try:
-        client.create_dataset(name=DATASET, description=DESCRIPTION)
-    except Exception:  # the dataset already exists
-        pass
+    ensure_dataset(client, DATASET, DESCRIPTION)
     for doc in gold:
         client.create_dataset_item(
             dataset_name=DATASET, id=f"{DATASET}-{doc.filing_id}", input={"filing_id": doc.filing_id},

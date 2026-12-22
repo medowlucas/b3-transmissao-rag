@@ -23,11 +23,12 @@ def render_report(
     comparison: Summary | None,
     latency_s: dict[str, float],
     n_docs: int = 40,
+    comparison_model: str = "qwen3-14b",
 ) -> str:
     lines = ["# Resultados da extração de eventos", ""]
     if comparison is not None:
         lines += [
-            "## Comparação principal: esquema v1 × v2 (qwen3-14b)",
+            f"## Comparação principal: esquema v1 × v2 ({comparison_model})",
             "",
             "O v1 é o esquema plano do experimento 01 (um evento por documento, campos de dívida em todo evento). "
             "O v2 lista os eventos com citação e preenche um esquema próprio de cada tipo.",

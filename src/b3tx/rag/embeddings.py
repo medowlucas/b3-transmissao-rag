@@ -70,13 +70,13 @@ class QueryCache:
             return np.array(self.data[key], dtype=np.float32)
         if self.mode == "replay":
             raise CacheMiss(f"no recorded embedding for query {text[:60]!r} in {self.path}")
-        vector = call()
-        self.data[key] = [round(float(x), 6) for x in vector]
+        self.data[key] = [round(float(x), 6) for x in call()]
         self.path.parent.mkdir(parents=True, exist_ok=True)
         tmp = self.path.with_suffix(".tmp")
         tmp.write_text(json.dumps(self.data, sort_keys=True, separators=(",", ":")), encoding="utf-8")
         os.replace(tmp, self.path)
-        return vector
+        # The rounded vector, the same one a replay reads: a near tie must not rank differently in CI.
+        return np.array(self.data[key], dtype=np.float32)
 
 
 class LMStudioEmbedder:
@@ -115,14 +115,21 @@ def _chunks_sha(chunks: list[Chunk]) -> str:
     return h.hexdigest()
 
 
+def _atomic_write(path: Path, data: bytes) -> None:
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_bytes(data)
+    os.replace(tmp, path)
+
+
 def save_vectors(path: Path, model: str, matrix: np.ndarray, chunks: list[Chunk]) -> None:
+    """Each file is replaced whole; load_vectors also checks that the two files agree."""
     buffer = io.BytesIO()
     np.save(buffer, np.ascontiguousarray(matrix, dtype=np.float16), allow_pickle=False)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_bytes(buffer.getvalue())
+    _atomic_write(path, buffer.getvalue())
     meta = {"model": model, "dim": int(matrix.shape[1]), "rows": int(matrix.shape[0]),
             "chunks_sha256": _chunks_sha(chunks)}
-    path.with_suffix(".json").write_text(json.dumps(meta, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    _atomic_write(path.with_suffix(".json"), (json.dumps(meta, indent=1, sort_keys=True) + "\n").encode("utf-8"))
 
 
 def load_vectors(path: Path, model: str, chunks: list[Chunk]) -> np.ndarray:
@@ -131,7 +138,11 @@ def load_vectors(path: Path, model: str, chunks: list[Chunk]) -> np.ndarray:
         raise StaleVectors(f"{path} was made by model {meta['model']!r}, not {model!r}")
     if meta["rows"] != len(chunks) or meta["chunks_sha256"] != _chunks_sha(chunks):
         raise StaleVectors(f"{path} was made for other chunks; run `b3tx embed --model {model}` again")
-    return _normalize(np.load(path, allow_pickle=False).astype(np.float32))
+    matrix = np.load(path, allow_pickle=False)
+    if matrix.shape != (meta["rows"], meta["dim"]):
+        raise StaleVectors(f"{path} has shape {matrix.shape}, its sidecar says {(meta['rows'], meta['dim'])}; "
+                           f"run `b3tx embed --model {model}` again")
+    return _normalize(matrix.astype(np.float32))
 
 
 class VectorIndex:

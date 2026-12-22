@@ -68,3 +68,18 @@ def test_report_discloses_how_the_gold_set_was_made():
     assert "pré-revisado por subagentes do Claude" in report
     assert "aprovado pelo autor" in report
     assert "pré-preenchido com a saída do qwen3-14b" in report
+
+
+def test_main_comparison_title_names_the_model_that_was_compared():
+    md = render_report(RUNS, COMPARISON, {}, comparison_model="openai/gpt-oss-20b")
+    title = next(line for line in md.splitlines() if line.startswith("## Comparação principal"))
+    assert title == "## Comparação principal: esquema v1 × v2 (openai/gpt-oss-20b)"
+
+
+def test_summary_of_no_documents_is_a_clear_error():
+    import pytest
+
+    from b3tx.eval.scoring import summarize
+
+    with pytest.raises(ValueError, match="nenhum documento"):
+        summarize([])

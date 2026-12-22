@@ -87,7 +87,9 @@ def render_answer_report(metrics: dict[str, dict[str, Summary]], agreement: dict
     lines += ["## Por modelo", "", "| Modelo | " + " | ".join(t for _, t in COLUMNS) + " |",
               "|---|" + "---|" * len(COLUMNS)]
     for model, m in metrics.items():
-        lines.append(f"| {model} | " + " | ".join(_cell(m[k]) for k, _ in COLUMNS) + " |")
+        # without a judge there is no faithfulness to show: a dash, not a 0.00 that reads as "all unfaithful"
+        lines.append(f"| {model} | " + " | ".join("—" if k == "faithful" and judge is None else _cell(m[k])
+                                                  for k, _ in COLUMNS) + " |")
     lines += [
         "",
         f"Cada célula: valor [intervalo de 95% por bootstrap das perguntas]. Amostra: n = {n} perguntas da parte "

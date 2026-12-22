@@ -1,0 +1,20 @@
+{
+ "elapsed_s": 43.51,
+ "key": "170f20c4dee18d1deef079a8c13b7fde2a6bb60de03d4c718cc0ff35a6ee42e8",
+ "name": "details:018376IPE281120230104525810-91-v1:1",
+ "response": {
+  "bookbuilding_date": null,
+  "issue_number": null,
+  "series": [
+   {
+    "amount_brl": null,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "IPCA",
+    "maturity": null,
+    "spread_pct": null
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

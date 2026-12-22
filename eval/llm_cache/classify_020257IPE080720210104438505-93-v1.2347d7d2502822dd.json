@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 34.28,
+ "key": "2347d7d2502822ddde4cc0d92ebff3ddb5d40cbb9450aebd1f1c0941dbda783d",
+ "name": "classify:020257IPE080720210104438505-93-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "processo de alienação da participação da Cemig na Taesa",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.18,
+ "key": "5e27e50c345a05975a8ed620f6472c9d1f44e6a1bb46be8d605c6822d1c99235",
+ "name": "classify:020257IPE290420190104358410-62-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concluiu, nesta data, a aquisição de 23,0355% das ações da Empresa de Transmissão do Alto Uruguai S.A. – ETAU (\"Aquisição\"), por meio do pagamento do valor de R$ 32.880.396,40",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

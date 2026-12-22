@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.55,
+ "key": "f9ee73eea915773cc90f1d4349bc75a0390ca3724c0832dbee495d4a9004c04b",
+ "name": "classify:020257IPE270320260116978449-34-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo da Companhia através da 21ª (vigésima primeira) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em duas séries (“Debêntures”), no valor total de R$ 800.000.000,00 (oitocentos milhões de reais), para distribuição pública, sob o rito de registro automático",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

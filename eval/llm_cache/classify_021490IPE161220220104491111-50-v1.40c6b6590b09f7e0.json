@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.43,
+ "key": "40c6b6590b09f7e0b632c5e6e70039bda1c5bd302d07f5c384dcbe8658e08235",
+ "name": "classify:021490IPE161220220104491111-50-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "sagrou-se vencedora do Lote 06 do Leilão 02/2022 - ANEEL, através do consórcio Olympus XIV.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

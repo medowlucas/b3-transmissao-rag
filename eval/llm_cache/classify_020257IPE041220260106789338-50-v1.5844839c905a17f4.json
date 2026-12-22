@@ -1,0 +1,34 @@
+{
+ "elapsed_s": 21.41,
+ "key": "5844839c905a17f4825b18a155ec737d551886e1528cbe6040b0a8316d851966",
+ "name": "classify:020257IPE041220260106789338-50-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O Operador Nacional do Sistema Elétrico (“ONS”) emitiu o Termo de Liberação referente à entrada em operação do Banco de Capacitores Série (“BCS\") de 500 kV instalado na Subestação de Presidente Dutra, no Estado do Maranhão.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "BCS BC2 Açailândia (MA) ... Entrada em operação: 04/06/2026",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "BCS BC3 Açailândia (MA) ... Entrada em operação: 11/06/2026",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "BCS BC3 Marabá (PA) ... Entrada em operação: 10/08/2026",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "BCS BC3 Presidente Dutra (MA) ... Entrada em operação: 29/11/2026",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

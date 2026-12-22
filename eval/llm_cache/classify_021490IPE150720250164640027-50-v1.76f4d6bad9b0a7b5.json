@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 49.83,
+ "key": "76f4d6bad9b0a7b596d6c1679e43abe7bad8303ba9218c52d2f4ad11b3fdb177",
+ "name": "classify:021490IPE150720250164640027-50-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Vale destacar que o trecho Sul do projeto, composto pela Subestação Manoel da Nóbrega e pela Linha de Transmissão Henry Borden – Manoel da Nóbrega, está em operação comercial desde maio de 2024, recebendo uma RAP de R$ 43.100.513,74 (Ciclo 2024/2025).",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "Adicionalmente, em maio de 2025, a ELTE também obteve o Termo de Liberação Definitiva (TLD) para a operação comercial do reforço nas instalações da Subestação Manoel da Nóbrega, resultando numa RAP adicional de R$ 14.236.017,45 (Ciclo 2024/2025).",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

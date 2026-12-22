@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 30.05,
+ "key": "1c33f2a5826d4392feff59fd8edb5a9a54a827fd2a01ef6fd86a101c4518e228",
+ "name": "details:020257IPE310320230104501612-44-v1:0",
+ "response": {
+  "annual_revenue_brl": 121100000.0,
+  "auction": "Leilão de Transmissão ANEEL nº 02/2022",
+  "capex_brl": 1176000000.0,
+  "discount_pct": null,
+  "lot": "3 e 5",
+  "type": "auction_won"
+ }
+}

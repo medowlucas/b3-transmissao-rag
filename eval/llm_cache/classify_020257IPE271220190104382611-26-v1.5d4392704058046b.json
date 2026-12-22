@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 23.62,
+ "key": "5d4392704058046babd1a5f0f60fc72a83ebef90d956f8bb21c0ca2c668b7cc8",
+ "name": "classify:020257IPE271220190104382611-26-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo de sua subsidiária Interligação Elétrica Ivaí S.A. (“Ivaí”) por meio da 1ª emissão de debêntures simples, não conversíveis em ações, em serie única, da espécie quirografária, a ser convolada em espécie com garantia real, com garantia adicional fidejussória, para distribuição pública com esforços restritos",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 3,
+    "quote": "lote 1, do leilão de transmissão nº 005/2016, realizado em abril de 2017, em que a Taesa participa em parceria com a Companhia de Transmissão de Energia Elétrica Paulista - ISA CTEEP",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

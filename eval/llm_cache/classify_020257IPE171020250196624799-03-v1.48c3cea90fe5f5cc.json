@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 41.75,
+ "key": "48c3cea90fe5f5cc4f3c8a027763053152cc032ecc7c9751651811fb8d64f012",
+ "name": "classify:020257IPE171020250196624799-03-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Oferta de Aquisição Facultativa de Debêntures da Primeira Série da 10ª (Décima) Emissão de Debêntures Simples, Não Conversíveis em Ações, da Espécie Quirografária, em Duas Séries",
+    "type": "buyback"
+   },
+   {
+    "page": 4,
+    "quote": "emissão das debêntures da 19ª (décima nona) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em série única, pela Companhia, no valor total de até R$ 688.000.000,00",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "elapsed_s": 17.68,
+ "key": "e9081ce963d6c55d5e1e8cafa60a226e72c823ada2c3762c9b7585b378d37cb4",
+ "name": "details:018376IPE041220200104416911-04-v1:1",
+ "response": {
+  "bookbuilding_date": null,
+  "issue_number": null,
+  "series": [
+   {
+    "amount_brl": 21000000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "IPCA",
+    "maturity": null,
+    "spread_pct": 4.7
+   },
+   {
+    "amount_brl": 82000000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "IPCA",
+    "maturity": null,
+    "spread_pct": 3.5
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

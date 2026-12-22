@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 15.11,
+ "key": "544fa38b58126e6be1ae44acdf77931880943fb996951854f1efe3026a08a862",
+ "name": "classify:018376IPE291020210104449810-66-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Desta forma, a companhia conclui o empreendimento do lote 10 do leilão de transmissão 002/2018 realizado em junho de 2018.",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "O projeto foi integralmente financiado por meio de debêntures emitidas na ISA CTEEP.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

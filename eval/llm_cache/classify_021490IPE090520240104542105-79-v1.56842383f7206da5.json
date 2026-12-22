@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.92,
+ "key": "56842383f7206da5cbbe6cc80efefcc785258cda0759f24a2607852f43fbc465",
+ "name": "classify:021490IPE090520240104542105-79-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu do Operador Nacional do Sistema Elétrico – ONS, o Termo de Liberação Definitivo – TLD, do trecho do litoral sul [...] autoriza o recebimento de receita a partir de 08 de maio de 2024.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

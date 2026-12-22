@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.36,
+ "key": "a69eb194bb46be4a1776f53cdc0dfbaebf98d7d2936a31eda9a177a7fa3da2ba",
+ "name": "classify:020257IPE220520250126407012-27-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O Sr. Fábio Antunes Fernandes apresentou hoje, 22 de maio de 2025, a sua carta de renúncia ao cargo de Diretor de Negócios com efeito imediato.\nO Conselho de Administração da Companhia, em reunião realizada na mesma data, elegeu Mauricio Dall'Agnese como novo Diretor de Negócios, com posse a partir de amanhã, 23 de maio...",
+    "type": "management_change"
+   }
+  ]
+ }
+}

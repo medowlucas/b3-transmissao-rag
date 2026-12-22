@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.32,
+ "key": "734238017643eab5b59f9772c894eef7f8a52424a0abddbec4afcefac4982477",
+ "name": "classify:020257IPE100820260152134455-42-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concedida a Licença de Instalação (“LI”) pela Companhia Ambiental do Estado de São Paulo (“CETESB\") para a SE Estância de 440/138 kV, seccionamento entre a SE Estância e a LT 440 kV Bauru – Salto (C1) e derivações da linha de distribuição de 138 kV Bracell – Barra Bonita (C1 e C2) na SE Estância",
+    "type": "license"
+   }
+  ]
+ }
+}

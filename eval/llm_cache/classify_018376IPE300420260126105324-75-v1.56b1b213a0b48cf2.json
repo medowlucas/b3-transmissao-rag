@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.2,
+ "key": "56b1b213a0b48cf2487338519598960c0f6d77eeaf636a9c648cfb22f8580592",
+ "name": "classify:018376IPE300420260126105324-75-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ISA ENERGIA BRASIL S.A. (B3: ISAE3, ISAE4) (“ISA ENERGIA BRASIL”, “Companhia”), em atendimento ao disposto no artigo 28 da Resolução da CVM nº 23, de 25 de fevereiro de 2021, vem a público informar que contratou a Ernst Young Auditores Independentes S.S. (“EY”) como empresa responsável pela auditoria independente das suas demonstrações financeiras em substituição à Deloitte Touche Tohmatsu Auditores Independentes Ltda. (“Deloitte”).",
+    "type": "other"
+   }
+  ]
+ }
+}

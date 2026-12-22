@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.6,
+ "key": "e21a0ad47641ece3f342bdf20772cab709d584ea80a2345dd8ec47d4c99e76d2",
+ "name": "classify:018376IPE250320250104574111-29-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "OFERTA PÚBLICA DE DISTRIBUIÇÃO DA 18ª (DÉCIMA OITAVA) EMISSÃO DE DEBÊNTURES SIMPLES, NÃO CONVERSÍVEIS EM AÇÕES, DA ESPÉCIE QUIROGRAFÁRIA, EM 2 (DUAS) SÉRIES, PARA DISTRIBUIÇÃO PÚBLICA",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

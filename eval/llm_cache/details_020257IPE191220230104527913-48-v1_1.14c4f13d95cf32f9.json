@@ -1,0 +1,20 @@
+{
+ "elapsed_s": 26.25,
+ "key": "14c4f13d95cf32f910bf517755efdaaabe7d6b3e7df2f97b8518ff1d1199ab54",
+ "name": "details:020257IPE191220230104527913-48-v1:1",
+ "response": {
+  "bookbuilding_date": null,
+  "issue_number": 8,
+  "series": [
+   {
+    "amount_brl": null,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "IPCA",
+    "maturity": "2039-12-15",
+    "spread_pct": null
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

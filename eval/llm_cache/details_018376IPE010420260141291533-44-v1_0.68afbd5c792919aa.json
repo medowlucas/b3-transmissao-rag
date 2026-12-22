@@ -1,0 +1,28 @@
+{
+ "elapsed_s": 29.78,
+ "key": "68afbd5c792919aae7414d09a683841242b6950f4e716368517bf0520b30f932",
+ "name": "details:018376IPE010420260141291533-44-v1:0",
+ "response": {
+  "bookbuilding_date": "2026-03-31",
+  "issue_number": 22,
+  "series": [
+   {
+    "amount_brl": 750000000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "IPCA",
+    "maturity": null,
+    "spread_pct": 6.4618
+   },
+   {
+    "amount_brl": 250000000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "IPCA",
+    "maturity": null,
+    "spread_pct": 6.4618
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

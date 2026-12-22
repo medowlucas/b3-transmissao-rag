@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 10.53,
+ "key": "d447e9c4a240d39711ec3e6e397334fb806640885759597c315de9365a4f95cc",
+ "name": "details:020257IPE150120190104348012-93-v1:2",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "Leilão Eletrobras nº 01/2018",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "P (Centroeste)",
+  "type": "auction_won"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "elapsed_s": 18.75,
+ "key": "92b91e554075db3d57a9461d3a2128489a6866299373afce753261b5da6d5876",
+ "name": "classify:018376IPE021220200104416711-37-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "celebrou com Wire Fundo de Investimento em Participações Multiestratégia e Fundo de Investimento em Participações em Infraestrutura Kavom um Contrato de Compra e Venda de Ações e Outras Avenças (“Contrato de Compra e Venda”) para aquisição, via direta e indireta, da totalidade das ações representativas do capital social da Piratininga-Bandeirantes Transmissora de Energia S.A. (“PBTE”)",
+    "type": "reorganization"
+   },
+   {
+    "page": 1,
+    "quote": "estrutura de capital dessa aquisição deve se dar por aproximadamente 20% em recursos próprios e aproximadamente 80% via captações no mercado de capitais, incluindo o refinanciamento da dívida atual.",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "A linha da PBTE conecta 2 subestações da ISA CTEEP (Bandeirantes e Piratininga 2) e entrou em operação em abril de 2020.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "A PBTE tem a concessão do lote F arrematado sem deságio no Leilão 013/2015, ocorrido em abril de 2016, para a construção e operação de uma linha de transmissão subterrânea de 30km (circuito duplo de 15km) na cidade de São Paulo.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

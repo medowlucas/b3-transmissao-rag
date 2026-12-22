@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 56.59,
+ "key": "a3c100fa2439ffe4cf4c0a83a80af720ad40b15ec32fc5adc7a2cfff7926696a",
+ "name": "classify:020257IPE200120200104385011-48-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concluiu a última energização do empreendimento EDTE - Empresa Diamantina de Transmissão de Energia S.A. (\"EDTE\"), referente ao trecho LT 230kV Poções III – Poções II.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "foram concluídas as energizações do trecho LT 500 kV Ibicoara – Poções III e da SE 500/230 kV Poções III.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "EDTE é o empreendimento do lote M do leilão de transmissão nº 013/2015, realizado em abril de 2016, em que a Taesa participa em parceria com a sua coligada Empresa Norte de Transmissão de Energia S.A. (\"ENTE\") e a Apollo 12 Participações S.A., na proporção de 24,95%, 50,10% e 24,95%, respectivamente.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

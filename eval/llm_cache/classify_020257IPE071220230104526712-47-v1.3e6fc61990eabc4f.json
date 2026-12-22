@@ -1,0 +1,39 @@
+{
+ "elapsed_s": 35.07,
+ "key": "3e6fc61990eabc4f7a2f66eab1dd4003eaa2af24a30191a5f009183220e03861",
+ "name": "classify:020257IPE071220230104526712-47-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Companhia tem perseguido, de forma recorrente, a otimização de seus processos, dos procedimentos administrativos e operacionais, bem como a simplificação de estrutura societária.",
+    "type": "reorganization"
+   },
+   {
+    "page": 1,
+    "quote": "A Incorporação deverá ser submetida à deliberação da Assembleia Geral da Companhia, convocada para o dia 29 de dezembro de 2023.",
+    "type": "reorganization"
+   },
+   {
+    "page": 2,
+    "quote": "A Companhia incorporará a totalidade do patrimônio de cada uma das Incorporadas, cujas ações são detidas, em sua totalidade, pela Companhia.",
+    "type": "reorganization"
+   },
+   {
+    "page": 3,
+    "quote": "A operação foi objeto de deliberação pelo Conselho de Administração em reunião realizada em 06 de outubro de 2023 e avaliação pelo Conselho Fiscal da Companhia em reunião realizada em 06 de dezembro de 2023.",
+    "type": "reorganization"
+   },
+   {
+    "page": 3,
+    "quote": "Exclusivamente com relação a Sant’Ana, foi obtida anuência prévia para a Incorporação pela totalidade dos titulares de debêntures em circulação da 8ª (oitava) emissão de debêntures simples, não conversíveis em ações, em série única, da espécie com garantia real, para distribuição pública, com esforços restritos de colocação, da Companhia, reunidos em assembleia geral de debenturistas realizada em 10 de novembro de 2023.",
+    "type": "reorganization"
+   },
+   {
+    "page": 4,
+    "quote": "A Incorporação está sujeita, nos termos da regulamentação aplicável à anuência prévia pela Agência Nacional de Energia Elétrica - ANEEL. Em 10 de outubro de 2023, a Companhia protocolou, junto à Agência pedido de anuência prévia para a implementação da Incorporação.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

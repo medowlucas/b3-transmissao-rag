@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.97,
+ "key": "9ed4215cfd8e67f10d7ff19d9baf72ddbc197f92bd1e80e0953f4dede42f5d5d",
+ "name": "classify:018376IPE031220200104416805-11-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "CTEEP – Companhia de Transmissão de Energia Elétrica Paulista, sociedade por ações com registro de companhia aberta perante a Comissão de Valores Mobiliários (“CVM”), na categoria “A”, ... Conselho de Administração da Companhia aprovou a 9ª (nona) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em 2 (duas) séries",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

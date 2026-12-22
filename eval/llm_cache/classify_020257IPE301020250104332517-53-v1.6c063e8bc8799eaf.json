@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.68,
+ "key": "6c063e8bc8799eaf1efca904aae4667273c03c99267000a5c8e3f8259dc63f1d",
+ "name": "classify:020257IPE301020250104332517-53-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo da Companhia através da 19ª (décima nona) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em série única (\"Debêntures\"), no valor total de R$ 329.450.000,00",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 22.93,
+ "key": "63ab047fdc018cae7c7b1a40e3d4438fa5474746eae0a317e2f17938c4055209",
+ "name": "classify:018376IPE020920220104480610-49-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar o início da operação comercial da IE Biguaçu, subsidiária 100% ISA CTEEP, com mais de um ano de antecipação em relação ao prazo estabelecido pela Agência Nacional de Energia Elétrica (ANEEL).",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "conclui o lote 1 do leilão de transmissão 002/2018, realizado em junho de 2018, ao obter do Operador Nacional do Sistema Elétrico (“ONS”), em 01 de setembro de 2022, o Termo de Liberação Definitivo (“TLD”) de suas instalações.",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "financiado por meio de debênture de infraestrutura emitida na acionista.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

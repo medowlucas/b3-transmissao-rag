@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.02,
+ "key": "6fe6409431b8323c8703438ee9ff84e32103e3cc8e3a7c7dbf07469465e9b75f",
+ "name": "classify:020257IPE300520190104361511-35-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "aprovou o pedido de anuência prévia formulado pela Companhia para a aquisição de 51% das ações representativas do capital total e votante da Triângulo Mineiro Transmissora de Energia S.A. (“TMT”) e da Vale do São Bartolomeu Transmissora de Energia S.A. (\"VSB\")",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

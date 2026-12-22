@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 25.54,
+ "key": "4bd64a697c609ed0c1d3b7ab2f56b706369dc44b65e6cb3114b913f65af8ab8d",
+ "name": "classify:021490IPE171220190104381611-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "os Fundos de Investimentos geridos pela Brasil Capital atingiram participação relevante de 10,10% das ações preferenciais existentes (“ALUP4”) de emissão da Companhia, equivalentes a 28.486.598 ações desta espécie.",
+    "type": "other"
+   }
+  ]
+ }
+}

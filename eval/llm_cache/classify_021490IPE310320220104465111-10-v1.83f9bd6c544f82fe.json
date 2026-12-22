@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 16.07,
+ "key": "83f9bd6c544f82fe7da7d400d47f86942b528d76e5ccba67c3c7f096404f40cc",
+ "name": "classify:021490IPE310320220104465111-10-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu nesta data, a Licença Prévia nº 2832   (“LP”) expedida   pela Companhia    Ambiental do   Estado de   São Paulo (CETESB), atestando   a viabilidade socioambiental da   Subestação Domênico    Rangoni de 345/138 kV e dos seccionamentos associados.",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "energização deste   sistema de transmissão   está prevista para janeiro de 2024    e sua operação irá reforçar as redes das distribuidoras, além de atender o aumento da demanda de energia elétrica da região da baixada santista, composta por nove municípios.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

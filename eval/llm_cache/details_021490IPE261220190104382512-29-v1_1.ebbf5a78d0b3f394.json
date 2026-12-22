@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 23.3,
+ "key": "ebbf5a78d0b3f3949121abce90d5766b304d135e5762cfc309c8a156f333bb12",
+ "name": "details:021490IPE261220190104382512-29-v1:1",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "013/2015",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "Lote 22 da 2ª Etapa do Leilão de Transmissão ANEEL nº 013/2015 – Republicação",
+  "type": "auction_won"
+ }
+}

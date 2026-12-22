@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 19.1,
+ "key": "0f68316239032ee16ac0a668391817e03efd36bed776a63a33913c988bae6db9",
+ "name": "details:018376IPE100920190104371811-39-v1:0",
+ "response": {
+  "event_date": "2019-08-27",
+  "summary": "IE Itapura, subsidiária 100% da ISA CTEEP, obteve o Termo de Liberação Definitiva (TLD) do ONS para início da operação comercial plena em 27 de agosto de 2019, referente ao lote 25 do leilão de transmissão no 005/2016 realizado em abril de 2017. O projeto envolve a instalação de um compensador estático em 440kV na Subestação Bauru, com investimento ANEEL de R$ 138,1 milhões (ciclo 2019/2020) e Receita Anual Permitida (RAP) de R$ 11,8 milhões (ciclo 2019/2020).",
+  "type": "operation_start"
+ }
+}

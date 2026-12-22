@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.83,
+ "key": "7429dd362e427f70656fb6c775875f900afb8b04cdd842fa180467e814dd25a8",
+ "name": "classify:021490IPE301020200104413410-62-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve, na data de hoje, o Termo de Liberação de Receita – TLR, o qual autoriza o recebimento de receita a partir de 25 de outubro de 2020",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

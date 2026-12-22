@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.79,
+ "key": "c84e041fe7fbf44d532a1051cb6e2089fad03c3af836024d9d289fd03b4de5b9",
+ "name": "classify:020257IPE290420220104468005-70-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "OFERTA PÚBLICA DE DISTRIBUIÇÃO DE DEBÊNTURES SIMPLES, NÃO CONVERSÍVEIS EM AÇÕES, DA ESPÉCIE QUIROGRAFÁRIA, EM TRÊS SÉRIES, DA 12ª (DÉCIMA SEGUNDA) EMISSÃO DA TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.47,
+ "key": "68bcf3c2e7b20e1268f20e3da0b9f4b24354549245edb5115e3bcc3ba7eae93c",
+ "name": "classify:018376IPE040220210104423110-98-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "em reunião realizada em 3 de fevereiro de 2021, o Conselho de Administração da Companhia aprovou a 10ª (décima) emissão de debêntures simples, não conversíveis em ações, da espécie com garantia flutuante",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.58,
+ "key": "490409a1eb3c7f5b38233027ae4faaaab6ed532bfc0ee69b9b357ab550ae7261",
+ "name": "classify:021490IPE140320190104353810-23-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Empresa de Transmissão Agreste Potiguar S.A. (“ETAP”), recebeu a Licença de Operação (“LO”) do Instituto de Desenvolvimento Sustentável e Meio Ambiente do Rio Grande do Norte (IDEMA) para a Subestação João Câmara III",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "Empresa de Transmissão Baiana S.A. (“ETB”), recebeu a Licença de Instalação (“LI”) da Linha de Transmissão de 500 kV, Bom Jesus da Lapa II – Gentio do Ouro II, do Instituto do Meio Ambiente e Recursos Hídricos (INEMA)",
+    "type": "license"
+   }
+  ]
+ }
+}

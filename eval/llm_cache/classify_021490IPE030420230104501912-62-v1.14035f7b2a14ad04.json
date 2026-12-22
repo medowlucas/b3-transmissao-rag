@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.22,
+ "key": "14035f7b2a14ad04123b990330b216273ce7c69ae091688244ea9950e7236192",
+ "name": "classify:021490IPE030420230104501912-62-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O acordo prevê a redução progressiva da participação da Alupar na SPE nos próximos anos, observadas as anuências que se fizerem necessárias, com uma opção de venda de sua participação no empreendimento.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

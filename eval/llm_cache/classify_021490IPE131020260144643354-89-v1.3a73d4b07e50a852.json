@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 18.59,
+ "key": "3a73d4b07e50a85234b7e95f11b5ca309d6ce8a31432ba7ff3c21caf1ad5f96d",
+ "name": "classify:021490IPE131020260144643354-89-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A BlackRock, Inc. (...), informando que adquiriu ações preferenciais de emissão da Companhia, sendo que, em 08 de outubro de 2026, suas participações, de forma agregada, passaram a ser de (i) 16.488.242 ações preferenciais, representando, aproximadamente 5,195% do total de ações preferenciais de emissão da Companhia; e (ii) 52.768 instrumentos financeiros derivativos referenciados em ações preferi",
+    "type": "other"
+   },
+   {
+    "page": 2,
+    "quote": "A BlackRock, Inc. (...), informar que adquiriu ações preferenciais de emissão da Alupar Investimento S.A. (...), sendo que, em 08 de outubro de 2026, suas participações, de forma agregada, passaram a ser de (i) 16.488.242 ações preferenciais, representando, aproximadamente 5,195% do total de ações preferenciais de emissão da Companhia; e (ii) 52.768 instrumentos financeiros derivativos referenci",
+    "type": "other"
+   }
+  ]
+ }
+}

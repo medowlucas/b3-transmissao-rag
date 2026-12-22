@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 15.31,
+ "key": "7ead837f64d19e5d2cc2dee083a6960005dce098c8ac8b20622c55c16ae99a1b",
+ "name": "details:018376IPE191220190104381810-95-v1:2",
+ "response": {
+  "annual_revenue_brl": 5000000.0,
+  "auction": "Leilão de Transmissão nº 02/2019",
+  "capex_brl": 98000000.00000001,
+  "discount_pct": null,
+  "lot": "6",
+  "type": "auction_won"
+ }
+}

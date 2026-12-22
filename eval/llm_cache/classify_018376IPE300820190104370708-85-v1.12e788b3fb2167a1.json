@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.93,
+ "key": "12e788b3fb2167a19d42499d0fd5cf645af14fa59f1a9b415063e3dd04dd89c0",
+ "name": "classify:018376IPE300820190104370708-85-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar que obteve as Licenças de Instalação (“LI”), expedidas pelo Instituto Estadual do Meio Ambiente do Espírito Santo (IEMA-ES), referente às subestações e linhas de transmissão associadas à Interligação Elétrica Itaúnas S.A. (“IE Itaúnas”).",
+    "type": "license"
+   }
+  ]
+ }
+}

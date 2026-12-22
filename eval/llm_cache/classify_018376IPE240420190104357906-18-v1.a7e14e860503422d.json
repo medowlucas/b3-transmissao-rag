@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.36,
+ "key": "a7e14e860503422d28eecfb23f4a405ccf57e2ead0e55aa95def297767144817",
+ "name": "classify:018376IPE240420190104357906-18-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar que obteve a Licença de Instalação (“LI\") expedida pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (“IBAMA\") referente às instalações da Interligação Elétrica Aimorés (“IE Aimorés”).",
+    "type": "license"
+   }
+  ]
+ }
+}

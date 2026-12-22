@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 13.34,
+ "key": "04d17bbb7e0495bdcc022e78ff869089e108efeaa0c42bca44b9b4c3deb538f8",
+ "name": "classify:018376IPE100620250152086185-04-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ISA ENERGIA BRASIL S.A. (B3: ISAE3, ISAE4) (“ISA ENERGIA BRASIL”, “Companhia”) vem a público informar o início da operação comercial do projeto Água Vermelha que pertence à IE Tibagi, subsidiária integral da ISA ENERGIA BRASIL",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "foi integralmente financiado por debêntures verdes de infraestrutura",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

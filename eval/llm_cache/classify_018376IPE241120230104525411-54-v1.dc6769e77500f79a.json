@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 21.49,
+ "key": "dc6769e77500f79ae7fef7808b1c32dee5a6236673376382f0b34d7035f77f75",
+ "name": "classify:018376IPE241120230104525411-54-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista [...] realizou, na data de hoje, o resgate antecipado facultativo total das notas promissórias [...]",
+    "type": "other"
+   },
+   {
+    "page": 2,
+    "quote": "CTEEP – Companhia de Transmissão de Energia Elétrica Paulista [...] carried out the full optional early redemption of the eighth (8th) issue of commercial promissory notes [...]",
+    "type": "other"
+   }
+  ]
+ }
+}

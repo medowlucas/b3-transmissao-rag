@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.4,
+ "key": "343bd5d0c953f2e6116859592b7eeebcafeba80c9c187bca7ed4b8f02921bb7d",
+ "name": "classify:020257IPE030520230104504911-94-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Transmissora Aliança de Energia Elétrica S.A. (B3: TAEE11) (“Taesa” ou “Companhia”) vem a público informar que o Conselho de Administração, em reunião realizada nesta data, elegeu o Sr. Rinaldo Pecchio Jr. como Diretor Financeiro e de Relações com Investidores da TAESA, que tomará posse do cargo no dia 15 de maio de 2023.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

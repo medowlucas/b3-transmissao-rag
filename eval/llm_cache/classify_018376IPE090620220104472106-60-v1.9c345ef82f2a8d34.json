@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 20.83,
+ "key": "9c345ef82f2a8d345f17694a7a5f0ddee48d89ce25a66fd844799071cc764f78",
+ "name": "classify:018376IPE090620220104472106-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "início da operação comercial do Projeto Três Lagoas",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "integralmente financiado por meio de debênture de infraestrutura emitida na acionista",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

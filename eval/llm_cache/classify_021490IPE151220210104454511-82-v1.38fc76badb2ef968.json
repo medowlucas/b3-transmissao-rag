@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 29.29,
+ "key": "38fc76badb2ef968c8a3290556e2b5a3dc90791f618889b8b2c0538943360b7d",
+ "name": "classify:021490IPE151220210104454511-82-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a extensão do prazo da entrada em operação da TCE em 580 dias, alterando assim a data de entrada em operação para 03 de julho de 2023.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "estabeleceu à TCE o direito de recebimento da RAP (Receita Anual Permitida), a partir de 01 de dezembro de 2021, sendo o primeiro faturamento reconhecido em janeiro 2022",
+    "type": "other"
+   }
+  ]
+ }
+}

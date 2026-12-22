@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.21,
+ "key": "7bceaea8410cf86ec2c55a94773092d63e7bf1b53aec2fa8cfa3f10c70454423",
+ "name": "classify:020257IPE280820190104370505-30-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi protocolado perante a CVM, em 28 de agosto de 2019... pedido de registro da oferta pública de distribuição sob o regime de garantia firme de colocação de, inicialmente, 450.000 (quatrocentas e cinquenta mil) debêntures",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

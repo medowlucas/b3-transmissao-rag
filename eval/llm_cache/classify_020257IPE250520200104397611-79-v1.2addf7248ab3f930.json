@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 20.6,
+ "key": "2addf7248ab3f93004a4579eb2822746dc82ecd56bb088ad38075216e311f017",
+ "name": "classify:020257IPE250520200104397611-79-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concluiu hoje a energização do empreendimento Mariana Transmissora de Energia Elétrica S.A. (“Mariana”), que compreende a linha de transmissão de 500kV CS - Itabirito 2 - Vespasiano 2 com 82 km de extensão e duas subestações (SE 500 kV - Itabirito 2 e SE 500 kV - Vespasiano 2).",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "Licença de Instalação – LI foi emitida somente em 24 de janeiro de 2019, ou seja, 56 meses após a assinatura do contrato de concessão, quando então se iniciaram as obras, que foram concluídas em 16 meses, dentro do cronograma previsto junto a ANEEL.",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "Mariana é o empreendimento em construção do lote A do leilão de transmissão nº 013/2013, realizado em dezembro de 2013, 100% controlado pela Taesa, e está localizado no estado do Minas Gerais.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

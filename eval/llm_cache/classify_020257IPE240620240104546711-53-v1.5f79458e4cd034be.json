@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.94,
+ "key": "5f79458e4cd034bed34a6ec12c37ce0788d94c0fe28179e0477f2c28c1522159",
+ "name": "classify:020257IPE240620240104546711-53-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA) concedeu a Licença de Instalação (\"LI\") para as subestações SE Açailândia e SE Dom Eliseu II",
+    "type": "license"
+   }
+  ]
+ }
+}

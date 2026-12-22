@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 21.8,
+ "key": "63d1538091bb55b538eb9f7235553e09ca9148ba328ad3c6b87f65f6e9353d09",
+ "name": "classify:020257IPE030120190104346810-94-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Paraguaçu e Aimorés são os empreendimentos em construção dos lotes 3 e 4, respectivamente, do leilão de transmissão nº 013/2015 (parte 2), realizado em outubro de 2016",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "O prazo estipulado pela ANEEL para energização de Paraguaçu e Aimorés é fevereiro de 2022",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

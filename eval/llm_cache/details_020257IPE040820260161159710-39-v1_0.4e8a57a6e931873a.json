@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 16.27,
+ "key": "4e8a57a6e931873a0feaf6f784747df51c9fe8f9cd364178975317b760450123",
+ "name": "details:020257IPE040820260161159710-39-v1:0",
+ "response": {
+  "event_date": "2026-07-27",
+  "summary": "Energização das LTs 500 kV Ponta Grossa / Assis C1 e C2 na concessão Ananaí Transmissora de Energia Elétrica S.A., adicionando R$ 123,6 milhões à Receita Anual Permitida (RAP) da concessão, equivalente a 71,3% da RAP total da concessão com efeitos retroativos a partir de 27 de julho de 2026. O projeto atinge 97,3% da RAP total após a energização completa, com extensão de 363 km de linhas de transmissão de 500 kV e 525 kV e 4 subestações em São Paulo e Paraná, concluído aproximadamente 8 meses antes do prazo regulatório estabelecido pela ANEEL (março de 2027).",
+  "type": "operation_start"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.55,
+ "key": "5c4b3e08973fdd8610eada077df82082b2049e60654a0483b063173c5a0fcb6e",
+ "name": "classify:020257IPE010920210104444011-38-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Com isso, a concessão Janaúba entrou em operação comercial, passando a adicionar o valor de R$ 213,6 milhões de RAP para a Companhia.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

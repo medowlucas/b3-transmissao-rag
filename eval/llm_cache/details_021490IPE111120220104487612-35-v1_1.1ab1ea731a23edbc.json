@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 21.89,
+ "key": "1ab1ea731a23edbc784a2e300d504dde72e1b582bb838d34d8a365aa1b5905e8",
+ "name": "details:021490IPE111120220104487612-35-v1:1",
+ "response": {
+  "event_date": "2022-11-11",
+  "summary": "alteração do percentual do lucro líquido a ser distribuído a título de dividendo obrigatório, passando de 50% para 25%, com garantia de remuneração mínima de 50% do lucro líquido regulatório em caso de insuficiência da distribuição baseada no lucro líquido ordinário",
+  "type": "dividend_policy"
+ }
+}

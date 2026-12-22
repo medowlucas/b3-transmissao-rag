@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.19,
+ "key": "edf2215a280e98e2b62f593b3a518f650c9f0bd73198e95d63359a6d21aa55ad",
+ "name": "classify:018376IPE050420210104429111-59-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar que iniciou a operação comercial do projeto de reforço realizado na subestação Taubaté, prevista na Resolução Autorizativa ANEEL nº 7514.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

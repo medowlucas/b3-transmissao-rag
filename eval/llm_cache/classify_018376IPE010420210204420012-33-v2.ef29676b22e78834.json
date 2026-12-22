@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 11.71,
+ "key": "ef29676b22e7883476310464af3e46dfb99438acce7b0c49d31135679913b8cc",
+ "name": "classify:018376IPE010420210204420012-33-v2",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Mudança de Auditor Externo Independente",
+    "type": "management_change"
+   },
+   {
+    "page": 2,
+    "quote": "Em substituição aos nossos auditores independentes, Ernst & Young Auditores Independentes S.S., contratamos, nesta data, a Deloitte Touche Tohmatsu Limited (CNPJ: 49.928.567/0001-11) (“Deloitte”), como auditora externa independente",
+    "type": "management_change"
+   }
+  ]
+ }
+}

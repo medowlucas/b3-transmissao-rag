@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 25.13,
+ "key": "c2316c1e363ced5d9906df514fbbc085d765bbf43882a79200fc0fa4cb893152",
+ "name": "classify:021490IPE230120240104531411-49-v1",
+ "response": {
+  "events": [
+   {
+    "page": 2,
+    "quote": "alienou ações preferenciais de emissão da Alupar Investimento S.A.",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.81,
+ "key": "b32897ae2acc8ef9112c6abbc4ec32ffe17f0e461b9cb429373de0fbbc78f19f",
+ "name": "classify:020257IPE120720190104365811-47-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (“IBAMA”) emitiu a Licença de Instalação (“LI\") referente a Janaúba Transmissora de Energia Elétrica S.A. (“Janaúba”)",
+    "type": "license"
+   }
+  ]
+ }
+}

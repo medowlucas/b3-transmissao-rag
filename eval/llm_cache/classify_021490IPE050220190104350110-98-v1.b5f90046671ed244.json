@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 8.66,
+ "key": "b5f90046671ed2441b3c02f4d4acde389b2b66950f2f35f87c2fffad7a4ea7e5",
+ "name": "classify:021490IPE050220190104350110-98-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve autorização para implantar reforços em instalações de transmissão sob sua responsabilidade, conforme Resolução Autorizativa nº 7.545/2019",
+    "type": "license"
+   }
+  ]
+ }
+}

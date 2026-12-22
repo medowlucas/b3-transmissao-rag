@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 13.32,
+ "key": "afb983b00d1d9b07301b4c8a9d645e7d25b95d87743ef4bba5acb2877028abbb",
+ "name": "details:018376IPE221220250106475027-21-v1:0",
+ "response": {
+  "event_date": "2025-12-22",
+  "summary": "Início da operação comercial do sistema FACTS (Flexible Alternating Current Transmission Systems) do tipo M-SSSC (Modular - Static Synchronous Series Compensator). A tecnologia permite redirecionamento de fluxo de energia em circuitos sobrecarregados, otimizando a infraestrutura existente e mitigando congestionamentos em linhas de transmissão. A primeira etapa do projeto foi concluída com instalação temporária na subestação Ribeirão Preto (SP).",
+  "type": "operation_start"
+ }
+}

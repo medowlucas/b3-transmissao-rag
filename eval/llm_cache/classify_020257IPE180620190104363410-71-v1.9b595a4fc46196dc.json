@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 15.73,
+ "key": "9b595a4fc46196dc77158bc37d99cc510ce97f4c234dcc6881ed1da1400d769e",
+ "name": "classify:020257IPE180620190104363410-71-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Instituto Ambiental do Paraná (\"IAP\") emitiu hoje, a Licença de Instalação (\"LI\") referente à linha de transmissão 230 kV Sarandi – Paranavaí Norte, circuitos duplos (CD), com extensão de 81,2 km",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "Ivaí é o empreendimento em construção do lote 1, do leilão de transmissão nº 005/2016, realizado em abril de 2017, em que a Taesa participa em parceria com a Companhia de Transmissão de Energia Elétrica Paulista - ISA CTEEP",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

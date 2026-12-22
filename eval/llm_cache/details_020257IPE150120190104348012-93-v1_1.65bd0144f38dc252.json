@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 17.45,
+ "key": "65bd0144f38dc252d9f2a5cd5fbf5f1631f3dcec9bd3299a3cbf1f2301fa04a5",
+ "name": "details:020257IPE150120190104348012-93-v1:1",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "Leilão Eletrobras nº 01/2018",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "N (ETAU)",
+  "type": "auction_won"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.98,
+ "key": "bac8c2b3273ea319589c880932d4ef58ecd21f2a588904ed155d652c9f47b622",
+ "name": "classify:021490IPE190120230104494512-16-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Fitch Ratings reafirmou o rating em escala nacional de longo prazo da Companhia e de suas emissões de Debêntures em “AAA (bra)” e o rating em escala internacional, para moeda estrangeira em “BB” e para moeda local em “BBB-“, com perspectiva estável",
+    "type": "other"
+   }
+  ]
+ }
+}

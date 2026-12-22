@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.76,
+ "key": "1a801375d67a21b88004c1e7fe111606b7d14b3a966949946e18e9c495691805",
+ "name": "classify:018376IPE251020230104522411-16-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "em reunião realizada em 25 de setembro de 2023, o Conselho de Administração da Companhia aprovou a realização da 14ª (décima quarta) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em até duas séries, da Companhia",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

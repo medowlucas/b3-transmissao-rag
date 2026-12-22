@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 17.87,
+ "key": "f4d44a352e012df1c3c906e9661e5f70f6bc37c0ac5fce78bd519c8a2ec428bb",
+ "name": "classify:021490IPE231020200104412711-31-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Operação Comercial - Bom Jesus da Lapa II - Gentio do Ouro II: out/20",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "O projeto contou com a emissão de debêntures no montante de R$ 715,0 milhões, no âmbito da Lei nº 12.431, de junho de 2011, conforme comunicado ao mercado de 27 de dezembro de 2018.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

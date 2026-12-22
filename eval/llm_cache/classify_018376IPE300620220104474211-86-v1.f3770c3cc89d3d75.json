@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 34.69,
+ "key": "f3770c3cc89d3d7515e91da2298430fae7e688e4da5acca34367889503157d6f",
+ "name": "classify:018376IPE300620220104474211-86-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "ISA CTEEP SAGRA-SE VENCEDORA DE 2 LOTES NO LEILÃO 01/2022 QUE ADICIONARÃO RAP DE R$ 299 MILHÕES COM CAPEX ANEEL DE R$ 3,9 BILHÕES",
+    "type": "auction_won"
+   },
+   {
+    "page": 2,
+    "quote": "ISA CTEEP PLACES WINNING BIDS FOR 2 LOTS AT THE 01/2022 AUCTION, ADDING A REVENUE OF R$ 299 MILLION WITH A R$3.9 BILLION INVESTMENT (ANEEL CAPEX)",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

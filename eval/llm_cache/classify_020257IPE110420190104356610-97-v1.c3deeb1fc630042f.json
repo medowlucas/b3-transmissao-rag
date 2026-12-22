@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 26.63,
+ "key": "c3deeb1fc630042f4e4b1eb620ea847de978c4556b72f72429f1dc0e686ffcdd",
+ "name": "classify:020257IPE110420190104356610-97-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A LP obtida é referente à linha de transmissão 525 kV Foz do Iguaçu – Guaíra, circuitos duplos (CD) de 173 km; LT 525 kV Guaíra – Sarandí, CD de 266 km; LT 525 kV Sarandi – Londrina, CD de 75 km e Subestação Guaíra 525/230 kV. A LI obtida refere-se à Subestação Sarandi de 525/230 kV.",
+    "type": "license"
+   }
+  ]
+ }
+}

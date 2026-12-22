@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.95,
+ "key": "2766a7e1b1d469c8e6f9671fb5cdb488f4cbde34a503063eb661da5d435707a2",
+ "name": "classify:020257IPE070120220104456811-50-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A unit TAEE11 integrou as carteiras do Índice Carbono Eficiente (“ICO2”) e do índice IGPTW (“IGPTW\") da B3 para o ano de 2022.",
+    "type": "other"
+   }
+  ]
+ }
+}

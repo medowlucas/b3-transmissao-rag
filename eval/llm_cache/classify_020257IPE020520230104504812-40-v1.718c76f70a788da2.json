@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 50.18,
+ "key": "718c76f70a788da2930161b56ff668e621f26295da25985eea7aa823ac07427e",
+ "name": "classify:020257IPE020520230104504812-40-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu correspondência enviada pela BlackRock, informando que, em 28 de abril de 2023, passou a deter 22.922.142 ações preferenciais da Companhia, representando 5,176% do total de ações preferenciais",
+    "type": "share_offering"
+   },
+   {
+    "page": 2,
+    "quote": "Divulgação de Aquisição de Participação Acionária Relevante... adquiriu ações preferenciais emitidas pela Transmissora Aliança... sendo que, em 28 de abril de 2023, suas participações, de forma agregada, passaram a ser de 22.922.142 ações preferenciais",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

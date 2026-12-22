@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 18.58,
+ "key": "5bb687b0535854911157171ee535a883c72d0b7ce0ea0deb467aeab2be6e070b",
+ "name": "classify:020257IPE091020250142698583-50-v1",
+ "response": {
+  "events": [
+   {
+    "page": 3,
+    "quote": "A Oferta de Aquisição Facultativa tem por objetivo a gestão do perfil do endividamento consolidado da Companhia, particularmente no que se refere ao reperfilamento da dívida.",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 4,
+    "quote": "Serão adquiridas pela Companhia tantas Debêntures quantas tiverem sido indicadas nas manifestações de alienação recebidas, nos termos da Resolução CVM 77, podendo, portanto, vir a ser adquirida até a totalidade das Debêntures em circulação.",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 5,
+    "quote": "O BTG Pactual Investment Banking Ltda., sociedade limitada com sede na Cidadede São Paulo, Estado de São Paulo, na Avenida Brigadeiro Faria Lima, 3.477, conjunto 14, Itaim Bibi, CEP 04.538-133, inscrita no CNPJ sob o nº 46.482.072/0001-13.",
+    "type": "other"
+   }
+  ]
+ }
+}

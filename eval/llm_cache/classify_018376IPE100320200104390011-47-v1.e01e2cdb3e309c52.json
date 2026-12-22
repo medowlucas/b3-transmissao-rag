@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.51,
+ "key": "e01e2cdb3e309c520b782bbeb794574f1b0ec7b38c301fccd528dc47e5dc2392",
+ "name": "classify:018376IPE100320200104390011-47-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Aprovação da Taxa Regulatória de Remuneração do Capital - WACC",
+    "type": "other"
+   }
+  ]
+ }
+}

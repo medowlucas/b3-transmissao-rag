@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 15.0,
+ "key": "51ff7afc7d258b1110a6e91964fec41d4a3aa860564a55523480c9643206d3dc",
+ "name": "classify:020257IPE310320230104501612-44-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "assinou ontem os contratos de concessão dos lotes 3 e 5 referentes ao Leilão de Transmissão ANEEL nº 02/2022.",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "serão acrescentados os 27,8% remanescentes da sua RAP total para a Companhia.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.76,
+ "key": "cf83d165547621b77ae831fab17c6dcb9ad080b18ead959e8bb9528796d1de99",
+ "name": "classify:018376IPE141120190104378311-30-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar que o Conselho de Administração elegeu o Sr. Rui Chammas como novo Presidente, em substituição ao Sr. César Ramirez que ocupa o cargo interinamente desde 1º de agosto de 2019.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

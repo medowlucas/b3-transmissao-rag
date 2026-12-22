@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 16.52,
+ "key": "c050a7199e26adc121b440fbe73b43878e4490668ab0c1571e5a7af8d0d9df1b",
+ "name": "details:020257IPE200120200104385011-48-v1:0",
+ "response": {
+  "event_date": "2020-01-20",
+  "summary": "concluiu a última energização do empreendimento EDTE - Empresa Diamantina de Transmissão de Energia S.A. (\"EDTE\"), referente ao trecho LT 230kV Poções III – Poções II.",
+  "type": "operation_start"
+ }
+}

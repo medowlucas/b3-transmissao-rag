@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 23.21,
+ "key": "3daf6c97f6f51920b5423c3b8f32e763158fd82e04afed01d097202f76875c68",
+ "name": "details:018376IPE110620260152906238-72-v1:0",
+ "response": {
+  "event_date": null,
+  "summary": "A ISA ENERGIA BRASIL obteve o Termo de Liberação Definitivo (TLD) do ONS para o Bloco 3 do projeto Piraquê, iniciando a operação comercial com 16 meses de antecipação em relação ao prazo limite estabelecido pela ANEEL e passando a ser remunerada integralmente pelo lote 3 vencido no leilão de transmissão 01/2022.",
+  "type": "operation_start"
+ }
+}

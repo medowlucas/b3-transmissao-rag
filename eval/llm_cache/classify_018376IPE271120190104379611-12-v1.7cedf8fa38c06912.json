@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.74,
+ "key": "7cedf8fa38c06912c763baefc8951db7d8f1386fe1fdfb937f6e41501adfbfbb",
+ "name": "classify:018376IPE271120190104379611-12-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Sr. Weberson Eduardo Guioto Abreu, Diretor de Projetos, deixará a Companhia em 06/12/2019. O Sr. César Ramirez, CEO da ISA CTEEP, acumula interinamente a posição de Diretor de Projetos até a posse do Sr. Rui Chammas, em 06 de janeiro de 2020",
+    "type": "management_change"
+   },
+   {
+    "page": 1,
+    "quote": "Sr. Rafael Falcão Noda, Diretor de Relações Institucionais, deixa a Companhia nesta data. O Sr. Carlos Ribeiro, Diretor Técnico da Companhia, acumula interinamente a posição de Diretor de Relações Institucionais",
+    "type": "management_change"
+   }
+  ]
+ }
+}

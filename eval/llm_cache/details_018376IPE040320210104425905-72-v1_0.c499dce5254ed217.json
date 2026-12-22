@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 26.16,
+ "key": "c499dce5254ed21771f58e62183164e64f5be19fa42b6988eb6fcd25140010e2",
+ "name": "details:018376IPE040320210104425905-72-v1:0",
+ "response": {
+  "event_date": null,
+  "summary": "energizou a subestação Baguaçu (600 MVA de potência) e 16km de linhas de transmissão, concluindo assim o empreendimento do lote 29 do leilão de transmissão no 005/2016 realizado em abril de 2017.",
+  "type": "operation_start"
+ }
+}

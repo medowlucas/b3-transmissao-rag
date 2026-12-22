@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.04,
+ "key": "3d373d6564c77ba68873480d94d7f0126e241d3f1db94e8fadd5a72779fb0525",
+ "name": "classify:020257IPE201220190104381911-72-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Fundação Estadual de Proteção Ambiental – Fepam concedeu as Licenças Prévias (“LP”) para todas as linhas de transmissão (“LT”) e para 3 subestações existentes (SE Alegrete 2, SE Cerro Chato e SE Santa Maria 3) referentes às instalações da concessão Sant’Ana Transmissora de Energia S.A. (“Sant’Ana”).",
+    "type": "license"
+   }
+  ]
+ }
+}

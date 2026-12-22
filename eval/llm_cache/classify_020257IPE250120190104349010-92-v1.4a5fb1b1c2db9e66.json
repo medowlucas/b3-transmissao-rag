@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.35,
+ "key": "4a5fb1b1c2db9e66cf2efff1045eb03f014412951aac296badc8ea34f9e5844f",
+ "name": "classify:020257IPE250120190104349010-92-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi deliberada na Assembleia Geral Extraordinária realizada nesta data a ratificação do exercício do direito de preferência e aprovação da celebração dos respectivos contratos de compra e venda para aquisição das ações da Companhia Transirapé de Transmissão S.A. (\"Transirapé\"), da Companhia Transleste de Transmissão S.A. (\"Transleste\") e da Companhia Transudeste de Transmissão (\"Transudeste\") (todas, em conjunto, denominadas \"Transmineiras\"), objeto do Lote M do Leilão Eletrobras nº 01/2018",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

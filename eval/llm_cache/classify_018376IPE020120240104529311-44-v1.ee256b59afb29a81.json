@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.8,
+ "key": "ee256b59afb29a81d9b4415ce813333ee828bbec4f04de423225e2592d00c67c",
+ "name": "classify:018376IPE020120240104529311-44-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "as ações preferenciais da Companhia, TRPL4, passaram a integrar o Índice Ibovespa, principal indicador de desempenho das ações negociadas na B3",
+    "type": "other"
+   },
+   {
+    "page": 1,
+    "quote": "as ações preferenciais da Companhia farão parte da carteira do ISE – Índice de Sustentabilidade Empresarial da B3 pelo segundo ano consecutivo",
+    "type": "other"
+   }
+  ]
+ }
+}

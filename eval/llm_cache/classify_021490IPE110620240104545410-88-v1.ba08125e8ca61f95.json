@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 19.79,
+ "key": "ba08125e8ca61f95d4ae84c86b809ae8d6c729944494725efedc5f8e2b001bda",
+ "name": "classify:021490IPE110620240104545410-88-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "sagrou-se vencedora de 02 Projetos do Concurso público correspondente ao segundo processo de reatribuição (Reasignación) de projetos de transmissão realizado no Peru.",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "Maravilla RAP Vencedora US$ 1,3 milhão Capex Previsto Alupar US$ 8,1 milhões Relação RAP Vencedora/CAPEX 15,9%",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "Puno Sur RAP Vencedora US$ 1,9 milhão Capex Previsto Alupar US$ 11,5 milhões Relação RAP Vencedora/CAPEX 16,4%",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

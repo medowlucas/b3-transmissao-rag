@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 19.94,
+ "key": "fdd891e36adf28189f603257aa56f553837df9f23fa8abd9d34fc25982b735dd",
+ "name": "classify:020257IPE210320220104464113-12-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu correspondência enviada pela BlackRock, Inc. (“BlackRock”), informando que, em 18 de março de 2022, passou a deter 19.079.912 (dezenove milhões, setenta e nove mil, novecentos e doze) ações preferenciais da Companhia, representando 4,30% do total de ações preferenciais",
+    "type": "other"
+   },
+   {
+    "page": 2,
+    "quote": "alienou ações preferenciais emitidas pela Transmissora Aliança de Energia Elétrica S.A. (“Companhia”), sendo que, em 18 de março de 2022, suas participações, de forma agregada, passaram a ser de 19.079.912 ações preferenciais",
+    "type": "other"
+   }
+  ]
+ }
+}

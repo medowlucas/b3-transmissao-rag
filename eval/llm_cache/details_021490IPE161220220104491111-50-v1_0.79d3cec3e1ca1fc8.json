@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 23.36,
+ "key": "79d3cec3e1ca1fc81cbf253d4df38bfa60b2e00add9bc7e97c65b4d907fbe4cb",
+ "name": "details:021490IPE161220220104491111-50-v1:0",
+ "response": {
+  "annual_revenue_brl": 69500000.0,
+  "auction": "Leilão 02/2022 - ANEEL",
+  "capex_brl": 498363795.0,
+  "discount_pct": 15.05,
+  "lot": "Lote 06",
+  "type": "auction_won"
+ }
+}

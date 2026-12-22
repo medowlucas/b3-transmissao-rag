@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 25.57,
+ "key": "a04ca9c1336ab657ec5de6644b4e27077836ebe1b16cdbbc1efec95754f355aa",
+ "name": "details:020257IPE270920240104556211-01-v1:0",
+ "response": {
+  "annual_revenue_brl": 17760000.0,
+  "auction": "Leilão de Transmissão nº 02/2024",
+  "capex_brl": 244012905.07,
+  "discount_pct": 53.45,
+  "lot": "3",
+  "type": "auction_won"
+ }
+}

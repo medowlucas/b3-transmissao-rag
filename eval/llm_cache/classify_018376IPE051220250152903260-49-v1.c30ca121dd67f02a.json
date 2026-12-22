@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.4,
+ "key": "c30ca121dd67f02ac6a2b43a5d6fba75e67e0116edf1ff2f6ef17a02f0d1c2e2",
+ "name": "classify:018376IPE051220250152903260-49-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "COMUNICAÇÃO DE RESGATE ANTECIPADO FACULTATIVO",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

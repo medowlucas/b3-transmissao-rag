@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.73,
+ "key": "24d84e839ba51ccdee4c6c8f954b9a21b1781ef7e87ca2d4e31109a6c1b3448b",
+ "name": "classify:020257IPE060520210104432212-34-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a Operação, quando concluída, resultará na alienação da totalidade das ações de propriedade da CEMIG no capital social da Taesa",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

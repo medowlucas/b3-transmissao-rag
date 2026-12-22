@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.5,
+ "key": "edeb0866d82a1b6cc3f0fa649dc77948ff9da2f896184307111ca8d47f903cca",
+ "name": "classify:021490IPE111120220104487612-35-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a Política de Distribuição de Dividendos da Companhia tem por objetivo estabelecer as principais diretrizes, critérios e procedimentos para a distribuição de dividendos e juros sobre o capital próprio aos acionistas",
+    "type": "dividend_policy"
+   },
+   {
+    "page": 1,
+    "quote": "a alteração do percentual do lucro líquido a ser distribuído a título de dividendo obrigatório, a qual será objeto de deliberação na AGE, reflete o alinhamento da remuneração aos acionistas à geração de caixa da Companhia",
+    "type": "dividend_policy"
+   }
+  ]
+ }
+}

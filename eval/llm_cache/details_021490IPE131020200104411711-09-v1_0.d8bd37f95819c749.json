@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 12.11,
+ "key": "d8bd37f95819c7499492a76b56fec80845ae53f208a7e9e7e69e12357c674ac2",
+ "name": "details:021490IPE131020200104411711-09-v1:0",
+ "response": {
+  "event_date": "2020-10-03",
+  "summary": "Início da operação comercial do Reforço das Instalações da Subestação Gaspar 2, antecipando em aproximadamente 4 meses a entrada em operação prevista na Resolução Autorizativa ANEEL nº 7.605/2019 (prevista para 08 de fevereiro de 2021).",
+  "type": "operation_start"
+ }
+}

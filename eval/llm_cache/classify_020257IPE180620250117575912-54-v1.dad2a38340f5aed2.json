@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 21.91,
+ "key": "dad2a38340f5aed26edaac486b23bd2e1247eeb6931b7c2ee4311dbd0c115b4a",
+ "name": "classify:020257IPE180620250117575912-54-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Com esta liberação, Pitiguari passa a receber uma Receita Anual Permitida (\"RAP\") remanescente de aproximadamente R$ 17,8 MM (referente ao ciclo 2024-2025), adicionado de PIS/COFINS, com efeitos retroativos a 15 de junho de 2025.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "Pitiguari é um empreendimento referente ao lote 10 do leilão de transmissão nº 01/2022, realizado em junho de 2022, 100% controlada pela TAESA.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

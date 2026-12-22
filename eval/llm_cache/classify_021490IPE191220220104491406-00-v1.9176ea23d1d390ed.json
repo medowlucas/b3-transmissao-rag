@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.35,
+ "key": "9176ea23d1d390edb6724828a5fd94a6aa54eb4d78478ea6faf15844fbbd3ff8",
+ "name": "classify:021490IPE191220220104491406-00-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu no dia 16 de Dezembro de 2022, a Licença de Instalação nº 2727 (“LI”) expedida pela Companhia Ambiental do Estado de São Paulo (CETESB), possibilitando o início da implantação da Subestação Domênico Rangoni de 345/138 kV.",
+    "type": "license"
+   }
+  ]
+ }
+}

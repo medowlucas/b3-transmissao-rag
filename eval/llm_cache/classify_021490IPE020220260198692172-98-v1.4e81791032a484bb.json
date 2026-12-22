@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 45.5,
+ "key": "4e81791032a484bb1a97498fd277c3fb76688c842e0fa4f5fbb638871eb53cc7",
+ "name": "classify:021490IPE020220260198692172-98-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "em razão da realização de negociações de ações de emissão da Companhia, a participação detida pela BlackRock, de forma agregada, passou a ser de 15.908.338 (quinze milhões, novecentos e oito mil, trezentos e trinta e oito) ações preferenciais, representando, aproximadamente, 5,012% do total de ações preferenciais de emissão da Companhia.",
+    "type": "share_offering"
+   },
+   {
+    "page": 2,
+    "quote": "adquiriu ações preferenciais de emissão da Alupar Investimento S.A. sendo que, em 26 de janeiro de 2026, sua participação, de forma agregada, passou a ser de (i) 15.908.338 ações preferenciais, representando, aproximadamente 5,012% do total de ações preferenciais de emissão da Companhia; e (ii) 7.954.169 de ações ordinárias, representando, aproximadamente 1,185% do total de ações ordinárias de emissão da Companhia.",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

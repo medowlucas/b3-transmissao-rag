@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 23.45,
+ "key": "4edadd04d0f82d69fe6a146d0a8f896733047a7aaf80c9bbe90abae6c370fe16",
+ "name": "classify:020257IPE250920230104519413-68-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "DA OFERTA PÚBLICA DE DISTRIBUIÇÃO DE DEBÊNTURES SIMPLES, NÃO CONVERSÍVEIS EM AÇÕES, DA ESPÉCIE QUIROGRAFÁRIA, DA 14ª (DÉCIMA QUARTA) EMISSÃO, EM 3 (TRÊS) SÉRIES, DA TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 2,
+    "quote": "foram definidos os valores das séries da emissão: 327.835 (trezentas e vinte e sete mil e oitocentas e trinta e cinco) Debêntures da Primeira Série, 86.261 (oitenta e seis mil e duzentas e sessenta e uma) Debêntures da Segunda Série e 385.904 (trezentas e oitenta e cinco mil e novecentas e quatro) Debêntures da Terceira Série, totalizando R$800.000.000,00.",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 2,
+    "quote": "A totalidade dos recursos líquidos captados na Emissão será integralmente alocada... para investimento, pagamento futuro ou no reembolso de gastos... relacionados ao Projeto Novatrans, ao Projeto Ananaí, ao Projeto Pitiguari e ao Projeto Saíra.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

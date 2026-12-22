@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 27.32,
+ "key": "9004ada87bc548ea3a77de5f9326d9e044e696edaf6345212c47bc3346804c6b",
+ "name": "classify:021490IPE260220250104571405-76-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "esclarecem os signatários que a referida participação tem como objetivo estrito de investimento, não objetivando alteração de controle acionário ou da estrutura administrativa da Companhia e que não foram celebrados, quaisquer contratos ou acordos que regulem o exercício de direito de voto ou a compra e venda de valores mobiliários emitidos pela Companhia.",
+    "type": "other"
+   },
+   {
+    "page": 2,
+    "quote": "alienou ações preferenciais de emissão da Alupar Investimento S.A. sendo que, em 21 de fevereiro de 2025, suas participações, de forma agregada, passaram a ser de (i) 15.148.830 ações preferenciais...",
+    "type": "other"
+   }
+  ]
+ }
+}

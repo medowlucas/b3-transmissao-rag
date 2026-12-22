@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 35.15,
+ "key": "3ce16f6b6f628e48acecadf44ed2716b053ea038eadd5a263c5afcaa6bced882",
+ "name": "classify:020257IPE191120190104378811-45-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Os Bancos de Capacitores Serra da Mesa e Gurupi Sul, referentes a REA 6306/17, foram energizados em 21 de outubro de 2019",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "os Bancos de Capacitores Gurupi Norte e Miracema, referentes a REA 6369/17, foram energizados, respectivamente, em 28 de outubro e 18 de novembro de 2019",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

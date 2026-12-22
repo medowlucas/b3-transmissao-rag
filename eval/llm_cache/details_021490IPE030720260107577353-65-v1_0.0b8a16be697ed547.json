@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 12.96,
+ "key": "0b8a16be697ed54759abb224a508363ae2cd98ee353836f8eb7ca74f5c99d7cb",
+ "name": "details:021490IPE030720260107577353-65-v1:0",
+ "response": {
+  "annual_revenue_brl": 96720000.0,
+  "auction": "Leilão de Transmissão nº 01/2026 – 2ª Etapa",
+  "capex_brl": 1089471688.0,
+  "discount_pct": null,
+  "lot": "Lote 7",
+  "type": "auction_won"
+ }
+}

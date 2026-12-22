@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.5,
+ "key": "867ad6d160919a3c523b362255be2d161ca3d402d8c7300920c9fe4c9c025d30",
+ "name": "classify:021490IPE231020250150917597-11-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "formalizando a entrada em operação comercial do empreendimento.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

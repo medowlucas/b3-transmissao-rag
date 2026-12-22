@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 19.95,
+ "key": "c17890b1d0d93120d66a304dfecabd3fec20614e1c8d9ad73f92b45f0898286b",
+ "name": "classify:018376IPE270720220104476910-95-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obter do Operador Nacional do Sistema Elétrico (“ONS”), em 27 de julho de 2022, o Termo de Liberação Definitivo (“TLD”) de suas instalações.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "financiado por meio de debêntures de infraestrutura emitidas nas acionistas.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 19.37,
+ "key": "095b0cc31bbf4cdb2840aa9c3ef5ff2d83642ee58e2da03cc9a8f0ca8c8b7c41",
+ "name": "details:018376IPE230320260190381212-75-v1:0",
+ "response": {
+  "event_date": "2026-03-20",
+  "summary": "Início da operação comercial do Bloco 2 do projeto Piraquê com antecipação de 17 meses em relação ao prazo estabelecido pela ANEEL, obtendo o Termo de Liberação de Receita (TLR) retroativo à 12 de fevereiro de 2026. A Companhia passa a receber 91,5% da Receita Anual Permitida (RAP) do empreendimento de R$ 343,1 milhões (ciclo tarifário 2025/2026).",
+  "type": "operation_start"
+ }
+}

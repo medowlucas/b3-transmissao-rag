@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.64,
+ "key": "96f9548aad4cb0d7c246ae28278e8f25a0b62e536cd4b19b25bac3e0dcaf1ec8",
+ "name": "classify:020257IPE010920230104517011-24-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Instituto do Meio Ambiente de Santa Catarina (\"IMA\") concedeu a Licença Prévia (\"LP\") para os trechos LT Abdon Batista – Videira (C1/C2) e LT Abdon Batista – Barra Grande (C3), incluindo as obras de ampliação das subestações SE Barra Grande, SE Abdon Batista e SE Videira a serem interligadas",
+    "type": "license"
+   }
+  ]
+ }
+}

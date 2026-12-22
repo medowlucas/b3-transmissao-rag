@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 34.01,
+ "key": "8e8ec4ee87c0c361f1b0c0ee5a8aafec9c54c7fa61564f13963831a234088c39",
+ "name": "details:018376IPE020920220104480610-49-v1:0",
+ "response": {
+  "event_date": "2022-09-01",
+  "summary": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar o início da operação comercial da IE Biguaçu, subsidiária 100% ISA CTEEP, com mais de um ano de antecipação em relação ao prazo estabelecido pela Agência Nacional de Energia Elétrica (ANEEL).",
+  "type": "operation_start"
+ }
+}

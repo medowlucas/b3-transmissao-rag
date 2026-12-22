@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 11.15,
+ "key": "3cca6a755403b6bec1985e92d1f7601fb1467ad860749ba3239d279ea7e27163",
+ "name": "details:018376IPE041220200104416911-04-v1:0",
+ "response": {
+  "event_date": null,
+  "summary": "A IE Tibagi iniciou operação com antecipação de 8 meses.",
+  "type": "operation_start"
+ }
+}

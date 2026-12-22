@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.65,
+ "key": "649b9a9569d28e3351a66508f455a464859aec32a36450c15a3ce116caacbc25",
+ "name": "classify:021490IPE111220230104527111-50-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Companhia comunica que aprovou a mudança dos auditores independentes para o exercício de 2024 e 2025, ficando a cargo da KPMG em substituição à EY.",
+    "type": "other"
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 10.95,
+ "key": "b84f2a786022fb5102459af6d6c2baec103bd745f6de593d2b076c4e266fecaa",
+ "name": "details:021490IPE310320220104465111-10-v1:1",
+ "response": {
+  "event_date": "2024-01-01",
+  "summary": "Energização do sistema de transmissão da Subestação Domênico Rangoni e seccionamentos associados, prevista para janeiro de 2024, com a finalidade de reforçar redes das distribuidoras e atender aumento da demanda na região da Baixada Santista (nove municípios).",
+  "type": "operation_start"
+ }
+}

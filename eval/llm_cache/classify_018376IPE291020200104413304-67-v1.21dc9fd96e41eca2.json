@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 21.6,
+ "key": "21dc9fd96e41eca29f6ee48e3b18344f15944ba95715a53838e2a1a05b3fc802",
+ "name": "classify:018376IPE291020200104413304-67-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Início da operação comercial da IE Itaquerê",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "R$ 65 milhões provenientes da 7ªemissão (IPCA+4,7%a.a.)",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "R$110 milhões da 8ª emissão (IPCA+3,5%a.a.)",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

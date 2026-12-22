@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.36,
+ "key": "1e511bd7b9d1b15d57bc5c8f4bf0ca1fb5ffa94d1c1048ec50294684e71d395a",
+ "name": "classify:021490IPE240920210104446310-75-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Aquisição de 32.793.440 (trinta e duas milhões, setecentas e noventa e três mil, quatrocentas e quarenta) ações preferenciais de emissão de Foz do Rio Claro, ora detidas pelo FI-FGTS, correspondente a 80% (oitenta por cento) da totalidade das ações preferenciais emitidas",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 4.93,
+ "key": "8ce759401281f042decc86b37b9d95472f173f364385b245aef76d4a480c52f7",
+ "name": "classify:020257IPE190920240104555405-53-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O Sr. Marco Antônio Resende Faria apresentou hoje, 19 de setembro de 2024, a sua carta de renúncia ao cargo de Diretor Técnico com efeitos a partir de 30 de setembro de 2024.",
+    "type": "management_change"
+   },
+   {
+    "page": 1,
+    "quote": "O Diretor de Implantação, Luis Alessandro Alves, assumirá o cargo de Diretor Técnico e cumulará interinamente a Diretoria de Implantação, enquanto a Companhia realiza o processo de sucessão.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

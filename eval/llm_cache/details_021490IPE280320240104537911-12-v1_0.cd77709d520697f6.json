@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 31.91,
+ "key": "cd77709d520697f6687510548b97d2a0b8eb0a4b76c77d8afacc6dd3f2572bdc",
+ "name": "details:021490IPE280320240104537911-12-v1:0",
+ "response": {
+  "annual_revenue_brl": 232187448.64,
+  "auction": "ANEEL_01/2024_Lote_15",
+  "capex_brl": 1390580861.52,
+  "discount_pct": -33.5,
+  "lot": "15",
+  "type": "auction_won"
+ }
+}

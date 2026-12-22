@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 15.55,
+ "key": "5c535b67b7c0515ffa915d09f31b27d895ca3d940d2b48a18c2c8909e67945f2",
+ "name": "classify:018376IPE270320230104501210-64-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (B3: TRPL3, TRPL4) (“ISA CTEEP”, “Companhia”) vem a público informar o início da operação comercial da IE Itaúnas",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "O projeto foi integralmente financiado por meio de debêntures verdes de infraestrutura emitidas na acionista.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 8.01,
+ "key": "16aa3f405cd648ce090bc63407f945bc23e213df55991a5ebc163e49a3d4ba3e",
+ "name": "classify:018376IPE201020200104412411-43-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar que seu Conselho de Administração elegeu o Sr. Dayron Esteban Urrego Moreno como Diretor Executivo de Projetos.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 13.81,
+ "key": "e641298e08bc77ecbfe589848d59cea42feec87c15eefb6bf60057184b46b299",
+ "name": "classify:018376IPE190320260112139172-29-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concluiu a assinatura do Contrato de Compra e Venda de Ações (“CCVA”) com a Centrais Elétricas Brasileiras S/A (“Axia Energia\") para descruzamento das participações societárias na Interligação Elétrica do Madeira S.A. (“IE Madeira\") e na Interligação Elétrica Garanhuns S.A. (“IE Garanhuns\")",
+    "type": "reorganization"
+   },
+   {
+    "page": 2,
+    "quote": "A ISA ENERGIA BRASIL passará a consolidar 100% da participação na IE Madeira [...] A Companhia aliena sua participação na IE Garanhuns",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

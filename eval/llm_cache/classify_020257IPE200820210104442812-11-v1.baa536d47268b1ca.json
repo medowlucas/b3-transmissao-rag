@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 23.92,
+ "key": "baa536d47268b1cac7e38bfc62d8496d8a19ea7a8d732d382cd75f4fc84d689f",
+ "name": "classify:020257IPE200820210104442812-11-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "As condições estipuladas no Contrato de Compra e Venda de Ações e Outras Avenças (“Contrato”) celebrado em 11 de agosto de 2021 entre o Ministério da Fazenda e Crédito Público da República da Colômbia, na condição de vendedor (“Vendedor”), e Ecopetrol S.A., na condição de compradora (“Compradora” e “Transação”, respectivamente), compreendendo a venda da totalidade das ações detidas pelo Vendedor na ISA e, abrangendo, consequentemente, suas subsidiárias, foram integralmente satisfeitas na forma ali descritas, tendo sido concluído, com sucesso, o fechamento da Transação.",
+    "type": "other"
+   },
+   {
+    "page": 1,
+    "quote": "A Transação não implica em troca de controle acionário direto ou indireto da TAESA, uma vez que o Vendedora também é controladora da Compradora.",
+    "type": "other"
+   }
+  ]
+ }
+}

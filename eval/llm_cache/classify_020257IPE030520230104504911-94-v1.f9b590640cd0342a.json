@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.48,
+ "key": "f9b590640cd0342a2c58a1a3efc52a45f63348443c234d4de46b4913213c5661",
+ "name": "classify:020257IPE030520230104504911-94-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O Conselho de Administração, em reunião realizada nesta data, elegeu o Sr. Rinaldo Pecchio Jr. como Diretor Financeiro e de Relações com Investidores da TAESA, que tomará posse do cargo no dia 15 de maio de 2023.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

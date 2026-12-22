@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.22,
+ "key": "7432583ed28db058a35c31cad41c54409687d3905f60bdb177315069820dbe23",
+ "name": "classify:020257IPE130320200104390311-28-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concluiu nesta data, após o cumprimento de todas as condições precedentes, a aquisição de 100% das ações representativas do capital social total e votante da Rialma Transmissora de Energia I S.A.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

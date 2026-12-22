@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.98,
+ "key": "4df82c3ecfc46beb06a007e04ceff9e335d9596b4fb07916e90417b1da797127",
+ "name": "classify:020257IPE181220260175559850-21-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "os acionistas da Companhia, reunidos em Assembleia Geral Extraordinária realizada nesta data, aprovou a proposta de incorporação, pela Companhia, de sua subsidiária integral Ananaí Transmissora de Energia Elétrica S.A.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

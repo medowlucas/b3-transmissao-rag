@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.47,
+ "key": "8af6f6fc1776bdfad66672b82b0160eddbc7612de29b76adb0919184e589373e",
+ "name": "classify:020257IPE120420190104356710-87-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a Superintendência Geral do Conselho Administrativo de Defesa Econômica - CADE emitiu no dia 11 de abril de 2019, após o prazo legal recursal de 15 dias, as certidões de trânsito em julgado e arquivamento dos processos, tornando definitiva a decisão que aprovou sem restrições a aquisição das ações da Brasnorte Transmissora de Energia S.A. [...] e das ações da Empresa de Transmissão do Alto Uruguai S.A. – ETAU",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

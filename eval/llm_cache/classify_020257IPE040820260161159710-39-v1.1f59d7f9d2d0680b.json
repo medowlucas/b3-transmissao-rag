@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.4,
+ "key": "1f59d7f9d2d0680b37a8a18558f53c8564c89a8753ef1d4dcce0effaa24f9f74",
+ "name": "classify:020257IPE040820260161159710-39-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Com esta energização, Ananaí passa a adicionar à sua Receita Anual Permitida (\"RAP\") o montante aproximado de R$ 123,6 milhões (referente ao ciclo 2026-2027), já acrescida de PIS/COFINS, equivalente a 71,3% da RAP total da concessão, com efeitos retroativos a partir de 27 de julho de 2026.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "Ananaí é um empreendimento referente ao lote 1 do leilão de transmissão nº 02/2022, realizado em dezembro de 2022, 100% controlado pela TAESA.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

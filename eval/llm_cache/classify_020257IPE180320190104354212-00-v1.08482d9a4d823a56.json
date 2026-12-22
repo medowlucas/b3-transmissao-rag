@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.7,
+ "key": "08482d9a4d823a567ce9ab9902200129d837dce9b81ebcd36b3bfd4ec93f6b18",
+ "name": "classify:020257IPE180320190104354212-00-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi publicado no Diário Oficial da União, nesta data, despacho contendo a decisão da Superintendência Geral do Conselho Administrativo de Defesa Econômica – CADE aprovando sem restrições a aquisição das ações da Companhia Transirapé de Transmissão S.A. (\"Transirapé\"), da Companhia Transleste de Transmissão S.A. (\"Transleste\") e da Companhia Transudeste de Transmissão (\"Transudeste\") (todas, emconj",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

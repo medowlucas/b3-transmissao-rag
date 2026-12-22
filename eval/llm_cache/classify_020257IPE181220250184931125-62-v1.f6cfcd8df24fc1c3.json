@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.65,
+ "key": "f6cfcd8df24fc1c3639ea12e01e4c889af8403949a5fab4783c240331e86d2a8",
+ "name": "classify:020257IPE181220250184931125-62-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo da Companhia através da 20ª (vigésima) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em série única (\"Debêntures\"), no valor total de R$600.000.000,00 (seiscentos milhões de reais), para distribuição pública",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

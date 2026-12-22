@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 53.21,
+ "key": "217f453a16a848bf6b0f5dfcb4966726c2dbadbef0a6e81050b0e4162825d0ac",
+ "name": "classify:020257IPE250320190104354913-23-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "os quais tratam da aquisição dos ativos objeto do Leilão Eletrobras nº 01/2018 (\"Leilão\"), acerca dos Lotes L e N do Leilão, foram publicados no Diário Oficial da União, em 22 de março de 2019, os despachos nº 402 e 403 contendo a decisão da Superintendência Geral do Conselho Administrativo de Defesa Econômica – CADE aprovando sem restrições a aquisição das ações da Brasnorte Transmissora   de...",
+    "type": "reorganization"
+   },
+   {
+    "page": 1,
+    "quote": "Acerca do Lote M, o   qual tem por   objeto as ações de emissão   das sociedades Transirapé, Transleste e Transudeste (em conjunto \"Transmineiras\"), a Companhia informa, ainda, que a transferência definitiva de parte das ações de emissão destas sociedades à Companhia está suspensa temporariamente    por força de decisão liminar proferida nos   autos do Agravo   de Instrumento nº 2051956-60.2019.8.",
+    "type": "other"
+   }
+  ]
+ }
+}

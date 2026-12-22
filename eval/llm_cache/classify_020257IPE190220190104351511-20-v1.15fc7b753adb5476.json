@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.84,
+ "key": "15fc7b753adb547663302b0846d12ef7d07b930e39044e745acad23cd95cf70d",
+ "name": "classify:020257IPE190220190104351511-20-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a Agência Nacional de Energia Elétrica (ANEEL), por meio do Despacho nº 472 da Superintendência de Fiscalização Econômica e Financeira (SFF), nesta data, aprovou o pedido de anuência prévia formulado pela Companhia para a aquisição de 100% das ações representativas do capital total e votante da São João Transmissora de Energia S.A. (“SJT”) e da São Pedro Transmissora de Energia S.A. (“SPT”)",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

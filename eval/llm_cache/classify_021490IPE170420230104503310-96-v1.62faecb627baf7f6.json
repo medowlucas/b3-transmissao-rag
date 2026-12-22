@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.55,
+ "key": "62faecb627baf7f6f801e414eba41a5f6968d156dbba512688ef7954c7bc5b91",
+ "name": "classify:021490IPE170420230104503310-96-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi aprovado, dentre outras matérias, o aumento do capital social no valor de R$328.787.609,00 mediante a capitalização de parte do saldo contábil da Reserva de Investimentos da Companhia no referido valor, com a emissão de 35.164.450 novas ações",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

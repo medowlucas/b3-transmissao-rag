@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.05,
+ "key": "6fe47b5caf874ac7eb01420bae03f39816e7c2944b5b4bb8d308278e2ccb17d7",
+ "name": "classify:020257IPE310520190104361610-75-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "aquisição de 49,7115% das ações da Brasnorte Transmissora de Energia S.A. (\"Brasnorte\"), por meio do pagamento no valor de R$ 75.622.181,62, e (ii) a aquisição de 24,50% das ações da Companhia Transirapé de Transmissão (\"Transirapé\"), de 24,00% das ações da Companhia Transleste de Transmissão (\"Transleste\") e de 25,00% das ações da Companhia Transudeste de Transmissão (\"Transudeste\") (todas, em co",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

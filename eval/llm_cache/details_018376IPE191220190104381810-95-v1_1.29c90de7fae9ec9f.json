@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 44.18,
+ "key": "29c90de7fae9ec9fdd66a2db2a572f411a7db35cfa493c15e4a6079f7af4fdb5",
+ "name": "details:018376IPE191220190104381810-95-v1:1",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "Leilão de Transmissão nº 02/2019",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "Lote 1",
+  "type": "auction_won"
+ }
+}

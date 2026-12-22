@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 34.2,
+ "key": "d111d31429b85c24f6b5a5f58aaa519c4e909f7bbe9f3fbeb4c2617ecec0e249",
+ "name": "classify:020257IPE020520230104504812-40-v1",
+ "response": {
+  "events": [
+   {
+    "page": 2,
+    "quote": "A BlackRock, Inc. (“BlackRock”) vem, em nome de alguns de seus clientes, na qualidade de administrador de investimentos, informar que adquiriu ações preferenciais emitidas pela Transmissora Aliança de Energia Elétrica S.A. (“Companhia”), sendo que, em 28 de abril de 2023, suas participações, de forma agregada, passaram a ser de 22.922.142 ações preferenciais, representando aproximadamente 5,176% do total de ações preferenciais emitidas pela Companhia",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

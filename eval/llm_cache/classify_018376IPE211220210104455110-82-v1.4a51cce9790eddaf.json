@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.0,
+ "key": "4a51cce9790eddaf98d5ca12596de919d0ba7e65cb5497f47d25c33b46db5d82",
+ "name": "classify:018376IPE211220210104455110-82-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Obtenção de Licença Ambiental Prévia (\"LP\") e Licença de Instalação (\"LI\") concomitante para o projeto Triângulo Mineiro",
+    "type": "license"
+   }
+  ]
+ }
+}

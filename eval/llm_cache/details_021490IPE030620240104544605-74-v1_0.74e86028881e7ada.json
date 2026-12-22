@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 46.81,
+ "key": "74e86028881e7ada4f3fcd5d81d6487c53c2f2916b870e0cfb1c3fe7f4b2ae63",
+ "name": "details:021490IPE030620240104544605-74-v1:0",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "Leilão realizado no Chile em 06 de março de 2024 conforme Ata de Avaliação de Oferta (Adjudicação) publicada em 31 de maio de 2024",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": null,
+  "type": "auction_won"
+ }
+}

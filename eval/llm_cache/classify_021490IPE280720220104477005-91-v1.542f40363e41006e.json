@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 43.22,
+ "key": "542f40363e41006e18470c36d745ea79cdc3bf4ee152518265e2f8d496caf682",
+ "name": "classify:021490IPE280720220104477005-91-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "os fundos de investimentos geridos pela Brasil Capital Gestão de Recursos Ltda passaram a deter participação de 4,36% das ações preferencias (ALUP4) de emissão da Companhia, equivalente a 12.303.940 ações preferenciais desta espécie.",
+    "type": "share_offering"
+   },
+   {
+    "page": 2,
+    "quote": "fundos de investimento geridos pela Brasil Capital reduziram sua participação relevante para um total de 4,36% ações preferenciais emitidas pela Alupar Investimentos S/A., equivalentes a 12.303.940   ações preferenciais desta espécie.",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

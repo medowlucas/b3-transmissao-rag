@@ -1,0 +1,20 @@
+{
+ "elapsed_s": 21.06,
+ "key": "726133e5bd0e2fb668f32a4ecb6cd7521f2571cc838e12b8900b16859a65473a",
+ "name": "details:021490IPE090220260126979223-28-v1:0",
+ "response": {
+  "bookbuilding_date": "2026-02-06",
+  "issue_number": 3,
+  "series": [
+   {
+    "amount_brl": 2450000000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "IPCA",
+    "maturity": "1285-01-15",
+    "spread_pct": 0.4
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.14,
+ "key": "89f37608701ed5476b2653872a6be87db0b46d26ce6b70d94308b2c7d8313176",
+ "name": "classify:021490IPE310120250104568805-50-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "aquisição de ações de emissão da RIALMA TRANSMISSORA DE ENERGIA IV S.A. (“RIALMA IV”), totalmente subscritas e integralizadas, representativas de 100% do seu capital social",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

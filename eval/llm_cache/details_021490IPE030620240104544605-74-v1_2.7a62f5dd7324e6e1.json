@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 61.58,
+ "key": "7a62f5dd7324e6e1b31e1d4214ecb08d460b7f6e0971c68062f6f06a75c04aa0",
+ "name": "details:021490IPE030620240104544605-74-v1:2",
+ "response": {
+  "annual_revenue_brl": 8900000.0,
+  "auction": "SE4 Illapa 220 kV",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": null,
+  "type": "auction_won"
+ }
+}

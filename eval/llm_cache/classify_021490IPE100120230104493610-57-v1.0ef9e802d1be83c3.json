@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.29,
+ "key": "0ef9e802d1be83c379c6248607f57a8451bb769d151cc6e8bae90538ade17e5c",
+ "name": "classify:021490IPE100120230104493610-57-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o pagamento do valor de reembolso devido aos acionistas dissidentes, no valor de R$7,45 (sete reais e quarenta e cinco centavos) por ação de emissão da Companhia, será efetuado aos acionistas dissidentes em 12 de janeiro de 2023",
+    "type": "other"
+   }
+  ]
+ }
+}

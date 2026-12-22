@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.86,
+ "key": "fc40b358cd6e64a1801726af442b5edadc1c85864ccd57d00e510afa2362cbfb",
+ "name": "classify:020257IPE250820230104516311-32-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "em função da fase final do empreendimento da concessão Sant’Ana Transmissora de Energia S.A., a Companhia decidiu pela descontinuidade da divulgação de projeções do indicador Capex nominal para o ano de 2023",
+    "type": "other"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.82,
+ "key": "e607ba4e9a26c0c9f238bfe5007b36f5638066b8e3c60bdedffd736faf4fd675",
+ "name": "classify:018376IPE111120240204560706-04-v2",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "início da operação comercial de Minuano, projeto que pertence à Evrecy, subsidiária integral da ISA ENERGIA BRASIL, com antecipação de cinco meses em relação ao prazo estabelecido pela Agência Nacional de Energia Elétrica (“ANEEL”)",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "integralmente financiado por debêntures verdes de infraestrutura emitidas pela Companhia",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

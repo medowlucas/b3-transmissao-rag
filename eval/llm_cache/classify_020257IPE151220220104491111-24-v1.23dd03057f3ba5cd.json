@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 19.15,
+ "key": "23dd03057f3ba5cdfba0c104328f8c80e61339e2506ad3e72bb303e091280de2",
+ "name": "classify:020257IPE151220220104491111-24-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Transmissora Aliança de Energia Elétrica S.A. (B3: TAEE3, TAEE4 e TAEE11) (“Taesa” ou “Companhia”) comunica que se sagrou vencedora nas disputas pelos lotes 3 e 5 referentes ao Leilão de Transmissão nº 02/2022 promovido nesta data pela Agência Nacional de Energia Elétrica (“ANEEL”):",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "O valor do investimento do lote 5 inclui a indenização de R$ 885.913.657,23 a ser pago à atual concessionária até a assinatura do contrato, descontado pela depreciação dos ativos e corrigido pelo IPCA até a data do efetivo pagamento, conforme definido no edital do Leilão de Transmissão nº 02/2022 (“Edital”).",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

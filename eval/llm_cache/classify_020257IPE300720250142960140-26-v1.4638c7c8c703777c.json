@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.0,
+ "key": "4638c7c8c703777c35c6446bb9ccef06bbd273bfa6b2b85e6c6115df5c164a71",
+ "name": "classify:020257IPE300720250142960140-26-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo da Companhia através da 18ª (décima oitava) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em duas séries (“Debêntures”), no valor total de R$ 800.000.000,00 (oitocentos milhões de reais), para distribuição pública",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

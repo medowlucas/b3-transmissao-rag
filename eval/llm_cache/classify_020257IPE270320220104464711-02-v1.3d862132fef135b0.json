@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.42,
+ "key": "3d862132fef135b04455bb4fadb03637261a171470a3efa21cd284ef94dd9492",
+ "name": "classify:020257IPE270320220104464711-02-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "protocolo, nesta data, do pedido de registro de oferta pública de distribuição de debêntures da Taesa, aprovada em reunião do Conselho de Administração da Companhia realizada em 23 de março de 2022.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

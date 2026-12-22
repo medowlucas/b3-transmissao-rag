@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 9.68,
+ "key": "2493b359b91ec84e7e5df47392269b591787b0f9c67e7d990e2fbf04c7e9f909",
+ "name": "classify:021490IPE161020230104521511-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "renúncia apresentada pelo Sr. Oswaldo Errerias Ortega ao cargo de membro do Conselho de Administração da Companhia",
+    "type": "management_change"
+   },
+   {
+    "page": 1,
+    "quote": "eleição do Sr. Vinicius Casagrande Canheu para o cargo de membro do Conselho de Administração",
+    "type": "management_change"
+   }
+  ]
+ }
+}

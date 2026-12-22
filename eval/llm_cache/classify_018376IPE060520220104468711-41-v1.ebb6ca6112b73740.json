@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 20.04,
+ "key": "ebb6ca6112b73740d0090cbc6079ab5b4f8d26586d2bbb98c48ecdafc47da2bf",
+ "name": "classify:018376IPE060520220104468711-41-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Desta forma, a companhia conclui o lote 4 do leilão de transmissão 013/2015-II, realizado em outubro de 2016, ao obter do Operador Nacional do Sistema Elétrico (“ONS”), em 06 de maio de 2022, o Termo de Liberação Definitivo (“TLD”) de suas instalações.",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "Desta forma, a companhia conclui o lote 4 do leilão de transmissão 013/2015-II, realizado em outubro de 2016, ao obter do Operador Nacional do Sistema Elétrico (“ONS”), em 06 de maio de 2022, o Termo de Liberação Definitivo (“TLD”) de suas instalações.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "O projeto foi integralmente financiado por meio de debêntures de infraestrutura emitidas nas acionistas.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

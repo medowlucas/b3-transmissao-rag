@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.72,
+ "key": "0104a5bf6b6689069965083592af1938de437ed779d09275c88a145d216c8957",
+ "name": "classify:018376IPE100720190104365609-28-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar que seu Conselho de Administração elegeu o Sr. Alessandro Gregori Filho como novo Diretor Financeiro e de Relações com Investidores da Companhia, em substituição ao Sr. Reynaldo Passanezi Filho, que permanecerá como Presidente da Companhia.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

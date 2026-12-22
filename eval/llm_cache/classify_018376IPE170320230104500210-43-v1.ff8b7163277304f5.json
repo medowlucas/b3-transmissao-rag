@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.76,
+ "key": "ff8b7163277304f54d90d6182b0a9fbfdf4f4f9e4d7dd29da7944b92bfde031b",
+ "name": "classify:018376IPE170320230104500210-43-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "aprovou a realização da 13ª (décima terceira) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em série única, da Companhia (“Emissão” e “Debêntures”, respectivamente).",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

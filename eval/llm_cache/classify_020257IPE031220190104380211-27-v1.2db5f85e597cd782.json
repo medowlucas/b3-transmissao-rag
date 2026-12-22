@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 17.2,
+ "key": "2db5f85e597cd7825c3618db504f7d8287460f5e6d294354a9a692fa433dc0d9",
+ "name": "classify:020257IPE031220190104380211-27-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concluiu as últimas energizações do empreendimento Miracema Transmissora de Energia Elétrica S.A.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "empreendimento está localizado no estado do Tocantins com extensão de 90 km de linha (LT 230kV Lajeado – Palmas (circuito duplo) de 60 km e LT 500kV Miracema – Lajeado (circuito 2) de 30 km)",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

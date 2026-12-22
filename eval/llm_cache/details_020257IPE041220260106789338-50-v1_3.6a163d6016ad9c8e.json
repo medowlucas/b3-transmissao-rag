@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 16.67,
+ "key": "6a163d6016ad9c8ed60b0a1355a3acdb2060822457794fd63ff375b65af2204a",
+ "name": "details:020257IPE041220260106789338-50-v1:3",
+ "response": {
+  "event_date": "2026-08-10",
+  "summary": "BCS BC3 Marabá (PA) ... Entrada em operação: 10/08/2026",
+  "type": "operation_start"
+ }
+}

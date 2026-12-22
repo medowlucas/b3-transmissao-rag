@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 8.97,
+ "key": "611d41358658879bf15a7601c81afb5d3dd4e78980b5daa576b1b30fb859d56a",
+ "name": "classify:020257IPE220620260153466400-45-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O Conselho de Administração, em reunião realizada nesta data, elegeu o Sr. José Reinaldo Magalhães como Presidente interino do Conselho de Administração da TAESA.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

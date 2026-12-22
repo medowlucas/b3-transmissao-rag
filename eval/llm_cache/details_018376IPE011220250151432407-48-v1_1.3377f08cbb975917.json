@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 26.65,
+ "key": "3377f08cbb975917a6b1c94dc6ae18ad6e3e91059bdf68399b9d95f055d3c5c9",
+ "name": "details:018376IPE011220250151432407-48-v1:1",
+ "response": {
+  "event_date": "2025-09-30",
+  "summary": "A Companhia incorreu no custo de R$ 1,1 milhão relacionado à Comissão de Anuência para os contratos supracitados, que possuíam saldo de R$ 695 milhões em 30 de setembro de 2025 e limites de 3,0x e 0,7x, respectivamente, para os indicadores “Dívida Líquida/EBITDA” e “Dívida Líquida/(Dívida Líquida + Patrimônio Líquido)” com medição anual em 31 de dezembro.\n\nA ISA ENERGIA BRASIL destaca ainda que as condições atuais dos financiamentos serão mantidas, bem como serão cumpridas todas as demais obrigações contratuais.\n\nSão Paulo, 01 de dezembro de 2025.\n\nSilvia Diniz Wada\nDiretora Executiva de Finanças, Relações com Investidores e Desenvolvimento de Negócios\n\n---\n\nEvento a extrair: tipo other. Trecho: \"A Companhia incorreu no custo de R$ 1,1 milhão relacionado à Comissão de Anuência para os contratos supracitados, que possuíam saldo de R$ 695 milhões em 30 de setembro de 2025 e limites de 3,0x e 0,7x, respectivamente, para os indicadores “Dívida Líquida/EBITDA” e “Dívida Líquida/(Dívida Líquida + Patrimônio Líquido)” com medição anual em 31 de dezembro.\"",
+  "type": "other"
+ }
+}

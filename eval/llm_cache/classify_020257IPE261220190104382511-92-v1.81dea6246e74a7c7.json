@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.61,
+ "key": "81dea6246e74a7c7bf8ced84d1a332920d8785203da320db5e886bc6239ee3c5",
+ "name": "classify:020257IPE261220190104382511-92-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo de sua subsidiária, Empresa Sudeste de Transmissão de Energia S.A. (\"ESTE\") Simples, Não Conversíveis em Ações, em Série Única, da Espécie com Garantia Real, com Garantia Adicional Fidejussória, para Distribuição Pública com Esforços Restritos",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

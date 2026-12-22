@@ -1,0 +1,20 @@
+{
+ "elapsed_s": 28.3,
+ "key": "e8bae2edd04d1de08ff4d15b338eeb927589dbb8cdea2679d47d0ff2a7c48c6d",
+ "name": "details:020257IPE090320230104499412-00-v1:0",
+ "response": {
+  "bookbuilding_date": null,
+  "issue_number": 13,
+  "series": [
+   {
+    "amount_brl": 1000000000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "fixed",
+    "maturity": "2025-02-17",
+    "spread_pct": 1.5
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

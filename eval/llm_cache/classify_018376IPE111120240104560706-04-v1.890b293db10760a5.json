@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 15.86,
+ "key": "890b293db10760a512f33f0320f88929205f3d1133c674f39cbfc005af69c82a",
+ "name": "classify:018376IPE111120240104560706-04-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Início da operação comercial de Minuano, projeto que pertence à Evrecy, subsidiária integral da ISA CTEEP, com antecipação de cinco meses em relação ao prazo estabelecido pela Agência Nacional de Energia Elétrica (“ANEEL”)",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "projeto foi integralmente financiado por debêntures verdes de infraestrutura emitidas pela Companhia",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.52,
+ "key": "d9562cb4c33c9d6384a180e88d3a6472574e9c5e567f5a26be2ffa0900419fc8",
+ "name": "classify:021490IPE111220230104527111-50-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ALUPAR INVESTIMENTO S.A. (“Companhia”), ... aprovou, em reunião do conselho de administração realizada nesta data, a mudança dos auditores independentes para a realização de auditoria externa independente da Companhia para o exercício de 2024 e 2025, ficando a cargo da KPMG Auditores Independentes (“KPMG”) em substituição à Ernst & Young Auditores Independentes S.S. (“EY”).",
+    "type": "other"
+   }
+  ]
+ }
+}

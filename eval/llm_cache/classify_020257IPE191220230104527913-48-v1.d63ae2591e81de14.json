@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 28.37,
+ "key": "d63ae2591e81de143d558f53c1deac62965e9db46edb3a850008c8ee77f8224c",
+ "name": "classify:020257IPE191220230104527913-48-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Na ocasião, os debenturistas anuíram previamente com a incorporação, pela Companhia, da Sant’Ana Transmissora de Energia Elétrica S.A., inscrita no CNPJ sob o nº 32.680.583/0001-35 (“Sant’Ana” e “Incorporação”, respectivamente).",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "foram aprovadas (i) a alteração da Data de Vencimento das Debêntures, de 15 de dezembro de 2044 para 15 de dezembro de 2039; (ii) a alteração no cronograma de amortização programada das Debêntures;",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "(iii) a substituição da Alienação Fiduciária de ações da Sant’Ana por alienação fiduciária de ações das seguintes sociedades controladas pela Companhia: (a) São Pedro Transmissora de Energia S.A., inscrita no CNPJ sob o nº 18.707.010/0001-27, (b) Brasnorte Transmissora de Energia S.A., inscrita no CNPJ sob o nº 09.274.998/0001-97, e (c) São Gotardo Transmissora de Energia S.A., inscrita no CNPJ sob o nº 15.867.360/0001-62;",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

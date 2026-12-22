@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 23.63,
+ "key": "b8073df8010255a515fb91b6f39df19eec2112ff80040c525438faf9bc409903",
+ "name": "classify:020257IPE090120260162658726-25-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Operador Nacional do Sistema Elétrico (“ONS”) emitiu os Termos de Liberação referentes ao reforço autorizado através da REA n°14.524/2023 (“Reforço”), na concessão São Pedro Transmissora de Energia S.A. (“São Pedro\")",
+    "type": "other"
+   }
+  ]
+ }
+}

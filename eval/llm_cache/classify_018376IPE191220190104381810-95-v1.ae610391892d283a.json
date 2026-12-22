@@ -1,0 +1,34 @@
+{
+ "elapsed_s": 22.41,
+ "key": "ae610391892d283ac8bc2dc7bb82f6d7b73cc51f5ef471ab6b3f1f719f8ca4f9",
+ "name": "classify:018376IPE191220190104381810-95-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "ISA CTEEP ARREMATA 3 LOTES QUE ADICIONARÃO 379 KM DE LINHAS E 4.291 MVA DE POTÊNCIA COM CAPEX ANEEL DE R$ 1,3 BILHÃO E RAP DE R$ 76 MILHÕES",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "Lote 1: LT 230 Kv Caxias Norte – Caxias 6 C1, 30 km; LT 230 Kv Caxias Norte – Vinhedos C1, 24 km; LT 230 Kv Caxias Norte – Monte Claro C1, 27 km;",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "Lote 6: LT 440 Kv Ilha Solteira – Três Irmãos C2, 37 km.",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "Lote 7: LT 345 Kv Nova Ponte – Araxá 3 C1, 114 km; LT 345 Kv Nova Ponte – Uberlândia 10 C1, 57 km;",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "Os recursos para a implantação dos empreendimentos serão obtidos através do caixa próprio da ISA CTEEP e do apoio financeiro do mercado de capitais por meio de Debêntures de Infraestrutura e demais fontes de financiamento disponíveis.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "elapsed_s": 21.37,
+ "key": "f511f9fc927007d84ad9345913ad9d6b3f8fb63b88ef81bb2e97587f14f148c1",
+ "name": "classify:021490IPE160520190104360111-08-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "aquisição de 49% (quarenta e nove por cento) de participação societária na Transmissora Matogrossense de Energia S.A. (“TME”) e na Amazônia – Eletronorte Transmissora de Energia S.A. (“AETE\") pela Companhia e por sua controlada, a APAETE Participações em Transmissão S.A. (“APAETE”), respectivamente.",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "por conta da adjudicação, constituiu a APAETE.",
+    "type": "reorganization"
+   },
+   {
+    "page": 2,
+    "quote": "venda de 35% (trinta e cinco por cento) do capital social total da TME",
+    "type": "share_offering"
+   },
+   {
+    "page": 2,
+    "quote": "aquisição de 10,76% do capital social total detido pela Alubar Energia S.A.",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

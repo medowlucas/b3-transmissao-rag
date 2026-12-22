@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.75,
+ "key": "8c52dc14f6da9ffb24b1cda7def03beae23dc2be187c2e36c4858502014b38b2",
+ "name": "classify:020257IPE051220240104563111-13-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Com esta liberação, a Novatrans passa a receber uma Receita Anual Permitida (\"RAP\") adicional de aproximadamente R$ 9,9 MM (referente ao ciclo 2024-2025), correspondente a 35% da RAP total do Reforço quando estiver totalmente operacional, retroativo a 17 de novembro de 2024.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

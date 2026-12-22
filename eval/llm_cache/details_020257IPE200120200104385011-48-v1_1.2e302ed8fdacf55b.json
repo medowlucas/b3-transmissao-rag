@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 13.89,
+ "key": "2e302ed8fdacf55b670e9b759640a8b57a6e7d7ed9c757fdd981294de021adcb",
+ "name": "details:020257IPE200120200104385011-48-v1:1",
+ "response": {
+  "event_date": "2019-12-22",
+  "summary": "foram concluídas as energizações do trecho LT 500 kV Ibicoara – Poções III e da SE 500/230 kV Poções III",
+  "type": "operation_start"
+ }
+}

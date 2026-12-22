@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.04,
+ "key": "d7898dd3e03ee386ced5075c4e72f721b99e3d435c7cbad6cf11c4b01fd02a4b",
+ "name": "classify:021490IPE011220210104453111-73-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu no dia 30 de novembro de 2021, a Licença de Instalação nº 2693 (“LI”) expedida pela Companhia Ambiental do Estado de São Paulo (CETESB)",
+    "type": "license"
+   }
+  ]
+ }
+}

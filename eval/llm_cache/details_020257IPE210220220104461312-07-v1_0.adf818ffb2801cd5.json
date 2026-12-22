@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 11.72,
+ "key": "adf818ffb2801cd52e162f51f628455580eb007b5f27fd89291b0926ca42859f",
+ "name": "details:020257IPE210220220104461312-07-v1:0",
+ "response": {
+  "event_date": "2022-02-09",
+  "summary": "obteve em 18 de fevereiro de 2022, do Operador Nacional do Sistema Elétrico (\"ONS\"), o Termo de Liberação de Receita (\"TLR\"), o qual autoriza o recebimento de receita a partir de 9 de fevereiro de 2022",
+  "type": "operation_start"
+ }
+}

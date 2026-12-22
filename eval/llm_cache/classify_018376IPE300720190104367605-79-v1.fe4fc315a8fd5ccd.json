@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.01,
+ "key": "fe4fc315a8fd5ccd78d83ec04dfb0026d4e42ddfff1616cc31c920b98a7f0f9c",
+ "name": "classify:018376IPE300720190104367605-79-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O Conselho de Administração elegeu o Sr. César Ramirez como novo Presidente e Diretor Financeiro e de Relações com Investidores da Companhia, em substituição ao Sr. Reynaldo Passanezi Filho, que deixa a Companhia nesta data.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.97,
+ "key": "9df23439cceb0e24fdadc89b7d1cf8211c69ca1c739681d0d8181bf31cf27067",
+ "name": "classify:020257IPE101120220104487505-54-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "as instalações acima referidas entraram em operação comercial, passando a adicionar aproximadamente 72% da RAP total do projeto para a Companhia, retroativo a 1º de novembro de 2022.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

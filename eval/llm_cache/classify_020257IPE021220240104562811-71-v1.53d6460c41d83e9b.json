@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.3,
+ "key": "53d6460c41d83e9be73e79720952363c7b30416556ef8ade3a420f5672fa8ebb",
+ "name": "classify:020257IPE021220240104562811-71-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (“IBAMA”) concedeu a Licença de Instalação (“LI\") para o trecho da LT 500kV Ponta Grossa – Assis (C1/C2), referente às instalações da concessão Ananaí Transmissora de Energia Elétrica S.A. (“Ananaí”).",
+    "type": "license"
+   }
+  ]
+ }
+}

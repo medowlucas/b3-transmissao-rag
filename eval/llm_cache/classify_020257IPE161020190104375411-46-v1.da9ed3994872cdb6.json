@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.63,
+ "key": "da9ed3994872cdb6c69b77d683649a8fa0ab9e52d1592662d2110d9d861d6a4c",
+ "name": "classify:020257IPE161020190104375411-46-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O IBAMA emitiu a Licença de Instalação (“LI”) para sua subsidiária Empresa Sudeste de Transmissão de Energia S.A. (\"ESTE\"). Com a obtenção da LI, a ESTE está autorizada a iniciar as suas obras.",
+    "type": "license"
+   }
+  ]
+ }
+}

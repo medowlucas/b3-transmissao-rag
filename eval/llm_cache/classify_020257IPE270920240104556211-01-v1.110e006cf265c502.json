@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 21.85,
+ "key": "110e006cf265c502ace766efa0f2957469bd86e89bc56f6ad3e7d8173e0a8a9f",
+ "name": "classify:020257IPE270920240104556211-01-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Transmissora Aliança de Energia Elétrica S.A... se sagrou vencedora na disputa pelo lote 3 referente ao Leilão de Transmissão nº 02/2024 promovido nesta data pela Agência Nacional de Energia Elétrica (“ANEEL”):",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

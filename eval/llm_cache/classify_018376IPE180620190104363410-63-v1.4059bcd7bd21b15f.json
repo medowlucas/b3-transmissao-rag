@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.29,
+ "key": "4059bcd7bd21b15fa747b419e01f0b03f65b0c3f9ef9b680bb00593569a6f45e",
+ "name": "classify:018376IPE180620190104363410-63-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar que obteve a Licença de Instalação (“LI\") expedida pelo Instituto Ambiental do Paraná (“IAP\") referente à linha de transmissão 230 kV Sarandi – Paranavaí Norte, circuitos duplos (\"CD\"), com extensão de 81,2 km, da Interligação Elétrica Ivaí S.A. (\"IE Ivaí\").",
+    "type": "license"
+   }
+  ]
+ }
+}

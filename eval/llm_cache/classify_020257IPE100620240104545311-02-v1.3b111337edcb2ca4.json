@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.34,
+ "key": "3b111337edcb2ca4a115ce14e4f27091520b8a5c6ac41aba6a8e7e1340192634",
+ "name": "classify:020257IPE100620240104545311-02-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Instituto Água e Terra da Secretaria de Estado de Desenvolvimento Sustentável do Governo do Estado do Paraná concedeu a Licença de Instalação (\"LI\") para o trecho LT 525 kV Bateias – Curitiba Leste",
+    "type": "license"
+   }
+  ]
+ }
+}

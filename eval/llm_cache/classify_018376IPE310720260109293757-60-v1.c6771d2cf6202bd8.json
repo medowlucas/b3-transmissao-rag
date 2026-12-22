@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.05,
+ "key": "c6771d2cf6202bd8cb4537245facaef00210233f88d692875a7c85d9cec8918c",
+ "name": "classify:018376IPE310720260109293757-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concluiu o descruzamento das participações societárias na Interligação Elétrica do Madeira S.A. (“IE Madeira”) e na Interligação Elétrica Garanhuns S.A. (“IE Garanhuns\") após cumprimento das condições suspensivas e realização do pagamento pela Companhia à AXIA Energia de torna no valor de R$ 1.167.482.350,00",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

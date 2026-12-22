@@ -1,0 +1,29 @@
+{
+ "elapsed_s": 27.35,
+ "key": "bb743ff35fb06fdc6335c1447e830ef0e080c3f6e5f36426a71efc362554e179",
+ "name": "classify:018376IPE040320210104425905-72-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "energizou a subestação Baguaçu (600 MVA de potência) e 16km de linhas de transmissão, concluindo assim o empreendimento do lote 29 do leilão de transmissão no 005/2016 realizado em abril de 2017.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "R$ 126 milhões provenientes da 7ª emissão (IPCA+4,7%a.a.)",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "R$ 1,6 milhão da 8ª emissão (IPCA+3,5%a.a.)",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "R$ 99,6 milhões da 9ª emissão (IPCA + 5,30% a.a.)",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

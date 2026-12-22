@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 21.03,
+ "key": "76be7112c7c37107461e10ef41ff4782a922c406aac4a5777e2b9e7872acbec2",
+ "name": "details:021490IPE080420190104356305-80-v1:2",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "Leilão de Transmissão nº 013/2015",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "Lote I da 1ª Etapa",
+  "type": "auction_won"
+ }
+}

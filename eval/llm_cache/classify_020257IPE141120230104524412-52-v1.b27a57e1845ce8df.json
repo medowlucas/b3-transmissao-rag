@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 18.02,
+ "key": "b27a57e1845ce8dfce97b22e8639e837ca429c22e2a43e98d7955c418635e089",
+ "name": "classify:020257IPE141120230104524412-52-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Nesta data foi realizada a assembleia geral de debenturistas da 8ª (Oitava) Emissão de Debêntures Simples, Não Conversíveis em Ações, em Série Única, da Espécie com Garantia Real, para Distribuição Pública, com Esforços Restritos de Colocação, da Transmissora Aliança de Energia Elétrica S.A.",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "os debenturistas anuíram previamente com a incorporação, pela Companhia, da Sant’Ana Transmissora de Energia Elétrica S.A., inscrita no CNPJ sob o nº 32.680.583/0001-35 (\"Sant’Ana\" e \"Incorporação\", respectivamente)",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

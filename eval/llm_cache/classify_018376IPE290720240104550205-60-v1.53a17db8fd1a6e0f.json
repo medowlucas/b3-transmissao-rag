@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 20.15,
+ "key": "53a17db8fd1a6e0f3c1904a0fe443c719d9b95712a8f2951c6514131e868df0a",
+ "name": "classify:018376IPE290720240104550205-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve da Fundação Estadual de Meio Ambiente... as Licenças Prévia, Instalação e de Operação do trecho do Projeto Piraquê",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "empreendimento conquistado no Lote 3 do Leilão de Transmissão nº 01/2022, realizado em junho de 2022 pela ANEEL",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

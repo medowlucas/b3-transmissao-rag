@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.79,
+ "key": "91d40d579cae10fe502c5a67fe0bcef0100af0df9a860a7dbdb76a4978629dac",
+ "name": "classify:021490IPE131020200104411711-09-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "autorizando, a partir de 03 de outubro de 2020, o início da operação comercial do Reforço das Instalações da Subestação Gaspar 2 (“Reforço”), antecipando em, aproximadamente, 4 meses a entrada em operação",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

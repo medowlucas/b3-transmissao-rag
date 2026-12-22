@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 23.21,
+ "key": "576039b898a91bfcc0111ec7cd49f5adac9ae849cbbd5622b178d984a7463fa2",
+ "name": "details:020257IPE030620260161037705-89-v1:1",
+ "response": {
+  "event_date": "2026-06-03",
+  "summary": "O Operador Nacional do Sistema Elétrico (“ONS”) emitiu os Termos de Liberação relativos à energização da LT 525 kV Bateias - Curitiba Leste C1 e C2, na concessão Ananaí Transmissora de Energia Elétrica S.A. (\"Ananaí\").",
+  "type": "operation_start"
+ }
+}

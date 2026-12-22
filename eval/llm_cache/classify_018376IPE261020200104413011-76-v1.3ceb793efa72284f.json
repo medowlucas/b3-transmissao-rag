@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.17,
+ "key": "3ceb793efa72284f73ca17d9478212319f60198da2c6b194f78327a49ee29b4c",
+ "name": "classify:018376IPE261020200104413011-76-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "financiado por meio de debêntures emitidas na ISA CTEEP: contou, até o momento, com R$ 21 milhões provenientes da 7ª emissão (IPCA+4,7%a.a.) e R$82 milhões da 8ª emissão (IPCA+3,5%a.a.).",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "foi aprovada a proposta de aditivo contratual da IE Tibagi.",
+    "type": "other"
+   }
+  ]
+ }
+}

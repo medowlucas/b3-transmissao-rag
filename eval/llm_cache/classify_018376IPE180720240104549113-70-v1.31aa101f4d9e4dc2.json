@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 19.59,
+ "key": "31aa101f4d9e4dc284fb45441d7989aca911726c57d773b4e1f63d33da9e604e",
+ "name": "classify:018376IPE180720240104549113-70-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "no âmbito da oferta pública de distribuição secundária de ações preferenciais de emissão da Companhia de titularidade da Centrais Elétricas Brasileiras S.A. – Eletrobras (“Acionista Vendedor” e “Ações”, respectivamente), foram colocadas 93.000.000 Ações (considerando as Ações Adicionais, conforme definido abaixo), ao preço por Ação de R$23,50 (“Preço por Ação”), perfazendo o montante total de R$2.",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

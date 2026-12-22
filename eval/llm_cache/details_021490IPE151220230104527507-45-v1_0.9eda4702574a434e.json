@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 37.95,
+ "key": "9eda4702574a434e9a93c100df53d6341bfe8ee5a183bfc9d0ca032528ab5b39",
+ "name": "details:021490IPE151220230104527507-45-v1:0",
+ "response": {
+  "annual_revenue_brl": 239500000000.0,
+  "auction": "Leilão 02/2023 - ANEEL",
+  "capex_brl": null,
+  "discount_pct": 47.01,
+  "lot": "Lote 02",
+  "type": "auction_won"
+ }
+}

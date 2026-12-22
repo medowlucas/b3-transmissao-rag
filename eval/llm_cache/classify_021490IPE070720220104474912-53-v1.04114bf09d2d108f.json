@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 20.07,
+ "key": "04114bf09d2d108fd3dc06ea983b3f5664efe1fe15a9b1afc24d3f75e095c6d7",
+ "name": "classify:021490IPE070720220104474912-53-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "atingiram participação relevante de 10,11% das ações preferenciais existentes (“ALUP4”) de emissão da Companhia, equivalentes a 28.529.050 ações desta espécie, passando a deter 14.264.525 units (“ALUP11”)",
+    "type": "other"
+   },
+   {
+    "page": 2,
+    "quote": "ADQUIRIRAM 213.800 units (ALUP11) equivalente a 427.600 ações preferenciais da Companhia (ALUP4) e DERAM EM EMPRÉSTIMO 1.000 units (ALUP11) equivalente a 2.000 ações preferenciais (ALUP4) de emissão da Companhia, passando a deter, no fechamento do dia 05 de julho de 2022, o total de 14.264.525 units (ALUP11)",
+    "type": "other"
+   }
+  ]
+ }
+}

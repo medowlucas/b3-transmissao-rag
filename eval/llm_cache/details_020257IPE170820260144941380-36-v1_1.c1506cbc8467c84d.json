@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 17.42,
+ "key": "c1506cbc8467c84dfd287e425b95a0f5e824b851b43f9928ab74fcc5fff3e4e7",
+ "name": "details:020257IPE170820260144941380-36-v1:1",
+ "response": {
+  "event_date": "2026-08-03",
+  "summary": "Energização do Compensador Síncrono da Subestação de Encruzo Novo, adicionando R$ 5.400.000 à Receita Anual Permitida (RAP) do projeto Tangará, equivalente a 4.7% da RAP total do projeto com efeitos retroativos à data do evento, já incluindo PIS/COFINS.",
+  "type": "operation_start"
+ }
+}

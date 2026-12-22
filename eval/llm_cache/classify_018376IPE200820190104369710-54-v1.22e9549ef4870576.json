@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.65,
+ "key": "22e9549ef4870576db97b71c3656984076cbd17db75535a038721dce4bfd1184",
+ "name": "classify:018376IPE200820190104369710-54-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar que obteve as Licenças de Instalação (“LI\") referentes às Subestações (SE) de Londrina 525 KV, Foz do Iguaçu 525 KV e Guaíra 525 KV/230kV, além da linha de transmissão de 525kV Sarandi Londrina (Estado do Paraná) da Interligação Elétrica Ivaí S.A. (“Ivaí”), expedidas pelo Instituto Ambiental do Paraná (“IAP”).",
+    "type": "license"
+   }
+  ]
+ }
+}

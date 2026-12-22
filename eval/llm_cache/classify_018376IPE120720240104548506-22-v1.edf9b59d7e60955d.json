@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.94,
+ "key": "edf9b59d7e60955d350b8eb9c426e291347295b525634c71c5945b758e661e5a",
+ "name": "classify:018376IPE120720240104548506-22-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi protocolado, nesta data, perante a CVM, o pedido de registro automático de oferta pública de distribuição secundária de, inicialmente, 60.000.000 ações preferenciais de emissão da Companhia de titularidade da Centrais Elétricas Brasileiras S.A. – Eletrobras",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

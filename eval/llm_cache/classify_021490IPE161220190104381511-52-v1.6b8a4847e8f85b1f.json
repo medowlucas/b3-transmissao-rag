@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.44,
+ "key": "6b8a4847e8f85b1f43b9a9fa85d6d17c5ca33808e44b9c12d1c73c554aebd912",
+ "name": "classify:021490IPE161220190104381511-52-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Resgate Antecipado Facultativo Total da 5ª Emissão de Debêntures",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.08,
+ "key": "1eee48e006966227ba94d38b890b1841a8a9ae61d5d66b45b8dc5a189bbe0d8e",
+ "name": "classify:021490IPE170520210104433305-24-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve autorização para início de operação comercial da unidade geradora 2 (“UG2”) de 31,25 MW de capacidade instalada da UHE La Virgen, a partir do dia 15 de maio de 2021",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

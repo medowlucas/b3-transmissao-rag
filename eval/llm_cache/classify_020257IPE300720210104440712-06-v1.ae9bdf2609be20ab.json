@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 29.73,
+ "key": "ae9bdf2609be20ab284fc6d8bd2a3ecbc7efd86e1ddb26bcb07475ef7e31ffb1",
+ "name": "classify:020257IPE300720210104440712-06-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O TCE-MG indeferiu o pedido de liminar que pleiteava a suspensão do processo de desinvestimento da CEMIG na Taesa, bem como revogou a recomendação anterior para que a CEMIG se abstivesse de realizar qualquer ato concernente à alienação das ações da Taesa",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

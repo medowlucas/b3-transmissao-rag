@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.29,
+ "key": "8aef71eaaf1b37eaca38eaa880ca3f1bfca200a8452224ecb90a302ca00b6d23",
+ "name": "classify:018376IPE201220190104381911-05-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve as Licenças de Instalação (LI) referentes às linha de transmissão de 525 kV Foz do Iguaçu - Guaíra e 525 kV Guaíra-Sarandi da Interligação Elétrica Ivaí S.A. (\"Ivaí\")",
+    "type": "license"
+   }
+  ]
+ }
+}

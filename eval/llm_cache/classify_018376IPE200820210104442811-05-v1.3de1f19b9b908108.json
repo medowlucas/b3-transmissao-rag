@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.32,
+ "key": "3de1f19b9b908108ecb9ec149c1689ae4b1efd2cc68aaece441f5c5d2f7a910f",
+ "name": "classify:018376IPE200820210104442811-05-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "As condições estipuladas no Contrato de Compra e Venda de Ações e Outras Avenças [...] foram integralmente satisfeitas na forma ali descritas, tendo sido concluído, com sucesso, o fechamento da Transação.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

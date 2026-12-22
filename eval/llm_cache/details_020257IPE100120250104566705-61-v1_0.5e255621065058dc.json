@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 18.67,
+ "key": "5e255621065058dc995b3b8113b354ad274c2707dacdd2d3f6c62c7efba61a64",
+ "name": "details:020257IPE100120250104566705-61-v1:0",
+ "response": {
+  "event_date": null,
+  "summary": "Energização da LT 230 kV Abdon Batista – Barra Grande (C3), referente à instalação da concessão Pitiguari Transmissora de Energia Elétrica S.A. (“Pitiguari”)) pelo Operador Nacional do Sistema Elétrico (“ONS”) via Termo de Liberação, com efeitos retroativos a 30 de dezembro de 2024 (data de início da RAP). O empreendimento está localizado no Estado de Santa Catarina, com extensão aproximada de 92,7 km de linhas de transmissão, sendo 66,7 km de circuito duplo. A entrega foi antecipada em cerca de 26 meses ao prazo limite exigido pela ANEEL (março de 2027).",
+  "type": "operation_start"
+ }
+}

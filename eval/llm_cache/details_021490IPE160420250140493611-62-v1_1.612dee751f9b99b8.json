@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 53.43,
+ "key": "612dee751f9b99b8716149b1fc4d3ee8ea9a57aa5f5f6c49a3e0fea233989b65",
+ "name": "details:021490IPE160420250140493611-62-v1:1",
+ "response": {
+  "event_date": "2025-04-23",
+  "summary": "Bonificação de ações e Units aos acionistas em proporção de 4 novas ações por cada 100 detidas, com inclusão das novas ações/Units na posição dos acionistas em 23 de abril de 2025. A bonificação será efetuada em números inteiros, com sobras de frações vendidas após período definido (30 de abril a 30 de maio de 2025).",
+  "type": "share_offering"
+ }
+}

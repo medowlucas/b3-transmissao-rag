@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.56,
+ "key": "ba30e62a136a24656446b7d11e4021e6e8aacc46fce007369edf71b8ea58c6f3",
+ "name": "classify:018376IPE141020210204448310-92-v2",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o conselho de administração da Companhia aprovou a realização da 11ª (décima primeira) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em até 3 (três) séries, da Companhia",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

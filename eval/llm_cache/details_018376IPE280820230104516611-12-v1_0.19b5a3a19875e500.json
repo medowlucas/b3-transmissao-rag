@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 24.95,
+ "key": "19b5a3a19875e5003d2db7a0146026e9bb0cb64c732a697d956321152cef5041",
+ "name": "details:018376IPE280820230104516611-12-v1:0",
+ "response": {
+  "annual_revenue_brl": 284000000.0,
+  "auction": "Leilão de Transmissão 01/2023",
+  "capex_brl": 3157000000.0,
+  "discount_pct": null,
+  "lot": "Lote 1",
+  "type": "auction_won"
+ }
+}

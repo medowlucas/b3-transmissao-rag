@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 13.39,
+ "key": "4c22248bfa494687e23248917e37ae915ec50927257a1eb3d635fbb143506120",
+ "name": "classify:018376IPE090520190104359409-13-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve a Licença de Instalação (“LI”) expedida pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (“IBAMA”) referente às instalações da Interligação Elétrica Paraguaçu (“IE Paraguaçu\")",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "a LI expedida pelo Instituto Ambiental do Paraná (“IAP”) referente às instalações da subestação (“SE\") Paranavaí Norte da Interligação Elétrica Ivaí (“IE Ivaí\")",
+    "type": "license"
+   }
+  ]
+ }
+}

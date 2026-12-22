@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.73,
+ "key": "8b8aa2efdcf693bd94b3cf349186366614d16eba0fc9b63d3c4c6584e1e041ed",
+ "name": "classify:021490IPE140320230104499911-05-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu ontem, do Operador Nacional do Sistema Elétrico – ONS, o Termo de Liberação Definitivo – TLD, autorizando o início da operação comercial definitiva das instalações de transmissão, a partir de 03 de março de 2023.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.7,
+ "key": "5d0eba5509cea3809af93006794bbc543e3a51c0a4f669f32af434a407e3f7bb",
+ "name": "classify:018376IPE121220250100165470-57-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi realizado o resgate antecipado facultativo da totalidade das debêntures (\"Resgate Antecipado Facultativo\") no âmbito da sua 12ª (décima segunda) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, série única (\"Debêntures\")",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

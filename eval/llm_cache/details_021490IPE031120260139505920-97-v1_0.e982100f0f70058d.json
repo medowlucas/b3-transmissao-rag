@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 33.93,
+ "key": "e982100f0f70058d83b9bf9fd8a300ca2dfd59c5c89348d8f39ae0dc22fef22d",
+ "name": "details:021490IPE031120260139505920-97-v1:0",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "Nueva S/E Pelarco - Nueva S/E Trueno y nueva línea 2x66 kV Trueno – Pelarco",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": null,
+  "type": "auction_won"
+ }
+}

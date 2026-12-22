@@ -1,0 +1,29 @@
+{
+ "elapsed_s": 38.97,
+ "key": "48465908290ba19b0a2e475e4bcde660b1ebd19c992926d6a510979b25559e59",
+ "name": "classify:018376IPE040620240104544711-02-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Eleição da Sra. Silvia Diniz Wada, atual Diretora Executiva de Estratégia e Desenvolvimento de Negócios, para o cargo de Diretora Executiva de Finanças e Relações com Investidores;",
+    "type": "management_change"
+   },
+   {
+    "page": 1,
+    "quote": "Eleição do Sr. Claudio Hernan Domingorena, atual Diretor de Gestão da Regulação, para o cargo de Diretor Executivo de Estratégia e Desenvolvimento de Negócios.",
+    "type": "management_change"
+   },
+   {
+    "page": 1,
+    "quote": "A Diretora Executiva de Finanças e Relações com Investidores, Carisa Santos Portela Cristal, deixa a Companhia no dia de hoje.",
+    "type": "management_change"
+   },
+   {
+    "page": 1,
+    "quote": "convocou Assembleia Geral Extraordinária com o objetivo de atualizar seu Estatuto Social e simplificar a estrutura organizacional gerando eficiência na Administração da Companhia.",
+    "type": "other"
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 39.55,
+ "key": "12bd6287a5ef10fc79365763037dbe16f45ddafb2d0f8f6809047018ecc77541",
+ "name": "details:021490IPE200220250104570806-20-v1:1",
+ "response": {
+  "event_date": "2025-02-17",
+  "summary": "adquiriu ações preferenciais de emissão da Alupar Investimento S.A. (“Companhia”), sendo que, em 17 de fevereiro de 2025, suas participações, de forma agregada, passaram a ser de (i) 15.277.016 ações preferenciais, representando, aproximadamente, 5,005% do total de ações preferenciais de emissão da Companhia; (ii) 7.638.508 ações ordinárias de emissão da Companhia; e (iii) 966.882 instrumentos financeiros derivativos referenciados em ações preferenciais com liquidação financeira, representando, aproximadamente, 0,316% do total de ações preferenciais de emissão da Companhia, conforme especificado no item 1 acima; (iv) não foram celebrados, pela BlackRock, quaisquer contratos ou acordos que regulem o exercício de direito de voto ou a compra e venda de valores mobiliários emitidos pela Companhia. Permanecemos à disposição para quaisquer esclarecimentos ou comentários adicionais que julguem necessários quanto ao assunto.\n\n---\n\nEvento a extrair: tipo share_offering. Trecho: \"adquiriu ações preferenciais de emissão da Alupar Investimento S.A. (“Companhia”), sendo que, em 17 de fevereiro de 2025, suas participações, de forma agregada, passaram a ser de (i) 15.277.016 ações preferenciais, representando, aproximadamente, 5,005% do total de ações preferenciais de emissão da Companhia;\"",
+  "type": "share_offering"
+ }
+}

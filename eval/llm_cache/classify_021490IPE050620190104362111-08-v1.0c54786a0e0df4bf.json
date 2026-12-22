@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.74,
+ "key": "0c54786a0e0df4bf5e9ca91aa62e96cd9dc578785580929da90455277d10266e",
+ "name": "classify:021490IPE050620190104362111-08-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu a Licença de Instalação (“LI”) da Linha de Transmissão de 500 kV Governador Valadares 6 – Mutum, da Linha de Transmissão de 500 kV Mutum - Rio Novo do Sul e das Subestações Mutum de 500 kV e da Rio Novo do Sul de 500/345 kV, expedida pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA), segundo a publicação nº 1.295/2019, em 04 de junho de 2019.",
+    "type": "license"
+   }
+  ]
+ }
+}

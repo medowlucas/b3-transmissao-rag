@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.69,
+ "key": "d6b0037f32d294ac36d216298d097a00b85e09a381e0262c28538d451e04827c",
+ "name": "classify:020257IPE290720260161042798-24-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "energização do 2º Banco de Autotransformadores 525/440 kV de 3x500 MVA na SE Assis, reforço autorizado por meio da REA nº 14.819/2023",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

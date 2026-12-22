@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 20.92,
+ "key": "b776d04d541067cbb192ee6a181dcc99ee1bdc9efaf19c7b96b9a8189b67a2ed",
+ "name": "details:021490IPE031120230104523312-12-v1:0",
+ "response": {
+  "annual_revenue_brl": 5198000.0,
+  "auction": "Grupo 02 do Leilão realizado no Chile",
+  "capex_brl": 45962891.000000015,
+  "discount_pct": null,
+  "lot": "Grupo 02",
+  "type": "auction_won"
+ }
+}

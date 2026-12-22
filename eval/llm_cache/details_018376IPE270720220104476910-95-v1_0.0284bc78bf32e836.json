@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 12.39,
+ "key": "0284bc78bf32e836ce86ca0d0520f50fa11a881db2275bcd1e700bd41bea05ba",
+ "name": "details:018376IPE270720220104476910-95-v1:0",
+ "response": {
+  "event_date": "2022-07-27",
+  "summary": "obter do Operador Nacional do Sistema Elétrico (“ONS”), em 27 de julho de 2022, o Termo de Liberação Definitivo (“TLD”) de suas instalações.",
+  "type": "operation_start"
+ }
+}

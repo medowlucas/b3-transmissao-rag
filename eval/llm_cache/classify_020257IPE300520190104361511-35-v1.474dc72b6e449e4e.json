@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.57,
+ "key": "474dc72b6e449e4e83a1bb3514dccc97ccaeceaa7ff82922682b925eb1adc2d3",
+ "name": "classify:020257IPE300520190104361511-35-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a Agência Nacional de Energia Elétrica (ANEEL), por meio do Despacho nº 1.507, de 28 de maio de 2019, emitido pela Superintendência de Fiscalização Econômica e Financeira (SFF), aprovou o pedido de anuência prévia formulado pela Companhia para a aquisição de 51% das ações representativas do capital total e votante da Triângulo Mineiro Transmissora de Energia S.A. (“TMT”) e da Vale do São Bartolome",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

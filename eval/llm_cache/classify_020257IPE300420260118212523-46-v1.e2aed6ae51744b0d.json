@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.03,
+ "key": "e2aed6ae51744b0d0af6cec7342c20fa5841caf0be2fd8d97b020239360cce20",
+ "name": "classify:020257IPE300420260118212523-46-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Operador Nacional do Sistema Elétrico (“ONS”) emitiu os Termos de Liberação relativos à energização da SE Açailândia na concessão Tangará Transmissora de Energia Elétrica S.A. (“Tangará”)",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

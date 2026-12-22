@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.06,
+ "key": "8f8ce9875a56e257c050de34fb1eeef3886380539c9cd66696dcda236d5c56ba",
+ "name": "classify:020257IPE040420220104465505-81-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "entraram em operação comercial com uma antecipação de quase 12 meses em relação ao prazo ANEEL, passando a adicionar para a Companhia uma Receita Anual Permitida (\"RAP\") de mais de 23% da RAP total do empreendimento, retroativa a 28 de março de 2022.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

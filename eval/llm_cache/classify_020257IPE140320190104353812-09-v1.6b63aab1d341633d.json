@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.22,
+ "key": "6b63aab1d341633dad13771a60aed39b17200937d05da0a138bd367ed0b87d61",
+ "name": "classify:020257IPE140320190104353812-09-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "celebrou com a Centrais Elétricas Brasileiras S.A. (“Eletrobras”), nesta data, os Contratos de Compra e Venda de Ações e Outras Avenças (em conjunto “Contratos”), tendo por objeto as ações detidas pela Eletrobras no capital total da Brasnorte Transmissora de Energia S.A. (representando participação societária de 49,71% do capital total da Brasnorte), e no capital da Empresa de Transmissão do Alto Uruguai S.A. – ETAU (representando participação societária de 23,03% do capital total da ETAU) (em conjunto “Aquisições”)",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

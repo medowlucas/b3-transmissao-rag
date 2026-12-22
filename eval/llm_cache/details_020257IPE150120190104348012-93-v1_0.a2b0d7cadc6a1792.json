@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 19.86,
+ "key": "a2b0d7cadc6a1792ce3467fd5d7c5d9131b76236b927e716fa258775f1f11943",
+ "name": "details:020257IPE150120190104348012-93-v1:0",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "Leilão Eletrobras nº 01/2018",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "L (Brasnorte)",
+  "type": "auction_won"
+ }
+}

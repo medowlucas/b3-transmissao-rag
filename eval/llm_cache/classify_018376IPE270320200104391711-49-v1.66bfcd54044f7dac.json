@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 6.68,
+ "key": "66bfcd54044f7dac2dc8a707abeb748d74b0b8e7b4e3453f6524a4126b727d5e",
+ "name": "classify:018376IPE270320200104391711-49-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Substituição de um candidato titular e um suplente indicado pelo Controlador para o Conselho Fiscal:",
+    "type": "management_change"
+   }
+  ]
+ }
+}

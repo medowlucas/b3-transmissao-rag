@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 17.6,
+ "key": "e8d2ec2d7031592a71cc4d6894deb0b07f35b0dd3beaf49adaef12ae33c24b30",
+ "name": "classify:021490IPE180520260184981952-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A BlackRock declarou que o objetivo das participações societárias acima mencionadas é estritamente de investimento, não objetivando alteração do controle acionário ou da estrutura administrativa da Companhia, e que não foram celebrados, pela BlackRock, quaisquer contratos ou acordos que regulem o exercício de direito de voto ou a compra e venda de valores mobiliários emitidos pela Companhia.",
+    "type": "share_offering"
+   },
+   {
+    "page": 2,
+    "quote": "A BlackRock, Inc. (\"BlackRock\") vem, em nome de alguns de seus clientes, na qualidade de administrador de investimentos, informar que alienou ações preferenciais de emissão da Alupar Investimento S.A. (\"Companhia\"), sendo que, em 13 de maio de 2026, suas participações, de forma agregada, passaram a ser de (i) 15.775.846 ações preferenciais, representando, aproximadamente 4,971% do total de ações",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

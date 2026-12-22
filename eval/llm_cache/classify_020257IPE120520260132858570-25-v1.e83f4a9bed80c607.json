@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.16,
+ "key": "e83f4a9bed80c607e4723bb0e5b825f088705f3e431d0ff3017d7ccc4131b929",
+ "name": "classify:020257IPE120520260132858570-25-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Operador Nacional do Sistema Elétrico (“ONS”) emitiu os Termos de Liberação relativos à energização da SE Dom Eliseu II, LT Açailândia - Dom Eliseu II e complemento da SE Açailândia na concessão Tangará Transmissora de Energia Elétrica S.A.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

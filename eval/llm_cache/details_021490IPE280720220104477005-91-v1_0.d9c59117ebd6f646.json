@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 24.83,
+ "key": "d9c59117ebd6f646365eda161b0f35fe8c5f8ac1f5fa7d91f0089a3fedc21e6f",
+ "name": "details:021490IPE280720220104477005-91-v1:0",
+ "response": {
+  "event_date": null,
+  "summary": "os fundos de investimentos geridos pela Brasil Capital Gestão de Recursos Ltda passaram a deter participação de 4,36% das ações preferenciais (ALUP4) de emissão da Companhia, equivalente a 12.303.940 ações preferenciais desta espécie.\n\nConforme consta da correspondência recebida na data de ontem, os fundos, representados pela gestora, declaram que a alteração de participação não altera o controle ou a estrutura administrativa, composição do controle ou funcionamento da Companhia.\n\n                                   São Paulo, 28 de Julho de 2022\n\n                                   José Luiz de Godoy Pereira\n                                Diretor de Relações com Investidores\n\n[página 2]\nSegue abaixo íntegra da declaração oficial enviada pelo Fundo à Companhia, referente a posição de ações preferenciais na Alupar Investimento S.A.\n\nRef.: Redução de participação em Ações Preferenciais da Alupar Investimentos S/A.\n\nPrezados Senhores,\n\nA BC Gestão de Recursos Ltda. (“Brasil Capital”), inscrita no CNPJ/MF sob o nº 08.752.088/0001-00, vem\ncomunicar ao mercado em geral que fundos de investimento geridos pela Brasil Capital reduziram sua\nparticipação relevante para um total de 4,36% ações preferenciais emitidas pela Alupar Investimentos\nS/A., equivalentes a 12.303.940   ações preferenciais desta espécie. Ressalta-se   que a redução   da\nparticipação mencionada não altera o controle ou a estrutura administrativa, composição do controle ou\nfuncionamento da Companhia.\n\n---\nEvento a extrair: tipo share_offering. Trecho: \"os fundos de investimentos geridos pela Brasil Capital Gestão de Recursos Ltda passaram a deter participação de 4,36% das ações preferenciais (ALUP4) de emissão da Companhia, equivalente a 12.303.940 ações preferenciais desta espécie.\"",
+  "type": "share_offering"
+ }
+}

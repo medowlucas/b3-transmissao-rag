@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.13,
+ "key": "3a825618000aa884a355ade2aa29d1e21c2020407b9e6a289a600d25181dba78",
+ "name": "classify:021490IPE031120230104523312-12-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "sagrou-se vencedora do Grupo 02 do Leilão realizado no Chile conforme Decretos nº 257/22 e 229/21 (Direito de Construção de Obras Novas) e Decretos nº 200/22 e 185/2021 (Obras de Ampliação)",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.33,
+ "key": "d5a9ae721949f02b0befa169738d2df11402785736dff273bba7a0c69a8bbb59",
+ "name": "classify:021490IPE041220260152300726-58-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "energizou, em 29 de novembro de 2026, conforme Termo de Liberação emitido em 03 de dezembro de 2026, a última etapa do Reforço das Instalações (“RBNI”) referente à substituição dos quatro Bancos de Capacitores Série (“BCS\") de 500 kV",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

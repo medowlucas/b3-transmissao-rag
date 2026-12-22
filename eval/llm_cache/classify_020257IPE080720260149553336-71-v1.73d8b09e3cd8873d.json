@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.08,
+ "key": "73d8b09e3cd8873dac795f2f1c9d845f4fbcb519b00b4169bc8165cc44930f90",
+ "name": "classify:020257IPE080720260149553336-71-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo da Companhia por meio da 22ª (vigésima segunda) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em série única (“Debêntures”), no valor total de R$ 1.700.000.000,00 (um bilhão e setecentos milhões de reais), para distribuição pública, sob o rito de registro automático",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

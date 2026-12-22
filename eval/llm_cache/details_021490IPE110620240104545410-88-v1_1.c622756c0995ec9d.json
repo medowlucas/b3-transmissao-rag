@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 58.47,
+ "key": "c622756c0995ec9db7d5cdc5186c450dbe675e8f4e877ea041d96848e331f342",
+ "name": "details:021490IPE110620240104545410-88-v1:1",
+ "response": {
+  "annual_revenue_brl": 1300000.0,
+  "auction": "Maravilla",
+  "capex_brl": 81000000.0,
+  "discount_pct": null,
+  "lot": "Maravilla",
+  "type": "auction_won"
+ }
+}

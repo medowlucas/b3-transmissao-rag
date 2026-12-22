@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.38,
+ "key": "ab427f517d0e35660fd44002db6e2e1ed3971a558a6ee0851d9515bed0ad321d",
+ "name": "classify:020257IPE270720220104476910-89-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Com isso, a concessão Paraguaçu entrou em operação comercial, passando a adicionar o valor de R$ 71,4 milhões de RAP para a Companhia de acordo com o ciclo RAP 2022-2023.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

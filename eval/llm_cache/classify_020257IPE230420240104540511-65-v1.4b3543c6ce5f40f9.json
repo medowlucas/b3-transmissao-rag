@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 21.83,
+ "key": "4b3543c6ce5f40f940f92926bdb4823e0944c4cf62c8e53d291f7721b63fe670",
+ "name": "classify:020257IPE230420240104540511-65-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo da Companhia através da 15ª (décima quinta) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em 2 (duas) séries (“Debêntures”), no valor total de R$1.300.000.000,00 (um bilhão e trezentos milhões de reais), para distribuição pública",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

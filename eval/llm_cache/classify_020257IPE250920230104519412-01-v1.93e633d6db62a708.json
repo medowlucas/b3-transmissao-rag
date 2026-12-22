@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.17,
+ "key": "93e633d6db62a70892c328e74c27ed6b88481ed521424ec01fc5bd7102649fd7",
+ "name": "classify:020257IPE250920230104519412-01-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O IBAMA concedeu a Licença Prévia (LP) para o trecho da LT 500kV Ponta Grossa – Assis (C1/C2)... referentes às instalações da concessão Ananaí Transmissora de Energia Elétrica S.A. (\"Ananaí\").",
+    "type": "license"
+   }
+  ]
+ }
+}

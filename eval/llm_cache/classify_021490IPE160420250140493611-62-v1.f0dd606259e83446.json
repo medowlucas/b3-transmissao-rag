@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 18.73,
+ "key": "f0dd606259e83446e5a59ff9477897358043c0f2f392fffe920901e85dd8c45b",
+ "name": "classify:021490IPE160420250140493611-62-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi aprovado, dentre outras matérias, o aumento do capital social no valor de R$349.531.256,11 [...] com a emissão de 38.033.869 novas ações, todas escriturais e sem valor nominal",
+    "type": "share_offering"
+   },
+   {
+    "page": 1,
+    "quote": "a bonificação será efetuada sempre em números inteiros [...] sendo que as novas ações ou Units, conforme o caso, serão incluídas na posição dos acionistas em 23 de abril de 2025",
+    "type": "share_offering"
+   },
+   {
+    "page": 2,
+    "quote": "O aumento de capital tem por objetivo (i) atender a obrigação legal imposta pelo artigo 199 da Lei das Sociedades por Ações [...] e (ii) aumentar a liquidez das ações em decorrência do ajuste do valor de sua cotação no mercado",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

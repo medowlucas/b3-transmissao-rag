@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.65,
+ "key": "290e63f387f5af084c9d12d3296ed78389d07619e26a5f5808836b7855b0ccf0",
+ "name": "classify:020257IPE090420200104393012-26-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Fundação Estadual de Proteção Ambiental - FEPAM concedeu a Licença de Instalação (“LI”) para as linhas de transmissão LT Livramento 3 – Alegrete 2 (C1), LT Livramento 3 – Maçambará 3 (C1), LT Livramento 3 – Cerro Chato (C1), e seccionamentos LT Maçambará – Santo Ângelo (C1/C2)...",
+    "type": "license"
+   }
+  ]
+ }
+}

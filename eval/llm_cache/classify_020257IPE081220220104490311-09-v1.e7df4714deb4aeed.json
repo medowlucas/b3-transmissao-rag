@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.81,
+ "key": "e7df4714deb4aeed7e775e0fb256de5e1b13e367655af82516e570648943c501",
+ "name": "classify:020257IPE081220220104490311-09-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "ONS emitiu ontem o Termo de Liberação para as instalações LT Livramento - Maçambará 3, SE Maçambará 3 e Seccionamento Maçambará - Santo Ângelo em Maçambará 3 C1",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

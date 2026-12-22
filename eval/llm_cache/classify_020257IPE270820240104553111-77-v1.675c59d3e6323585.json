@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.57,
+ "key": "675c59d3e6323585b7f892e6942b880f62f1602976d285c0c01613ee84831997",
+ "name": "classify:020257IPE270820240104553111-77-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O Conselho de Administração, em reunião realizada nesta data, elegeu o Sr. Rinaldo Pecchio Jr. como Diretor Presidente da TAESA, com posse a partir de 28 de agosto de 2024.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

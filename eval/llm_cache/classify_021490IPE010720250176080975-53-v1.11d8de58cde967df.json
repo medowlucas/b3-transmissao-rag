@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.34,
+ "key": "11d8de58cde967df1b80e726681facdb3a46988f62a7fb7fd3c14ef5fc58a65c",
+ "name": "classify:021490IPE010720250176080975-53-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O referido Despacho aprova o acordo com a TRANSNORTE ENERGIA S.A. (“TNE”), para dar fim à controvérsia e ao Procedimento Arbitral CCI nº 27016/RLS...",
+    "type": "other"
+   }
+  ]
+ }
+}

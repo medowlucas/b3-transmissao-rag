@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.45,
+ "key": "e0ede31d729ed8f41614ead7c01ff828549176411e8a086df850745ccd5d3de7",
+ "name": "classify:020257IPE100120250104566705-61-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O Operador Nacional do Sistema Elétrico (“ONS”) emitiu o Termo de Liberação referente à energização da LT 230 kV Abdon Batista – Barra Grande (C3), referente à instalação da concessão Pitiguari Transmissora de Energia Elétrica S.A. (“Pitiguari”).",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

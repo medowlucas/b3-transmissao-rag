@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 23.92,
+ "key": "1799d8ba4a9c0a085701983d314c9e749bdd1faaf750ddf70f87761989d3572e",
+ "name": "classify:020257IPE150120190104348012-93-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a homologação do objeto do Leilão Eletrobras nº 01/2018, referente ao lote L (Brasnorte), da participação societária detida pela Eletrobras de 49,71% na Brasnorte Transmissora de Energia S.A. para a acionista externa e proponente vencedora Taesa",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "a homologação do objeto do Leilão Eletrobras nº 01/2018, referente ao lote N (ETAU), da participação societária detida pela Eletrobras de 27,4162% na Empresa de Transmissão do Alto Uruguai S.A. - ETAU, para as acionistas externas Taesa e DME Energética S.A. - DMEE",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "a homologação do objeto do Leilão Eletrobras nº 01/2018, referente ao lote P (Centroeste), da participação societária detida pela Eletrobras de 49,00% na Centroeste para a acionista externa Companhia Energética de Minas Gerais - CEMIG",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

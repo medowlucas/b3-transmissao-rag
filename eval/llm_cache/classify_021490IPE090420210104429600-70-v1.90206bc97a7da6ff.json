@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.32,
+ "key": "90206bc97a7da6ff1ee923d4820a16c18be8cb6721c65c323395516e3ff81dfa",
+ "name": "classify:021490IPE090420210104429600-70-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "realização de oferta pública de distribuição secundária com esforços restritos de certificados de depósitos de ações, representativos cada um de 1 (uma) ação ordinária e 2 (duas) ações preferenciais, nominativas, escriturais, sem valor nominal, livres e desembaraçadas de quaisquer ônus ou gravames, de emissão da Companhia e de titularidade do FUNDO DE INVESTIMENTO DO FUNDO DE GARANTIA DO TEMPO DE SERVIÇO - FI-FGTS",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

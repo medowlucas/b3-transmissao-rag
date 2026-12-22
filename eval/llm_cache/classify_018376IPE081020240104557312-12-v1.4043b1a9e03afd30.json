@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 49.92,
+ "key": "4043b1a9e03afd3081a2c1ed3d5f6511afe556201bc8c41f8799a40c8f778d1f",
+ "name": "classify:018376IPE081020240104557312-12-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (B3: TRPL3, TRPL4) (“ISA CTEEP”, “Companhia”) vem a público informar que seu Conselho de Administração elegeu hoje, com efeitos a partir de 09 de outubro de 2024, o Sr. Bruno Giacomini Isolani como Diretor Executivo de Operações",
+    "type": "management_change"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.76,
+ "key": "d7326796e8ac28ba81e636efbec898f9d28fc428bf6d1b2679c5be2cbe6b44cf",
+ "name": "classify:021490IPE101220210104454011-75-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ALUPAR INVESTIMENTO S.A. informa que, nesta data, exerceu a opção de compra de 30% das ações subscritas e integralizadas pelo Perfin Apollo Energia Fundo de Investimento em Participações em Infraestrutura, da controlada Transmissora Caminho do Café S.A. (“TCC”), desta forma, a Alupar aumenta sua participação dos atuais 51,00% para 65,70%.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

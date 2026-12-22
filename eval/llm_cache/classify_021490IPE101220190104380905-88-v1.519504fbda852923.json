@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.12,
+ "key": "519504fbda8529238e663a1273c83e3d49481927162aa5f489f73a0da7e53583",
+ "name": "classify:021490IPE101220190104380905-88-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concluiu a captação de R$ 648.500.000,00, através de sua 7ª (sétima) emissão de debêntures simples, não conversíveis em ações, em série única, da espécie quirografária",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

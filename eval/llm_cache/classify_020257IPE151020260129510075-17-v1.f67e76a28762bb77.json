@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.04,
+ "key": "f67e76a28762bb774defbadd502620c07c200484909d4d36014017f4042fe1a6",
+ "name": "classify:020257IPE151020260129510075-17-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O Sr. Jell Lima de Andrade deixou de exercer o cargo de Diretor de Implantação da Companhia.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

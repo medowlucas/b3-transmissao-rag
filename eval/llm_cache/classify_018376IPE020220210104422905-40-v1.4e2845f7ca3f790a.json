@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.9,
+ "key": "4e2845f7ca3f790a7f2d38cdb42a3653c9106660a8bdcbbdf6951b50785781ff",
+ "name": "classify:018376IPE020220210104422905-40-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar que a IE Aguapeí (“Aguapeí”), subsidiária 100% da ISA CTEEP, energizou a subestação Alta Paulista (800 MVA de potência) e 105km de linhas de transmissão",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "R$ 126 milhões provenientes da 7ªemissão (IPCA+4,7%a.a.), R$ 1,6 milhão da 8ª emissão (IPCA+3,5%a.a.) e R$ 99,6 milhões da 9ª emissão (IPCA + 5,30% a.a.)",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

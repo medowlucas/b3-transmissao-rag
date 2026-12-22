@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 31.27,
+ "key": "fadf83d3b4d2dfb739aded65aa5612702fab8819c29714e72567c471d0613200",
+ "name": "classify:018376IPE041220200104416911-04-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“Companhia”; “ISA CTEEP”) vem a público informar que a IE Tibagi, subsidiária 100% da ISA CTEEP, empreendimento licitado no lote 05 do leilão de transmissão realizado em abril de 2017, iniciou operação com antecipação de 8 meses.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "financiado por meio de debêntures emitidas na ISA CTEEP: contou, até o momento, com R$ 21 milhões provenientes da 7ª emissão (IPCA+4,7% a.a.) e R$ 82 milhões da 8ª emissão (IPCA+3,5% a.a.).",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

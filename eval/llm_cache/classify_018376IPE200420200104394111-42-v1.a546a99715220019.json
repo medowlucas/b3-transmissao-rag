@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.2,
+ "key": "a546a9971522001979c18b5b31c39d905d177edcea50b1dbd95c0dab49cffbca",
+ "name": "classify:018376IPE200420200104394111-42-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Agência Nacional de Energia Elétrica (\"ANEEL\") ajustou a Taxa Regulatória de Remuneração do Capital (\"WACC\") para o setor de transmissão de energia para 7,71% em 2018, 7,40% em 2019 e 6,96% em 2020.",
+    "type": "other"
+   }
+  ]
+ }
+}

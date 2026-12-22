@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.1,
+ "key": "8ac862302882de5d92b044012d6d46ce6c4bd9bcfdfcb860df3ea13e7988b7fb",
+ "name": "classify:020257IPE290420200104395011-05-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O diretor estatutário Sr. José Aloise Ragone Filho... renúncia pelo diretor estatutário... O Sr. Marco Faria cumulará interinamente as funções do antigo diretor.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 16.16,
+ "key": "65ecff6fbcbae83c79bcb80708a9ef710874d720a0e70a6ecd2a7a6da41d74f4",
+ "name": "classify:020257IPE060220240104532812-73-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A SEMA concedeu a Licença Prévia (\"LP\") para o seccionamento da LT Açailândia – Miranda II...",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "A SEMA concedeu também a Licença de Instalação (\"LI\") para a subestação SE Santa Luzia III deste mesmo empreendimento...",
+    "type": "license"
+   }
+  ]
+ }
+}

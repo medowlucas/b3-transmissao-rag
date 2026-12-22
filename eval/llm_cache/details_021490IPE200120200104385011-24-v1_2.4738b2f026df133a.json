@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 12.77,
+ "key": "4738b2f026df133a65e35270feb1d8932a21beb10523dab37fc3d7e5d9728054",
+ "name": "details:021490IPE200120200104385011-24-v1:2",
+ "response": {
+  "event_date": "2019-12-22",
+  "summary": "SE 500/230 kV Poções III | Potência 600 MVA: 22/12/2019",
+  "type": "operation_start"
+ }
+}

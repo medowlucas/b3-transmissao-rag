@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.93,
+ "key": "641f22f14b0f8673300df3774ff79d2b1a427c74cd2e98303ccbec2e1265ede0",
+ "name": "classify:020257IPE210220240104534305-70-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O Sr. André Augusto Telles Moreira apresentou hoje, 21 de fevereiro de 2024, a sua carta de renúncia ao cargo de Diretor-Presidente, que foi aceita pelo Conselho de Administração da Companhia.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

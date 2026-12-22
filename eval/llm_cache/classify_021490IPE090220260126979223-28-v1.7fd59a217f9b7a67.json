@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.47,
+ "key": "7fd59a217f9b7a67ba4a93ac3c3badd93d93e5489db81d0413f4efc308a892e9",
+ "name": "classify:021490IPE090220260126979223-28-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída, em 06 de fevereiro de 2026, a captação de recursos de longo prazo de sua controlada TECP – Transmissora de Energia Central Paulistana S.A., por meio da 3ª Emissão de Debêntures Simples, não Conversíveis em Ações, em Série Única, da Espécie com Garantia Real e com Garantia Adicional Fidejussória.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

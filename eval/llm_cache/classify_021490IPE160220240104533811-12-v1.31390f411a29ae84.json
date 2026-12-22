@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.59,
+ "key": "31390f411a29ae84bb021fbdd07b6e55763e148f4a621a52dd49e145dd8648bd",
+ "name": "classify:021490IPE160220240104533811-12-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve, nesta data, autorização para início da operação comercial, conforme despacho Aneel nº 438/24 publicado no Diário Oficial nesta data.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

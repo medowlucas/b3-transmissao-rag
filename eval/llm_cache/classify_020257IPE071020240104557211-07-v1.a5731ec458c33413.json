@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 19.14,
+ "key": "a5731ec458c334134effb6725bca9c740c2f018f1b73acc11af22b988b3d8f60",
+ "name": "classify:020257IPE071020240104557211-07-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concedida a Licença de Instalação (“LI”) pela Secretaria de Estado do Meio Ambiente e Recursos Naturais (“SEMA”) para o seccionamento da LT 500 kV Açailândia – Miranda II C1 na SE Santa Luzia III, de aproximadamente 3 km",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "Tangará é um empreendimento referente ao lote 3 do leilão de transmissão nº 02/2022, realizado em dezembro de 2022",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

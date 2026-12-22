@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.14,
+ "key": "9d11e599f60a414f43a2201e9b19756b11dc7778a107b0e2f7a2c9f3ea1f27a0",
+ "name": "classify:018376IPE200820200104406306-04-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar que seu Conselho de Administração elegeu, com efeitos à partir de 01/10/2020, a Sra. Gabriela Desiré Olímpio Pereira como nova Diretora Técnica da Companhia, em substituição ao Sr. Carlos Ribeiro, que permanecerá no cargo até 30 de setembro de 2020.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

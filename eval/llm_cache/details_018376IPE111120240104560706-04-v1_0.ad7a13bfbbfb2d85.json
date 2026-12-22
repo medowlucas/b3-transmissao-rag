@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 40.2,
+ "key": "ad7a13bfbbfb2d85dce497f98ce7a8f1f96c6b447717452ff0d5e4223aa8a338",
+ "name": "details:018376IPE111120240104560706-04-v1:0",
+ "response": {
+  "event_date": "2024-11-08",
+  "summary": "Início da operação comercial do projeto Minuano, com antecipação de cinco meses em relação ao prazo estabelecido pela Agência Nacional de Energia Elétrica (ANEEL). A Companhia energiza parcialmente e passa a ser remunerada pelo lote 01 do leilão de transmissão 02/2019 após obter o Termo de Liberação Provisório (TLP) do Operador Nacional do Sistema Elétrico (ONS). O projeto contribui para o escoamento de energia na região Sul do País e foi financiado por debêntures verdes de infraestrutura emitidas pela Companhia. O investimento realizado até o momento foi de aproximadamente R$ 626000000, com a RAP vencedora de R$ 50200000 (ciclo tarifário 2024/2025) e margem EBITDA estimada de cerca de 90% com regime de tributação por lucro presumido e consolidação integral na ISA CTEEP. O projeto inclui a construção da subestação Caxias Norte (2,7 mil MVA) e implantação de 115 km de linhas de transmissão. A Companhia reforça o compromisso com projetos que contribuem para a expansão e segurança do sistema de transmissão de energia elétrica do Brasil. O TLP permite o recebimento de 61% da RAP vencedora (R$ 50200000).",
+  "type": "operation_start"
+ }
+}

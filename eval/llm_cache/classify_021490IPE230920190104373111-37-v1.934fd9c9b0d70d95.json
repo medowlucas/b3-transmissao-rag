@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 15.26,
+ "key": "934fd9c9b0d70d955413d9b036bdfe0ae196bc7dffc8396d8555330b6c463fda",
+ "name": "classify:021490IPE230920190104373111-37-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve, em 23/09/2019, autorização para início de operação comercial.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "emissão de debêntures no montante de R$ 116,0 milhões, nos termos da ICVM 476",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "implementar o lote T da 1ª Etapa do Leilão de Transmissão nº 013/2015, realizado em abril de 2016",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

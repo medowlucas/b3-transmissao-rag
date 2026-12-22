@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 45.2,
+ "key": "cbdbe913439dcf92caf8e504c271660749a2769b41a91a198ece535d3d01688a",
+ "name": "classify:018376IPE281120230104525810-91-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Entrada em operação integral da IE Itaúnas",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "O projeto foi integralmente financiado por meio de debêntures verdes de infraestrutura emitidas pela acionista controladora (ISA CTEEP)",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

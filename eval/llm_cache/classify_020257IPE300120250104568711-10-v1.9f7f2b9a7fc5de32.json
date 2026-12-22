@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.43,
+ "key": "9f7f2b9a7fc5de32762764eb72142c3fd78496218894583ce6ba66525ca1d17f",
+ "name": "classify:020257IPE300120250104568711-10-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Transmissora Aliança de Energia Elétrica S.A. ... elegeu a Sra. Catia Pereira como Diretora Financeira e de Relações com Investidores da TAESA, que tomará posse do cargo no dia 10 de fevereiro de 2025.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

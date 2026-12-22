@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 17.63,
+ "key": "a7455d2f98d71e86eabbad652ac07a668b4aaa517e4a6166ee2cde199d0dfbdd",
+ "name": "details:018376IPE020220210104422905-40-v1:0",
+ "response": {
+  "event_date": "2021-02-02",
+  "summary": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista informa que a IE Aguapeí, subsidiária 100% da ISA CTEEP, energizou a subestação Alta Paulista (800 MVA de potência) e 105km de linhas de transmissão, representando 59% da Receita Anual Permitida (RAP) da IE Aguapeí, com 6 meses de antecedência do prazo ANEEL.",
+  "type": "operation_start"
+ }
+}

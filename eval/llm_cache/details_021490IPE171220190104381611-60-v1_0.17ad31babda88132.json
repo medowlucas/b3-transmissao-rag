@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 25.98,
+ "key": "17ad31babda8813249a8ddf457377118c28cadffe6e93c27bcdcdd578c13f065",
+ "name": "details:021490IPE171220190104381611-60-v1:0",
+ "response": {
+  "event_date": null,
+  "summary": "os Fundos de Investimentos geridos pela Brasil Capital atingiram participação relevante de 10,10% das ações preferenciais existentes (“ALUP4”) de emissão da Companhia, equivalentes a 28.486.598 ações desta espécie.\n\nRef.: Aquisição de Ações Preferenciais da Alupar Investimentos S/A.\n        A BV Gestão de Recursos Ltda. (“Brasil Capital”), inscrita no CNPJ/MF sob o nº 08.752.088/0001-\n00, vem comunicar ao mercado em geral que os fundos de investimentos geridos pela Brasil Capital\natingiram participação relevante de 10,10% das ações preferenciais emitidas pela Alupar Investimentos\nS/A., equivalentes a 28.486.598 ações desta espécie. Ressalta-se que a aquisição da participação\nmencionada se trata de investimento minoritário e não tem por objetivo alterar a administração,\ncomposição do controla ou funcionamento da Companhia.\n---\nEvento a extrair: tipo other. Trecho: \"os Fundos de Investimentos geridos pela Brasil Capital atingiram participação relevante de 10,10% das ações preferenciais existentes (“ALUP4”) de emissão da Companhia, equivalentes a 28.486.598 ações desta espécie.\"",
+  "type": "other"
+ }
+}

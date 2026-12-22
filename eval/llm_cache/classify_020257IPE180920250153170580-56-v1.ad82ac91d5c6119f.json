@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.89,
+ "key": "ad82ac91d5c6119fa4e435e4a62c1334be923bc44505ca35f29a14337df4b533",
+ "name": "classify:020257IPE180920250153170580-56-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Com esta energização, a TSN passa a receber uma Receita Anual Permitida (“RAP”) adicional de aproximadamente R$ 10,2 milhões, com efeito retroativo a partir de 7 de setembro de 2025 (referente ao ciclo 2025-2026).",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

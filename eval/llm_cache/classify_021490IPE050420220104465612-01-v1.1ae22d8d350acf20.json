@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 21.83,
+ "key": "1ae22d8d350acf2014fad429f0e1b55894ec2241f87013adc89ac6445deb9cef",
+ "name": "classify:021490IPE050420220104465612-01-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "os fundos de investimentos geridos pela Brasil Capital Gestão de Recursos Ltda passaram a deter participação de 4,94% das units de emissão da Companhia, equivalente a 14.469.210 units, que são representadas, cada uma delas, por uma ação ordinária (ALUP3) e duas ações preferenciais (ALUP4).",
+    "type": "other"
+   },
+   {
+    "page": 2,
+    "quote": "A BC Gestão de Recursos Ltda. (“Brasil Capital”), inscrita no CNPJ/MF sob o nº 08.752.088/0001-00, vem comunicar ao mercado em geral que fundos de investimento geridos pela Brasil Capital reduziram sua participação relevante para um total de 4,94% das Units emitidas pela Alupar Investimento S/A., equivalentes a 14.469.210 Units desta espécie.",
+    "type": "other"
+   }
+  ]
+ }
+}

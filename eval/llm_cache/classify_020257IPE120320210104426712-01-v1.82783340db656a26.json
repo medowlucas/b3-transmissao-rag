@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.59,
+ "key": "82783340db656a268e3a2d1f7def5dc029ed126b1a43d0bd0e791b3892b29241",
+ "name": "classify:020257IPE120320210104426712-01-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Transmissora Aliança de Energia Elétrica S.A. (B3: TAEE11) (“Taesa” ou “Companhia”), comunica a eleição do Sr. Luis Alessandro Alves como Diretor de Implantação, deliberada em reunião do Conselho de Administração da Companhia.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

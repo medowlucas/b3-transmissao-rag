@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 13.83,
+ "key": "aaff2db937be87b47b147809c192da80a83e8b68a83205c94a8e716d332ad496",
+ "name": "classify:021490IPE030420230104501912-62-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "celebrou com a Centrais Elétricas Brasileiras S.A. – Eletrobras, Acordo de Acionistas da Transnorte Energia S.A., com o objetivo de regular suas relações como acionistas da Companhia...",
+    "type": "reorganization"
+   },
+   {
+    "page": 1,
+    "quote": "O acordo prevê a redução progressiva da participação da Alupar na SPE nos próximos anos... com uma opção de venda de sua participação no empreendimento.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

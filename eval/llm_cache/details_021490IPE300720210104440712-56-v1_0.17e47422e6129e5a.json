@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 17.33,
+ "key": "17e47422e6129e5aa36081fe4c1ea09d0715ac26fc866596a5cb63307a7ee41f",
+ "name": "details:021490IPE300720210104440712-56-v1:0",
+ "response": {
+  "event_date": "2021-07-31",
+  "summary": "obteve autorização para iniciar, a partir de 31 de julho de 2021, a operação comercial da unidade geradora 3 (“UG3”) da UHE La Virgen com capacidade de 31,28 MW (totalizando 93,76 MW com UG1 e UG2). A UG3 estava em testes desde 01 de junho de 2021 e operou de forma assistida a partir de 03 de junho ",
+  "type": "operation_start"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.1,
+ "key": "87ffb8f9919b09c9586be63f2caa1dd86e3366d31fb65958e884700789019ced",
+ "name": "classify:020257IPE290420190104358410-62-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concluiu, nesta data, a aquisição de 23,0355% das ações da Empresa de Transmissão do Alto Uruguai S.A. – ETAU (\"Aquisição\")",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

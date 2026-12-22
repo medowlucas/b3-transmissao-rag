@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.16,
+ "key": "4d28144b438f44595f1ab1a176c4d9a5029ba181204119a4353ac19c2563d504",
+ "name": "classify:020257IPE270520190104361211-04-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo da Companhia através da Emissão de Debêntures Simples, Não Conversíveis em Ações, em Duas Séries, no valor total de R$ 1.060.000.000,00",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 16.41,
+ "key": "06e55ed483e649f3bf1ac7a06c14e63d24c9a6bdb80a224ad98844f319c52e89",
+ "name": "details:021490IPE131120190104378211-36-v1:1",
+ "response": {
+  "event_date": null,
+  "summary": "celebrou o Contrato de Compra e Venda de Ações com a Apollo 15 Participações S.A. (\"APOLLO 15\") para venda de 35% do capital social total da TME, de forma que iniciará os trâmites necessários para respectiva venda.\n\nA Companhia manterá seus acionistas e o mercado em geral informado sobre os próximos passos desta transação.\n\n                              São Paulo, 13 de novembro de 2019.\n\n                                 _________________________\n\n                                   José Luiz de Godoy Pereira\n                             Diretor de Relações com Investidores\n\n---\n\nEvento a extrair: tipo reorganization. Trecho: \"celebrou o Contrato de Compra e Venda de Ações com a Apollo 15 Participações S.A. (\"APOLLO 15\") para venda de 35% do capital social total da TME...\"",
+  "type": "reorganization"
+ }
+}

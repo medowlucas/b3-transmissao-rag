@@ -1,0 +1,20 @@
+{
+ "elapsed_s": 15.84,
+ "key": "224ccfbb83335d1e8aaf462aa90a8c7e765153ce3dc26e61822eec0238ba33d2",
+ "name": "details:018376IPE040520200104395506-04-v1:0",
+ "response": {
+  "bookbuilding_date": null,
+  "issue_number": null,
+  "series": [
+   {
+    "amount_brl": 650000000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "CDI",
+    "maturity": "2022-04-20",
+    "spread_pct": 2.4499
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

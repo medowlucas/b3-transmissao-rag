@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.76,
+ "key": "5995bee7326628facd045cd236b9ab0e6117c35b1d352f89678402e1e8cb05c0",
+ "name": "classify:021490IPE251120190104379411-50-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ALUPAR INVESTIMENTO S.A. (“Companhia” ou “Alupar”), ... concluiu a aquisição de 1% da participação acionária da Empresa de Transmissão Baiana S.A. (“ETB”), adquirindo o controle, com 51% de participação neste ativo, o qual passa a ser consolidado 100% pela Alupar.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

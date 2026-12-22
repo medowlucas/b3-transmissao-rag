@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.77,
+ "key": "b675320efa1b1b53ac6d89bb49cbc177def525b4382cc4c0af858de70aea38cf",
+ "name": "classify:021490IPE290920260195280613-62-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Alupar Perú S.A.C. recebeu, nesta data, a Licença Ambiental referente ao Projeto Puno Sur...",
+    "type": "license"
+   }
+  ]
+ }
+}

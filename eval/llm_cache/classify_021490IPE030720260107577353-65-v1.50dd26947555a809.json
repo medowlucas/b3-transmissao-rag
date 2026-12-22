@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.74,
+ "key": "50dd26947555a8097ea5f4b5113b110ac364b7920a07426f9febf35a9fddb4f0",
+ "name": "classify:021490IPE030720260107577353-65-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi declarada vencedora do Lote 7 do Leilão de Transmissão nº 01/2026 – 2ª Etapa, promovido pela Agência Nacional de Energia Elétrica (“ANEEL”), em sessão pública realizada, nesta data, na B3 S.A. – Brasil, Bolsa, Balcão.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

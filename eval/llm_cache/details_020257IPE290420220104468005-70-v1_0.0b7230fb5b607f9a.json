@@ -1,0 +1,36 @@
+{
+ "elapsed_s": 25.0,
+ "key": "0b7230fb5b607f9aacae66bf6d5b2011747aebaf1cef0c0ef47bb8d6254939ae",
+ "name": "details:020257IPE290420220104468005-70-v1:0",
+ "response": {
+  "bookbuilding_date": "2022-04-28",
+  "issue_number": 12,
+  "series": [
+   {
+    "amount_brl": 630783000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "IPCA",
+    "maturity": null,
+    "spread_pct": 5.6
+   },
+   {
+    "amount_brl": 300410000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "IPCA",
+    "maturity": null,
+    "spread_pct": 5.75
+   },
+   {
+    "amount_brl": 318807000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "IPCA",
+    "maturity": null,
+    "spread_pct": 5.85
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

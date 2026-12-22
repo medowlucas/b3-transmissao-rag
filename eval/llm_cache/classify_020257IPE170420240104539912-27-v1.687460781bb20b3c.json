@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 21.47,
+ "key": "687460781bb20b3c15d7f7b450c8a743ac050afcd22b313adc3d07392b8828f1",
+ "name": "classify:020257IPE170420240104539912-27-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Oferta de Distribuição Pública, Sob o Rito de Registro Automático de Distribuição, de Debêntures Simples, Não Conversíveis em Ações, da Espécie Quirografária, da 15ª (Décima Quinta) Emissão, em 2 (Duas) Sérias, da Transmissora Aliança de Energia Elétrica S.A.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

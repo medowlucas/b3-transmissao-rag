@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.95,
+ "key": "282a62fb482b293d80ef599e12383464ef8d44827be94699aace59d3b659856f",
+ "name": "classify:021490IPE100720260129554919-34-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve, nesta data, a Licença de Instalação (LI) nº 1566/2026, referente à Linha de Transmissão de 500 kV Silvânia – Nova Ponte 3 – Ribeirão Preto, Circuitos 1 e 2 (C1 e C2), em circuito duplo (CD), e Subestações Associadas, expedida pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (“Ibama”).",
+    "type": "license"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.81,
+ "key": "68b4f97b32f77a2784998b3c538f1dae7d472d28982df396c6961496dea7c91d",
+ "name": "classify:020257IPE180120190104348310-75-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "IBAMA emitiu, no dia 16 de janeiro de 2019, a Licença Prévia (“LP”) para a Empresa Sudeste de Transmissão de Energia S.A. (“ESTE”)",
+    "type": "license"
+   }
+  ]
+ }
+}

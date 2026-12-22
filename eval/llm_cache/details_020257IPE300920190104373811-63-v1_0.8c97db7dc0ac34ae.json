@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 16.07,
+ "key": "8c97db7dc0ac34aee80746810d1b4309392ac3307dbba21353baa971336ee156",
+ "name": "details:020257IPE300920190104373811-63-v1:0",
+ "response": {
+  "event_date": "2019-09-29",
+  "summary": "em 29 de setembro de 2019, o trecho LT Miracema – Lajeado (circuito 2), tensão de 500kV e 30 km de extensão, do empreendimento Miracema [...] foi energizado.",
+  "type": "operation_start"
+ }
+}

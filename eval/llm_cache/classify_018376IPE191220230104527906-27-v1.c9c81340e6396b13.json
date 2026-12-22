@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.84,
+ "key": "c9c81340e6396b137413c9358ee7552a0847cbd18794fab5af0143361169ecdc",
+ "name": "classify:018376IPE191220230104527906-27-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Eletrobras, em relação à notícia divulgada na mídia, informa que não há negociação em curso com investidores e debenturistas sobre waivers no âmbito de potencial oferta da CTEEP, e tampouco, aprovação por sua Diretoria ou Conselho de Administração em realizar a mesma.",
+    "type": "other"
+   }
+  ]
+ }
+}

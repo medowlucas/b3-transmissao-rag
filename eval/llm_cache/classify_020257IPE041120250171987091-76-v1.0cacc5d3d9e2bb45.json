@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.75,
+ "key": "0cacc5d3d9e2bb4545100e84a0d8ca20ebd558635c7b1af4f61cf438e96cea00",
+ "name": "classify:020257IPE041120250171987091-76-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi encerrada, nesta data, a aquisição facultativa de 298.545 (duzentas e noventa e oito mil quinhentas e quarenta e cinco) Debêntures da primeira série da 10ª (décima) emissão",
+    "type": "buyback"
+   }
+  ]
+ }
+}

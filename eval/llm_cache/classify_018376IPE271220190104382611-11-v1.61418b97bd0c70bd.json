@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.01,
+ "key": "61418b97bd0c70bde05fd442760ea0bac79141878fde1ff7e9ec8c3adc5a42c2",
+ "name": "classify:018376IPE271220190104382611-11-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Conclusão da 1ª Emissão de Debêntures Simples da IE Ivaí... volume da Emissão é de R$ 1.650.000.000,00... remuneração de IPCA + 4,9982% ao ano.",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "O empreendimento está localizado no estado do Paraná... lote 1 do leilão de transmissão nº 005/2016, realizado em abril de 2017...",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

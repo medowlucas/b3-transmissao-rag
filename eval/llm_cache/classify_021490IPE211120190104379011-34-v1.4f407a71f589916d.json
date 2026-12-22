@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.66,
+ "key": "4f407a71f589916d53cad9b4498a183dc1bf09477eee480e089edbd130380223",
+ "name": "classify:021490IPE211120190104379011-34-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi realizada a transferência de ações, correspondente a 35% do capital social total da Transmissora Matogrossense de Energia S.A. (“TME”) para a Apollo 15 Participações S.A., resultando na conclusão da operação de Compra e Venda de Ações da TME.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

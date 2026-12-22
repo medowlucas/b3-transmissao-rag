@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.49,
+ "key": "a7d6cc70911b8ebe1df5c3abd3d9e4044292752dd34eeea9747ff434cc477f86",
+ "name": "classify:021490IPE291120230104525911-22-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "tomou conhecimento de que os ministros do Tribunal de Contas da União (“TCU”) decidiram, em sessão colegiada ordinária do plenário, realizada nesta data, pela manutenção do lote 6 no leilão ANEEL 02/2022, realizado em 16 de dezembro de 2022, acatando, assim, o pedido de reexame submetido pela Aneel que por sua vez irá proceder com os trâmites de homologação e adjudicação do referido empreendimento, no qual sagrou-se vencedor o consórcio Olympus XIV.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

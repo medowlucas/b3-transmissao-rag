@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 33.26,
+ "key": "04b7a8aec83ebd76388a7213c88434c119c3869a6e5eb53dd1a4c5e4f91c998f",
+ "name": "classify:020257IPE300820190104370710-79-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a Assembleia Geral Extraordinária da Companhia aprovou, nesta data, a aquisição de 11,624% das ações representativas do capital social e votante da Brasnorte Transmissora de Energia S.A. (“Brasnorte”), por meio da celebração do Contrato de Compra e Venda de Participações e Outras Avenças (“Contrato”) com a Bipar Energia, Telecomunicação e Indústria Metalúrgica S.A. (“Bipar\") (a “Aquisição\"), pelo",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

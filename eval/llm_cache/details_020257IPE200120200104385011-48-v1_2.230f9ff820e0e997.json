@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 33.2,
+ "key": "230f9ff820e0e9976632d3d04671564c404f87e57024061bce3b58b9250d938b",
+ "name": "details:020257IPE200120200104385011-48-v1:2",
+ "response": {
+  "annual_revenue_brl": 69200000.0,
+  "auction": "leilão de transmissão nº 013/2015",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "M",
+  "type": "auction_won"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 8.08,
+ "key": "b8b2cf440ac38d7dcefff54cb29a551256a0cd86a110e0e5ff5bee9aa5c922c4",
+ "name": "classify:021490IPE250420230104504111-39-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a Alupar aumenta sua participação dos atuais 51,00% para 65,00%",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

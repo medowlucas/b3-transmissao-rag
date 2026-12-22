@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 23.68,
+ "key": "18b10d1817e7acc95850afa2354e424d290c246abd68d9a4c3bd0eeb910cb5a7",
+ "name": "classify:018376IPE241020240104558910-89-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "DO RESULTADO DO PROCEDIMENTO DE BOOKBUILDING DA OFERTA PÚBLICA DE DISTRIBUIÇÃO, SOB O RITO DE REGISTRO AUTOMÁTICO DE DISTRIBUIÇÃO, DE DEBÊNTURES SIMPLES, NÃO CONVERSÍVEIS EM AÇÕES, DA ESPÉCIE QUIROGRAFÁRIA, EM DUAS SÉRIES, DA 17ª (DÉCIMA SÉTIMA) EMISSÃO DA",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

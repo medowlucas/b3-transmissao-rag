@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 25.7,
+ "key": "8a8c272149ada32cc77afba0ec75edc8774b2a58398cd7a656d11d4bb8ab250a",
+ "name": "details:021490IPE030620240104544605-74-v1:1",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "SE1 Ana Maria 220 kV",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "Aporte de Potência de Curto Circuito de 1.851 MVA através da instalação de 3 conjuntos de Compensadores Síncronos",
+  "type": "auction_won"
+ }
+}

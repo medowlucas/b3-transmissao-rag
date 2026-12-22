@@ -1,0 +1,54 @@
+{
+ "elapsed_s": 33.56,
+ "key": "dafa9b81e4c7b19b3501b7c67ba04c4d6719103eb1379d132b51572141f6615e",
+ "name": "classify:021490IPE200120200104385011-24-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve, em 20 de janeiro de 2020, autorização para início de sua operação comercial, adicionando uma Receita Anual Permitida (“RAP”) de R$ 69,1 milhões para o ciclo 2019_2020.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "LT 500 kV Ibicoara - Poções III | Extensão 165 Km: 22/12/2019",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "SE 500/230 kV Poções III | Potência 600 MVA: 22/12/2019",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "LT 230kV Pocões III – Poções II | Extensão 5 Km: 20/01/2020",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "a transmissora EDTE é responsável pelo desenvolvimento, construção e operação do lote M da 1ª Etapa do Leilão de Transmissão nº 013/2015 realizado em abril de 2016.",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "Licença Prévia                                                                     Jun/18",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "Licença Instalação                                                                 Jan/19",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "RESSALTAMOS QUE NOSSA CONTROLADA ENTE – EMPRESA NORTE DE TRANSMISSÃO DE ENERGIA S.A. ADQUIRIU EM 26 DE MARÇO DE 2018, A PARTICIPAÇÃO DE 50,10% NO CAPITAL SOCIAL DA EMPRESA RESPONSÁVEL PELA IMPLANTAÇÃO DO PROJETO.",
+    "type": "reorganization"
+   },
+   {
+    "page": 1,
+    "quote": "a EDTE contribuirá com a expansão do sistema de transmissão da região sul do estado da Bahia, visando o adequado atendimento elétrico aos consumidores dessa região.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

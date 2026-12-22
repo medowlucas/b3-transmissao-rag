@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.45,
+ "key": "0a397bbb0b618b129eeaa6ba560bc0c8eeec40d0966ab244311d2d36130d3041",
+ "name": "classify:021490IPE300720210104440712-56-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve autorização para iniciar, a partir de 31 de julho de 2021, a operação comercial da unidade geradora 3 (“UG3”) da UHE La Virgen",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

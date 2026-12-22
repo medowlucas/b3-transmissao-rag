@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 12.83,
+ "key": "8db89016a82fcfb0e34a4b528168b30345e36d9d5de80e59db93727dfb2bdd0c",
+ "name": "details:021490IPE220920250137925412-34-v1:0",
+ "response": {
+  "event_date": "2025-09-22",
+  "summary": "A TRANSNORTE ENERGIA S.A. recebeu autorização do Operador Nacional do Sistema Elétrico – ONS para início da operação comercial devido à disponibilização das instalações de transmissão para o Sistema Interligado Nacional – SIN, com receita a partir de 16 de setembro de 2025.",
+  "type": "operation_start"
+ }
+}

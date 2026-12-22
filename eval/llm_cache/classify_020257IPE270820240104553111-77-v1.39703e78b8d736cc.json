@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.2,
+ "key": "39703e78b8d736cc6c632d34fe115b0f3075b650b8e52c615cdcdcfddaf08df5",
+ "name": "classify:020257IPE270820240104553111-77-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Transmissora Aliança de Energia Elétrica S.A. (B3: TAEE11, TAEE4 e TAEE11) (“TAESA” ou “Companhia”) vem a público informar que o Conselho de Administração, em reunião realizada nesta data, elegeu o Sr. Rinaldo Pecchio Jr. como Diretor Presidente da TAESA, com posse a partir de 28 de agosto de 2024 e mandato definido nos termos do Estatuto Social.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

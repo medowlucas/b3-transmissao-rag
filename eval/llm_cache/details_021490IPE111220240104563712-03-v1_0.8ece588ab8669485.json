@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 29.23,
+ "key": "8ece588ab86694859ae071ba04504eefa6dcb5e42c55b6e6901e4d97d8b66266",
+ "name": "details:021490IPE111220240104563712-03-v1:0",
+ "response": {
+  "event_date": "2024-12-11",
+  "summary": "Programa de recompra de certificados de depósitos de ações, representativos cada um de 1 (uma) ação ordinária e 2 (duas) ações preferenciais de emissão da Companhia ('Units') com limite máximo de 3.720.536 Units correspondentes a 1,17% do capital social da empresa, financiado por meio da reserva de lucros da Companhia e executado na B3 S.A. – Brasil, Bolsa, Balcão, por meio da Itaú Corretora de Valores S.A., com prazo máximo de 18 meses a partir de 11/12/2024, sem afetar a capacidade de pagamento da Companhia ou o pagamento de dividendos mínimos obrigatórios.",
+  "type": "buyback"
+ }
+}

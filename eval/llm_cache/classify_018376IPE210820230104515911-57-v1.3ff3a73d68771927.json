@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 15.68,
+ "key": "3ff3a73d68771927714d0018d100a9e5973ca8afc7cb7b6d3822c3cfda86a915",
+ "name": "classify:018376IPE210820230104515911-57-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "início da operação comercial do projeto Triângulo Mineiro, que pertence a IEMG, subsidiária 100% ISA CTEEP, com 20 meses de antecipação em relação ao prazo estabelecido pela Agência Nacional de Energia Elétrica (\"ANEEL\")",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "projeto foi integralmente financiado por meio de debêntures verdes de infraestrutura emitidas na acionista",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

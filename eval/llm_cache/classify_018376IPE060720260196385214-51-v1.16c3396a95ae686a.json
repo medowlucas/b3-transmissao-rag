@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 11.18,
+ "key": "16c3396a95ae686adad62faab66e03a95605734d50dc1389f56541cc3c2dc846",
+ "name": "classify:018376IPE060720260196385214-51-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "POTENCIAL OFERTA PÚBLICA",
+    "type": "share_offering"
+   },
+   {
+    "page": 3,
+    "quote": "Potential Public Offering",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

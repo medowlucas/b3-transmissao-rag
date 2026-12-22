@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 23.42,
+ "key": "3c713ff9673813c24198850e7d3db69aef934443d3a7eaf049881efc6d2ca065",
+ "name": "classify:018376IPE101120220104487505-81-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "vem a público informar o início de parcela relevante da operação comercial da Interligação Elétrica Ivaí S.A (“IE Ivaí”), arrematada no Lote 01 do leilão de transmissão realizado em 2016",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "financiados por meio de debênture de infraestrutura emitida pela própria subsidiária IE Ivaí",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

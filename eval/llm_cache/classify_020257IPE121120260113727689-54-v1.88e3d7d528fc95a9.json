@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.9,
+ "key": "88e3d7d528fc95a943da90f059a6ac4b634eeee979be70d0231763cba91d4504",
+ "name": "classify:020257IPE121120260113727689-54-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "aprovou a proposta de incorporação, pela Companhia, de sua subsidiária integral Ananaí Transmissora de Energia Elétrica S.A., inscrita no Cadastro Nacional de Pessoas Jurídicas sob o nº 42.215.683/0001-44 (“Ananaí” ou “Incorporada” e, a operação, “Incorporação”), bem como autorizou a Diretoria da Companhia a pratcar os atos necessários à efetvação da Incorporação",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 57.28,
+ "key": "7b4a1c260375a9d2f0026bd416beb1f8c1b2a4a72b46fa79c40877cfbe793254",
+ "name": "classify:020257IPE230920210104446212-52-v1",
+ "response": {
+  "events": [
+   {
+    "page": 2,
+    "quote": "A BlackRock... adquiriu ações preferenciais emitidas pela Companhia, sendo que, em 20 de setembro de 2021, suas participações alcançaram, de forma agregada, 22.153.768 ações preferenciais, representando aproximadamente 5,00% do total de ações preferenciais emitidas pela Companhia.",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

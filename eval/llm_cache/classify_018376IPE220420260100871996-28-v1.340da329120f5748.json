@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 56.35,
+ "key": "340da329120f5748633f193b3c57afe6b61a9019f306f2dcd8ce56600bd15d6d",
+ "name": "classify:018376IPE220420260100871996-28-v1",
+ "response": {
+  "events": [
+   {
+    "page": 2,
+    "quote": "alienações de ações preferenciais da Companhia no mercado",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

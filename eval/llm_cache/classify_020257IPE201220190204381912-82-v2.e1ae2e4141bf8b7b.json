@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.32,
+ "key": "e1ae2e4141bf8b7ba12b18ee5b36dd09487627b6fee9a0d7f7cb581c10c38b57",
+ "name": "classify:020257IPE201220190204381912-82-v2",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo de sua subsidiária Janaúba Transmissora de Energia Elétrica S.A. por meio da 2 ª Emissão de Debêntures Simples, Não Conversíveis em Ações, em Série Única, da Espécie com Garantia Real e com Garantia Adicional Fidejussória para Distribuição Pública com Esforços Restritos",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

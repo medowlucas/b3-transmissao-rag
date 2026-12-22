@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.63,
+ "key": "452ad95e4390eb9ec24e23805b415dbc9018eab42a2652b4ac230ebe4460de3e",
+ "name": "classify:021490IPE271120260137555466-42-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "i. Aquisição, pela Companhia, da participação acionária de 49% na STN detida pela AXIA Energia Nordeste; ii. Alienação, pela Companhia, da participação acionária de 35,39% detida na TNE.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

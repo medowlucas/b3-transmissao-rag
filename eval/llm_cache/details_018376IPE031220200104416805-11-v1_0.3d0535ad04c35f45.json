@@ -1,0 +1,28 @@
+{
+ "elapsed_s": 38.08,
+ "key": "3d0535ad04c35f4540b48d9c2f223822a756a13e52b10c5059da0181755cdf39",
+ "name": "details:018376IPE031220200104416805-11-v1:0",
+ "response": {
+  "bookbuilding_date": null,
+  "issue_number": 9,
+  "series": [
+   {
+    "amount_brl": null,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "fixed",
+    "maturity": "2028-11-15",
+    "spread_pct": 2.83
+   },
+   {
+    "amount_brl": null,
+    "fixed_rate_pct": null,
+    "incentivized": true,
+    "indexer": "IPCA",
+    "maturity": "2044-05-15",
+    "spread_pct": 5.3
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

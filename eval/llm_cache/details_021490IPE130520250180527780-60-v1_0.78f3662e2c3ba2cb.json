@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 38.52,
+ "key": "78f3662e2c3ba2cbf66618dd0dd14680ec9317e2c42029aab89acd7e1716aee9",
+ "name": "details:021490IPE130520250180527780-60-v1:0",
+ "response": {
+  "event_date": "2022-12-01",
+  "summary": "O Reforço foi aprovado na Resolução Autorizativa ANEEL nº 13.191/2022, publicada em 01 de dezembro de 2022 no Diário Oficial da União.",
+  "type": "operation_start"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.83,
+ "key": "ce72d9831517fefd8243e03b5d5c8d91dd192aadbc3cbce25017273e2ad842d2",
+ "name": "classify:020257IPE240420190104357910-25-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve a Licença de Instalação (“LI”) expedida pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (“IBAMA\") referente às instalações da Interligação Elétrica Aimorés S.A. (“Aimorés”).",
+    "type": "license"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 16.1,
+ "key": "62764b4a3b1ef2a0ccce8ec04fab725e40ef0d7ccd01174a7c6871ca588e78d2",
+ "name": "classify:021490IPE191220220104491411-22-v1",
+ "response": {
+  "events": [
+   {
+    "page": 3,
+    "quote": "informando a aprovação, pela Assembleia Geral Extraordinária da Companhia, da alteração do percentual do lucro líquido, diminuído ou acrescido nos termos da Lei nº 6.404, de 15 de dezembro de 1976, conforme alterada, a ser distribuído a título de dividendo obrigatório",
+    "type": "dividend_policy"
+   },
+   {
+    "page": 3,
+    "quote": "comunicando que a Companhia sagrou-se vencedora do Lote 06 do Leilão 02/2022 – ANEEL, através do consórcio Olympus XIV",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

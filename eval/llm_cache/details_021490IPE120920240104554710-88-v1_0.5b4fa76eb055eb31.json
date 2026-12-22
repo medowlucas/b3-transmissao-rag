@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 46.19,
+ "key": "5b4fa76eb055eb312ace5db554c3199042b6de867840cecceea92a3861924853",
+ "name": "details:021490IPE120920240104554710-88-v1:0",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "Concurso público correspondente ao segundo processo de reatribuição (Reasignación) de projetos de transmissão realizado no Peru em junho de 2024",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "Projeto Runatullo",
+  "type": "auction_won"
+ }
+}

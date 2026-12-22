@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.77,
+ "key": "431b661c2dee00f9a797d8225e398797a1ce2a864fc0eeaeeb7c8aab0c0f3bc1",
+ "name": "classify:020257IPE140820190104369112-01-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a aquisição, pela Companhia, da integralidade das ações de emissão da Brasnorte Transmissora de Energia S.A. (“Brasnorte”) detidas pela Bipar Energia S.A. (“Bipar”), representativas de 11,62% de seu capital social total.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

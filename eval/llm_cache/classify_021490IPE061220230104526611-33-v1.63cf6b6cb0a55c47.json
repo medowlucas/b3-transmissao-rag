@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.4,
+ "key": "63cf6b6cb0a55c479726f70e8b42d409766c5c951a74e61b3f5b6a2115138079",
+ "name": "classify:021490IPE061220230104526611-33-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "sagrou-se vencedora do leilão UPME 07/21 realizado na Colômbia.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

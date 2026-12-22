@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.3,
+ "key": "74b1ad66996d8bcaa578c2a7e07c8c85c122784f05f6aaeff591b626e0de0a7a",
+ "name": "classify:020257IPE171220220104454713-45-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a Taesa sagrou-se vencedora na disputa pelo lote 1, referente ao Leilão de Transmissão nº 02/2021 promovido nesta data pela Agência Nacional de Energia Elétrica (“ANEEL”)",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

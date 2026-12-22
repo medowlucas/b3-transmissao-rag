@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.57,
+ "key": "bcf88a8ca7e6ccddf5c97f18e34d2e92afa3be4cf0139809ac5f500a6cf764d5",
+ "name": "classify:020257IPE200820190104369710-84-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Transmissora Aliança de Energia Elétrica S.A. (...), nos termos da Instrução da Comissão de Valores Mobiliários nº 358, de 3 de janeiro de 2002, conforme alterada, comunica aos seus acionistas, ao mercado em geral e demais interessados que, nesta data celebrou o Contrato de Compra e Venda de Ações e Outras Avenças (...), tendo por objeto a aquisição de 100% das ações representativas do capital total e votante da Rialma Transmissora de Energia 1 S.A. (\"Aquisição\" e \"Rialma I\", respectivamente).",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

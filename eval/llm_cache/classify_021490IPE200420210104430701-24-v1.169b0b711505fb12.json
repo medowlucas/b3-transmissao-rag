@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.84,
+ "key": "169b0b711505fb120d44b4e7c89d508b2bf71c49b2cf9fcd44b3d6ef91545f74",
+ "name": "classify:021490IPE200420210104430701-24-v1",
+ "response": {
+  "events": [
+   {
+    "page": 2,
+    "quote": "A Oferta Restrita consiste na distribuição secundária, com esforços restritos, de 35.162.754 Units, na República Federativa do Brasil (“Brasil”), em mercado de balcão não organizado",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

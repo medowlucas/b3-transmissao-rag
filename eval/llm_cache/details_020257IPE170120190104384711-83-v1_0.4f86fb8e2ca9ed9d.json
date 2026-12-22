@@ -1,0 +1,20 @@
+{
+ "elapsed_s": 25.84,
+ "key": "4f86fb8e2ca9ed9d3bf3d7dd86a80d10c9f2672f6ebea569740f15840f2e719b",
+ "name": "details:020257IPE170120190104384711-83-v1:0",
+ "response": {
+  "bookbuilding_date": null,
+  "issue_number": null,
+  "series": [
+   {
+    "amount_brl": 300000000.0,
+    "fixed_rate_pct": null,
+    "incentivized": true,
+    "indexer": "IPCA",
+    "maturity": "2044-12-15",
+    "spread_pct": 4.7742
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

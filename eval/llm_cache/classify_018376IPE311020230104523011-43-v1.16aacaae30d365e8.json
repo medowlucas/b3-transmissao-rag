@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 41.49,
+ "key": "16aacaae30d365e81b337afa9056b3850d954efcef580b49be062cea44e03ed2",
+ "name": "classify:018376IPE311020230104523011-43-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "realizar uma oferta pública subsequente de distribuição secundária de ações preferenciais de emissão da Companhia de sua titularidade (“Potencial Oferta”)",
+    "type": "share_offering"
+   },
+   {
+    "page": 3,
+    "quote": "potential secondary follow-on public offering of preferred shares of the Company in Brazil, in accordance with applicable laws and regulations, and with placement efforts outside of Brazil (“Potential Offering”)",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

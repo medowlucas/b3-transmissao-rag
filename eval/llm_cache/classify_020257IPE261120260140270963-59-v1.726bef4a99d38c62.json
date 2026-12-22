@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.31,
+ "key": "726bef4a99d38c62aa253294a8fe8826cd27a8d3734c52c8847d769378de65f7",
+ "name": "classify:020257IPE261120260140270963-59-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O Conselho de Administração, em reunião realizada nesta data, elegeu o Sr. Marco Aurélio Martins da Costa Vasconcelos para o cargo de Presidente do Conselho de Administração da Companhia.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

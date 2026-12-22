@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 17.9,
+ "key": "02cdfa7295638b0bd02f69d798099a290d39bc1fbf8f1a2da8b4428013e010a5",
+ "name": "details:021490IPE160220240104533811-12-v1:0",
+ "response": {
+  "event_date": "2024-02-16",
+  "summary": "obteve, nesta data, autorização para início da operação comercial, conforme despacho Aneel nº 438/24 publicado no Diário Oficial nesta data.",
+  "type": "operation_start"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 32.13,
+ "key": "24611bc2d88bc42211c35cd41fccf35eb46382101315811759533410fc87c796",
+ "name": "details:021490IPE041220260148290934-64-v1:0",
+ "response": {
+  "annual_revenue_brl": 118400000.0,
+  "auction": "Leilão de Reserva de Capacidade na forma de Potência de 2026 – Armazenamento (Leilão nº 06/2026-ANEEL)",
+  "capex_brl": 650000000.0,
+  "discount_pct": null,
+  "lot": "Potência Armazenamento 2028 B",
+  "type": "auction_won"
+ }
+}

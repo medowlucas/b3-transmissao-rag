@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 19.51,
+ "key": "258943512f2d141b4861c268842c83aa40b6e602953a930525925c79d9852a3b",
+ "name": "details:018376IPE290720240104550205-60-v1:1",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "Piraquê",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "3",
+  "type": "auction_won"
+ }
+}

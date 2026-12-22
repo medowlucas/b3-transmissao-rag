@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.35,
+ "key": "bc65f19a430bfc798740747da46af40a8eb41f2de423f9f4d67ed68b5701da2d",
+ "name": "classify:021490IPE041220260148290934-64-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi declarada vencedora, nesta data, do Leilão de Reserva de Capacidade na forma de Potência de 2026 – Armazenamento (Leilão nº 06/2026-ANEEL), promovido pela Agência Nacional de Energia Elétrica (“ANEEL”) e destinado à contratação de potência proveniente de novos Sistemas de Armazenamento de Energia (“SAEs\") por baterias, com um projeto de armazenamento por baterias localizado no município de Aracati, estado do Ceará, no produto Potência Armazenamento 2028 B.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

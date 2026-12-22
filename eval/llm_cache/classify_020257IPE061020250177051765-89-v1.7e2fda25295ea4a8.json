@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 54.46,
+ "key": "7e2fda25295ea4a8df02a822affbc3e40b9fc22a2c4475dc9d9448de58f09d9e",
+ "name": "classify:020257IPE061020250177051765-89-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "em 1º de outubro de 2025 passou a deter 22.158.456 (vinte e dois milhões, cento e cinquenta e oito mil, quatrocentos e cinquenta e seis) ações preferenciais da Companhia, representando 5,004% do total de ações preferenciais",
+    "type": "share_offering"
+   },
+   {
+    "page": 2,
+    "quote": "adquiriu ações preferenciais emitidas pela Transmissora Aliança de Energia Elétrica S.A. [...] passaram a ser de 22.158.456 ações preferenciais, representando aproximadamente 5,004% do total de ações preferenciais emitidas pela Companhia",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

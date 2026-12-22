@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 7.37,
+ "key": "3a0a0e8b1f348833cd7f89c8215f6f0b23583b3db604d3fddb95f71029559b54",
+ "name": "classify:018376IPE221220250106475027-21-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Início da operação comercial do sistema FACTS (Flexible Alternating Current Transmission Systems ou Sistemas de Transmissão de Corrente Alternada Flexíveis) do tipo M-SSSC (Modular - Static Synchronous Series Compensator ou Compensador Estático Síncrono Série Modular).",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "elapsed_s": 27.2,
+ "key": "ffa63884f4616fe64588406eb2ca7f54bbec3cfc05542b8e3df5dcbb1db4869a",
+ "name": "classify:020257IPE091020250142698583-50-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "COMUNICADO AO MERCADO DE OFERTA DE AQUISIÇÃO FACULTATIVA DE DEBÊNTURES DA PRIMEIRA SÉRIE DA 10ª (DÉCIMA) EMISSÃO DE DEBÊNTURES SIMPLES, NÃO CONVERSÍVEIS EM AÇÕES, DA ESPÉCIE QUIROGRAFÁRIA, EM DUAS SÉRIES, DA",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 3,
+    "quote": "A Oferta de Aquisição Facultativa tem por objetivo a gestão do perfil do endividamento consolidado da Companhia, particularmente no que se refere ao reperfilamento da dívida.",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 4,
+    "quote": "Serão adquiridas pela Companhia tantas Debêntures quantas tiverem sido indicadas nas manifestações de alienação recebidas, nos termos da Resolução CVM 77, podendo, portanto, vir a ser adquirida até a totalidade das Debêntures em circulação.",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 4,
+    "quote": "O preço a ser pago pela Companhia em relação a cada uma das Debêntures, no âmbito da Oferta de Aquisição Facultativa, será correspondente ao valor nominal unitário das Debêntures da Primeira Série acrescido da remuneração das Debêntures, calculada pro rata temporis, desde a data de pagamento da remuneração imediatamente anterior (inclusive), até a data da sua efetiva aquisição (exclusive) (“Preço”",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 6,
+    "quote": "Os titulares das Debêntures, conforme o caso, poderão manifestar sua intenção de alienação das Debêntures à Companhia, impreterivelmente, até às 18h00 do dia 20 de outubro de 2025 (inclusive), observado os procedimentos previstos no Aviso aos Debenturistas referente à Oferta de Aquisição Facultativa divulgado na presente data.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

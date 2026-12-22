@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 21.22,
+ "key": "8f6a77b2b7e7ac3a42a4a375ef02daa99d435e5da46241a586cbb07b5701356f",
+ "name": "classify:021490IPE030620240104544605-74-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "sagrou-se vencedora de 2 empreendimentos objeto de Leilão realizado no Chile em 06 de março de 2024 conforme Ata de Avaliação de Oferta (Adjudicação) publicada em 31 de maio de 2024",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "SE1 Ana Maria 220 kV... Aporte de Potência de Curto Circuito de 1.851 MVA através da instalação de 3 conjuntos de Compensadores Síncronos...",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "SE4 Illapa 220 kV... Aporte de Potência de Curto Circuito de 1.493 MVA através da instalação de 2 conjuntos de Compensadores Síncronos...",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 15.94,
+ "key": "9270c6018abfad429b4b6a51bf842fb4284a4b55f85be43e982682932a96171f",
+ "name": "details:020257IPE250520200104397611-79-v1:0",
+ "response": {
+  "event_date": "2020-05-25",
+  "summary": "concluiu hoje a energização do empreendimento Mariana Transmissora de Energia Elétrica S.A. (\"Mariana\"), que compreende a linha de transmissão de 500kV CS - Itabirito 2 - Vespasiano 2 com 82 km de extensão e duas subestações (SE 500 kV - Itabirito 2 e SE 500 kV - Vespasiano 2).",
+  "type": "operation_start"
+ }
+}

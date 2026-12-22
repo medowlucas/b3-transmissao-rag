@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 16.41,
+ "key": "773c980b52337ae3dc9d3344ef0771fb7d2af65feea5bbc49f1f75887135dfe1",
+ "name": "classify:018376IPE101020240104557506-31-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Superior Tribunal de Justiça (\"STJ\"), por convenção das partes para tentativa de conciliação, suspendeu por 180 (cento e oitenta) dias o trâmite processual da ação de cobrança que a Companhia move contra a Fazenda Pública do Estado de São Paulo (\"FESP\", \"SEFAZ\")",
+    "type": "other"
+   },
+   {
+    "page": 2,
+    "quote": "o Superior Court of Justice (“STJ”), by agreement of the parties for an attempt at conciliation, has suspended, for 180 (one hundred and eighty) days, the procedural course of the collection action that the Company is moving against the Treasury of the State of São Paulo (“FESP”, “SEFAZ\")",
+    "type": "other"
+   }
+  ]
+ }
+}

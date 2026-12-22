@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 21.56,
+ "key": "714cfc99a8489fcda498307809aad60f95b0335e687b9197c8bc743202fde00c",
+ "name": "details:021490IPE141020220104484811-29-v1:0",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "37º Leilão de Energia Nova A-5 de 2022 (LEILÃO DE GERAÇÃO ANEEL Nº 004/2022)",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "10.0 MW médios da AW SÃO JOÃO (EAP I)",
+  "type": "auction_won"
+ }
+}

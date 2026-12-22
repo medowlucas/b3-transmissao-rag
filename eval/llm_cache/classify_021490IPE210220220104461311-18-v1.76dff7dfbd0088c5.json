@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.9,
+ "key": "76dff7dfbd0088c552bc89500fa17d05923f29b68288672c9b41b10c33e2d557",
+ "name": "classify:021490IPE210220220104461311-18-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Operação Comercial                                                                 Fev/22",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

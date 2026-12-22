@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 12.25,
+ "key": "2b9cce5bd69b1c61fea2051ab8fadd4d4681fb42c6b17e8d5ed877831f9fc471",
+ "name": "classify:021490IPE290420250136505345-46-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ALUPAR INVESTIMENTO S.A... para a TECP – Transmissora de Energia Central Paulistana S.A., também controlada pela Companhia.",
+    "type": "reorganization"
+   },
+   {
+    "page": 1,
+    "quote": "a TECP passa a explorar também os serviços de transmissão de energia elétrica decorrentes do Lote 2 do Leilão ANEEL 02/2023.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.25,
+ "key": "f603c7c5868fb07fd6c6835407aa3eb9b17aea3646e62553a485d972725ebbef",
+ "name": "classify:018376IPE040520200104395506-04-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP ... concluiu a captação de R$ 650 milhões por meio da emissão da Cédula de Crédito Bancário (\"CCB\") em favor do Banco Bradesco S.A.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

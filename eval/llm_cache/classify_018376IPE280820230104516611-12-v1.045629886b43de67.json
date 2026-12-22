@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 20.83,
+ "key": "045629886b43de670fcecb002282f0a46b129129dba7051c2415084480296121",
+ "name": "classify:018376IPE280820230104516611-12-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "ISA CTEEP sagra-se vencedora do Lote 1 com lance de Receita Anual Permitida (“RAP”) de R$ 284 milhões para a execução do projeto que está localizado nos estados da Bahia e Minas Gerais...",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

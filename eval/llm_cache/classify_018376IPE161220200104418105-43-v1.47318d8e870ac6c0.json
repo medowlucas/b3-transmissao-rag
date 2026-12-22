@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 8.81,
+ "key": "47318d8e870ac6c0c1478b649fbeeaf7f6a1d929c1189200bd5787ca08e79569",
+ "name": "classify:018376IPE161220200104418105-43-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Obtenção de Licença Prévia e de Instalação Unificadas do projeto Minuano",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "Minuano é o empreendimento do lote 01 do Leilão de Transmissão Aneel 02/2019, realizado em dezembro de 2019.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.55,
+ "key": "a7d5c5982060dab4a84be3409bcad6068996876ec3cfabe4ede8bfa2279398fa",
+ "name": "classify:020257IPE030120190104346810-87-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "aquisição, pela Companhia, de (i) 100% das ações representativas do capital total e votante da São João Transmissora de Energia S.A. (“SJT”) e da São Pedro Transmissora de Energia S.A. (“SPT”), e de (ii) 51% das ações representativas do capital total e votante da Triangulo Mineiro Transmissora de Energia S.A. (“TMT\") e da Vale do São Bartolomeu Transmissora de Energia S.A. (“VSB\")",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

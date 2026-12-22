@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.97,
+ "key": "1289efea7c3991586b03c89cc574f675f7b28c9fe44934156b0378e2ae5dbae7",
+ "name": "classify:020257IPE181120200104415312-73-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "FEPAM emitiu a última Licença de Instalação (LI) para a linha de transmissão LT Livramento 3 – Santa Maria 3 (C1) de 230kV e para a ampliação das subestações existentes associadas, referentes às instalações da concessão Sant’Ana Transmissora de Energia S.A. (\"Sant’Ana\").",
+    "type": "license"
+   }
+  ]
+ }
+}

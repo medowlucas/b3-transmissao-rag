@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.7,
+ "key": "2108aa2f5bd2b500795987e33cd3f9ddd0f32d3f11534ea48b2a30fcff433015",
+ "name": "classify:018376IPE020120230104492811-19-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "as ações preferenciais da Companhia, TRPL4, passaram a integrar a 18ª carteira do Índice de Sustentabilidade Empresarial da B3 (\"ISE\") que irá vigorar entre 02 de janeiro e 29 de dezembro de 2023",
+    "type": "other"
+   },
+   {
+    "page": 1,
+    "quote": "foi selecionada pela B3 para compor a carteira de Índice de Carbono Eficiente (ICO2), pelo segundo ano consecutivo",
+    "type": "other"
+   }
+  ]
+ }
+}

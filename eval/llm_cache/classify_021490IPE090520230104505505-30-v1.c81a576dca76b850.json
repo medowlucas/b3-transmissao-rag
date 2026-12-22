@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.48,
+ "key": "c81a576dca76b8502ebc9198b3b6c61147ea20e8625216126f88a0cb5d7b689d",
+ "name": "classify:021490IPE090520230104505505-30-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu no dia 08 de maio de 2023, a Licença de Instalação nº 2747 (“LI”) expedida pela Companhia Ambiental do Estado de São Paulo (CETESB), possibilitando o início da implantação da Linha de Transmissão 230 kV CD Henry Borden - Manoel da Nóbrega.",
+    "type": "license"
+   }
+  ]
+ }
+}

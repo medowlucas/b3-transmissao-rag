@@ -1,0 +1,20 @@
+{
+ "elapsed_s": 13.44,
+ "key": "9c9219e88fdbdfae587fbfac38bcfd184abe30266c1d52083da1e6daf5a5fdf6",
+ "name": "details:020257IPE140220190104387511-35-v1:1",
+ "response": {
+  "bookbuilding_date": null,
+  "issue_number": null,
+  "series": [
+   {
+    "amount_brl": null,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "CDI",
+    "maturity": "7000-01-01",
+    "spread_pct": 1.5
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

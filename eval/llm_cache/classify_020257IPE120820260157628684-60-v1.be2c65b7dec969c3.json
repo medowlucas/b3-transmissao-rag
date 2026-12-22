@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.61,
+ "key": "be2c65b7dec969c3a1ef1642586694b2eb5bf9eaf87afe62305d214da4ba16c9",
+ "name": "classify:020257IPE120820260157628684-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A TAESA realizou o pagamento do preço de aquisição às Vendedoras, correspondente a R$1.638.001.772,48 (um bilhão, seiscentos e trinta e oito milhões, mil setecentos e setenta e dois reais e quarenta e oito centavos), sendo este valor o resultado do preço de aquisição base de R$ 1.545.000.000,00 (um bilhão, quinhentos e quarenta e cinco milhões de reais), com data-base de 31 de dezembro de 2025, corrigido por CDI até a presente data e ajustado conforme previsto no Contrato e no Termo de Fechamento.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

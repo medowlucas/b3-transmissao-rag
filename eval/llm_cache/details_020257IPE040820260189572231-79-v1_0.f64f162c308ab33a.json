@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 18.33,
+ "key": "f64f162c308ab33a7d21dac24eb3c1fcf066577aeb8ee6f46b71fc1b4e46b819",
+ "name": "details:020257IPE040820260189572231-79-v1:0",
+ "response": {
+  "event_date": null,
+  "summary": "Energização da Subestação de Encruzo Novo e a LT 230 kV Encruzo Novo – Santa Luzia III C1 na concessão Tangará Transmissora de Energia Elétrica S.A., com adição de R$ 18,3 milhões à Receita Anual Permitida (RAP) do projeto, retroativa a 27 de julho de 2026. O empreendimento localiza-se entre os estados do Maranhão e do Pará, sendo parte do lote 3 do leilão de transmissão nº 02/2022, controlado pela TAESA. A RAP total do projeto é de R$ 113,4 milhões (ciclo 2026-2027), com Capex ANEEL de R$ 1.117 milhões. O projeto foi parcialmente entregue 25 a 20 meses antes do prazo regulatório estabelecido pela ANEEL, em março de 2028, e agora totaliza R$ 104,5 milhões de RAP habilitada (92% da RAP total).",
+  "type": "operation_start"
+ }
+}

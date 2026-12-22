@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.94,
+ "key": "813b5f376b68b149789af92a618a0454704f7149066d19b49364bb179421227a",
+ "name": "classify:018376IPE270920230104519605-84-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "aprovou a realização da 14ª (décima quarta) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em até duas séries, da Companhia (“Emissão” e “Debêntures”, respectivamente).",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

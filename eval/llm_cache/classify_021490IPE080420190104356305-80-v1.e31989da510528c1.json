@@ -1,0 +1,29 @@
+{
+ "elapsed_s": 16.68,
+ "key": "e31989da510528c17bc164732b63a2b4f64e8d6161c9b686230cefa0df52385e",
+ "name": "classify:021490IPE080420190104356305-80-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve, em 06/04/2019, autorização para início de operação comercial, antecipando em aproximadamente 9 meses sua energização, prevista... para 27/12/2019.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "projeto contou com a emissão de debêntures no montante de R$ 156,0 milhões, nos termos da ICVM 476...",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "ETAP foi responsável por implementar o lote I da 1ª Etapa do Leilão de Transmissão nº 013/2015, realizado em abril de 2016...",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "Licença Instalação SE - Set/17",
+    "type": "license"
+   }
+  ]
+ }
+}

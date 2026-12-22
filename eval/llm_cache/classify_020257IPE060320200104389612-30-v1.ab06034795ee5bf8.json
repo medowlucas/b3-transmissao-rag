@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.66,
+ "key": "ab06034795ee5bf8a1a946b10f3e7040280ee9bcbffaf8b6e0fc20714d81c1d6",
+ "name": "classify:020257IPE060320200104389612-30-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Assembleia Geral Extraordinária da Companhia aprovou, nesta data, a aquisição de 100% das ações representativas do capital total e votante da Rialma Transmissora de Energia I S.A. (a ‘Aquisição’), em conformidade com o Estatuto Social da Companhia",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

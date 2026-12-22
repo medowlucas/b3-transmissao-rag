@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.89,
+ "key": "ca31f29d2c6d48152b4bac108079f59ed4dc0d30dc3d0010a09a651643d06042",
+ "name": "classify:020257IPE150120250104567212-71-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "DA OFERTA DE DISTRIBUIÇÃO PÚBLICA, SOB O RITO DE REGISTRO AUTOMÁTICO, DE DEBÊNTURES SIMPLES, NÃO CONVERSÍVEIS EM AÇÕES, DA ESPÉCIE QUIROGRAFÁRIA, DA 17ª (DÉCIMA SÉTIMA) EMISSÃO, EM SÉRIE ÚNICA, DA TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A. no valor total de R$ 650.000.000,00",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

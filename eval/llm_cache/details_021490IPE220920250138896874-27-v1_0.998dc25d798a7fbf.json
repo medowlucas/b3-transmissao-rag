@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 23.55,
+ "key": "998dc25d798a7fbf290b9b94900e5a914390eb266f097263915cb546be85f731",
+ "name": "details:021490IPE220920250138896874-27-v1:0",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "Grupo 3 do leilão de Adjudicação de 4 projetos de transmissão no Peru",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "Grupo 3",
+  "type": "auction_won"
+ }
+}

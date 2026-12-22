@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.9,
+ "key": "9b0b258f4fb83ec4d57b339a0703898b36c0bdec63a961e68f8e5ed6699d61d6",
+ "name": "classify:021490IPE181220250136303922-64-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi aprovado, em reunião do Conselho de Administração realizada nesta data, conforme o disposto no artigo 37 do Estatuto Social da Companhia, a distribuição de dividendos intercalares aos acionistas da Companhia",
+    "type": "dividend_policy"
+   }
+  ]
+ }
+}

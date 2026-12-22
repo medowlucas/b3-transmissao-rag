@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.5,
+ "key": "874c6577647f0cfd064afb8504fd001b9e799f8e1b984ab454248a6885ff8872",
+ "name": "classify:018376IPE260720190104367210-80-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Alteração do banco custodiante dos Programas de American Depositary Receipts (ADR)",
+    "type": "other"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 20.95,
+ "key": "5e61f3421e7e9a1bc0067c0304e3c14db97b0372f43523a8f7d1f27d23a63c66",
+ "name": "classify:018376IPE110620260152906238-72-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ISA ENERGIA BRASIL S.A. (B3: ISAE3, ISAE4) (“ISA ENERGIA BRASIL”, “Companhia”) vem a público informar que obteve, junto ao Operador Nacional do Sistema Elétrico (“ONS”), o Termo de Liberação Definitivo (“TLD\") para o Bloco 3 do projeto Piraquê. Com a liberação concedida pelo ONS, o bloco remanescente iniciou sua operação comercial com 16 meses de antecipação em relação ao prazo limite estabelecido pela Agência Nacional de Energia Elétrica (“ANEEL\") e a Companhia passou a operar e a ser remunerada integralmente pelo lote 3 vencido no leilão de transmissão 01/2022.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "O investimento total do projeto é de cerca de R$ 3,85 bilhões e foi integralmente financiado por debêntures verdes de infraestrutura.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

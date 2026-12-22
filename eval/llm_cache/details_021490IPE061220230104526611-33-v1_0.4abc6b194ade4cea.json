@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 17.64,
+ "key": "4abc6b194ade4cea7f0eca4ced9cf8559a5badf7e9a5afa920521ce73a7912aa",
+ "name": "details:021490IPE061220230104526611-33-v1:0",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "UPME 07/21",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "leilão UPME 07/21",
+  "type": "auction_won"
+ }
+}

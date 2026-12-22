@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 27.78,
+ "key": "735f4183e741b3f75739835c6178c5399d491c818a5282d5d5c3c2c3cbff76e2",
+ "name": "details:020257IPE140120190104347912-04-v1:0",
+ "response": {
+  "event_date": "2019-01-14",
+  "summary": "aquisição, pela Companhia, de (i) 100% das ações representativas do capital total e votante da São João Transmissora de Energia S.A. (“SJT”) e da São Pedro Transmissora de Energia S.A. (“SPT”), e de (ii) 51% das ações representativas do capital total e votante da Triangulo Mineiro Transmissora de Energia S.A. (“TMT”) e da Vale do São Bartolomeu Transmissora de Energia S.A. (“VSB”))\n\nA aprovação do CADE está sujeita à observância do prazo legal recursal de 15 dias, após o qual será publicada certidão de trânsito em julgado da decisão da Superintendência Geral do CADE, caso não haja recurso.\n\nA Companhia ressalta que a consumação da referida Aquisição está, ainda, sujeita ao cumprimento de outras condições precedentes usuais para esse tipo de operação, conforme anteriormente já divulgado.\n\nA Companhia manterá seus acionistas e o mercado oportuna e tempestivamente informados nos termos da legislação vigente sobre o desenvolvimento dos assuntos objeto deste comunicado ao mercado.\n\nRio de Janeiro, 14 de janeiro de 2019.\n\nMarcus Pereira Aucélio\nDiretor Financeiro e de Relações com Investidores\nTransmissora Aliança de Energia Elétrica S.A.\n\n---\n\nEvento a extrair: tipo reorganization. Trecho: \"aquisição, pela Companhia, de (i) 100% das ações representativas do capital total e votante da São João Transmissora de Energia S.A. (“SJT”) e da São Pedro Transmissora de Energia S.A. (“SPT”), e de (ii) 51% das ações representativas do capital total e votante da Triangulo Mineiro Transmissora de Energia S.A. (“TMT\") e da Vale do São Bartolomeu Transmissora de Energia S.A. (“VSB\")\"",
+  "type": "reorganization"
+ }
+}

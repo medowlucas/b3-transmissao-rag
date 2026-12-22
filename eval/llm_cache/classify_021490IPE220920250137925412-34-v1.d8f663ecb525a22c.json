@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.15,
+ "key": "d8f663ecb525a22ceabf1e6a98d2efc8193335e519e25b9d023313314696524a",
+ "name": "classify:021490IPE220920250137925412-34-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu nesta data, do Operador Nacional do Sistema Elétrico – ONS, autorização para início da operação comercial",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

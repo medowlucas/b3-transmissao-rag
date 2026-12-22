@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.37,
+ "key": "21c2030b48d71df1ad44c93e9b0df758d961ae802fee85488830176968ac9ad7",
+ "name": "classify:020257IPE200820190104369710-50-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Instituto Ambiental do Paraná (“IAP”) emitiu as Licenças de Instalação (“LI”) referentes às Subestações (SE) de Londrina - 525 kV, Foz do Iguaçu - 525 kV e Guaíra - 525 kV/230 kV, além da linha de transmissão de 525 kV – Sarandi Londrina",
+    "type": "license"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.41,
+ "key": "31d24bfcd53d34572ca736725dd1e3a7e7e841eb88ee41e842fb1daea3c64586",
+ "name": "classify:020257IPE190920240104555411-01-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo da Companhia através da 16ª (décima sexta) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em série única (“Debêntures”), no valor total de R$400.000.000,00 (quatrocentos milhões de reais), para distribuição pública, sob o rito de registro automático",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

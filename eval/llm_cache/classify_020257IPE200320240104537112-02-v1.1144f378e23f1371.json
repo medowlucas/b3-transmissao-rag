@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 31.9,
+ "key": "1144f378e23f137191dbba60122a65256e37b2759e5f17fca9a27e009115c43a",
+ "name": "classify:020257IPE200320240104537112-02-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A BlackRock... passou a deter 21.404.618 (vinte e um milhões, quatrocentos e quatro mil, seiscentos e dezoito) ações preferenciais da Companhia, representando 4,834% do total de ações preferenciais...",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

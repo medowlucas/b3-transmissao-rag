@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 21.47,
+ "key": "d20df255d4111f89db8ff750090312e3de7aace93bff077414649f9723918ae8",
+ "name": "details:021490IPE210220220104461311-18-v1:0",
+ "response": {
+  "event_date": "2022-02-01",
+  "summary": "Operação Comercial iniciada em fevereiro de 2022 conforme cronograma da ANEEL.",
+  "type": "operation_start"
+ }
+}

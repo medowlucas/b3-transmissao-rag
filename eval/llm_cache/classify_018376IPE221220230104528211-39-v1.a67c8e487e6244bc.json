@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.47,
+ "key": "a67c8e487e6244bcbf4eed11feda838cbb1892a117a3c86b617e14a4e132ded6",
+ "name": "classify:018376IPE221220230104528211-39-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (B3: TRPL3, TRPL4) (“ISA CTEEP”, “Companhia”), sociedade por ações registrada perante a Comissão de Valores Mobiliários (“CVM”) como emissor de valores mobiliários categoria “A”, em cumprimento ao disposto no artigo 157, §4°, da Lei n° 6.404, de 15 de dezembro de 1976, conforme alterada, e na Resolução da CVM n° 44, de 23 de agosto de 2021, conforme alterada, comunica aos seus acionistas e ao mercado em geral que decidiu promover o cancelamento dos Programas de American Depositary Receipts – (“ADRs”), Nível I, da Companhia registrados na Comissão de Valores Mobiliários junto ao banco J.P.Morgan (Banco Depositário) em razão do pequeno volume de ADRs transacionados.",
+    "type": "other"
+   }
+  ]
+ }
+}

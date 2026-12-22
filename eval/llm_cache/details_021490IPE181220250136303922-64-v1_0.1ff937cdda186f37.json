@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 16.35,
+ "key": "1ff937cdda186f37632f360951ed8d47af3036717ce8a788653f833ab7fb6637",
+ "name": "details:021490IPE181220250136303922-64-v1:0",
+ "response": {
+  "event_date": "2025-12-18",
+  "summary": "Distribuição de dividendos intercalares aprovada pelo Conselho de Administração, com base no balanço patrimonial de 30 de setembro de 2025. O montante total é R$ 108776866.11 (R$ 0,11 por ação ordinária e preferencial; R$ 0,33 por Unit lastreada em ações). Pagamento em até 60 dias a partir de 18/12/2025, sem retenção de imposto de renda na fonte. Ex-dividendos a partir de 29/12/2025 (inclusive).",
+  "type": "dividend_policy"
+ }
+}

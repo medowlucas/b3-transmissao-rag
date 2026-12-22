@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.16,
+ "key": "1a9746bd2395a3c45e9f87eb67874182a8dde66aa2bf7d9cfad2ce2e279e6004",
+ "name": "classify:018376IPE280620190104364409-57-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar que obteve todas as Licenças Ambientais de Instalação (“LIs”), expedidas pela Companhia Ambiental do Estado de São Paulo (“CETESB”), referentes às subestações e linhas de transmissão associadas da Interligação Elétrica Aguapeí (“IE Aguapeí”).",
+    "type": "license"
+   }
+  ]
+ }
+}

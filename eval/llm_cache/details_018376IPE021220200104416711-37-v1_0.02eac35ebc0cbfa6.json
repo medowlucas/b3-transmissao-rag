@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 33.77,
+ "key": "02eac35ebc0cbfa63e2b3c8c16d8952f083c25d21c026dd8e2bea362425c18cf",
+ "name": "details:018376IPE021220200104416711-37-v1:0",
+ "response": {
+  "event_date": "2020-12-02",
+  "summary": "A CTEEP celebrou um Contrato de Compra e Venda para aquisição, via direta e indireta, da totalidade das ações representativas do capital social da Piratininga-Bandeirantes Transmissora de Energia S.A. (PBTE). O preço de aquisição é de R$ 1.594 milhões, sujeito aos mecanismos de ajuste de preço estabelecidos no contrato. A operação depende da aprovação pela ANEEL, CADE e assembleia-geral dos acionistas da CTEEP. A estrutura de capital prevê aproximadamente 20% em recursos próprios e 80% via captações no mercado de capitais, incluindo o refinanciamento da dívida atual. O custo médio da dívida consolidada da ISA CTEEP no 3T20 foi de 6,0%a.a., mas não há menção a séries específicas de dívida ou detalhes sobre juros, CDI, IPCA ou outras métricas financeiras relevantes para o evento de reorganização. A RAP da PBTE no ciclo 20/21 é de R$ 172 milhões, com reajuste anual pelo IPCA, mas não está diretamente relacionada à reorganização em si, apenas ao ativo adquirido. Não há menção a deságio, taxas de juros específicas para o evento ou outras condições financeiras que exijam preenchimento de campos adicionais no JSON. Todos os outros campos relevantes (como dívida, taxas, etc.) são nulos conforme instruções do usuário.",
+  "type": "reorganization"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 28.73,
+ "key": "fda3d8d1d267678fda24c3dcb3abc887b3fa26db7d42e035348b8d3ae2a1093a",
+ "name": "details:021490IPE280720220104477005-91-v1:1",
+ "response": {
+  "event_date": null,
+  "summary": "fundos de investimento geridos pela Brasil Capital reduziram sua participação relevante para um total de 4,36% ações preferenciais emitidas pela Alupar Investimentos S/A., equivalentes a 12.303.940   ações preferenciais desta espécie.\n\nConforme consta da correspondência recebida na data de ontem, os fundos, representados pela gestora, declaram que a alteração de participação não altera o controle ou a estrutura administrativa, composição do controle ou funcionamento da Companhia.\n\n---\n\nEvento a extrair: tipo share_offering. Trecho: \"fundos de investimento geridos pela Brasil Capital reduziram sua participação relevante para um total de 4,36% ações preferenciais emitidas pela Alupar Investimentos S/A., equivalentes a 12.303.940   ações preferenciais desta espécie.\"",
+  "type": "share_offering"
+ }
+}

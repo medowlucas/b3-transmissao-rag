@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.3,
+ "key": "39a688a95ab3c222f2e4ed731ab25b25a5ed1c2d861c75fd5f43a3d8895fd4f2",
+ "name": "classify:018376IPE230320260190381212-75-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Início da operação comercial do Bloco 2 do projeto Piraquê",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

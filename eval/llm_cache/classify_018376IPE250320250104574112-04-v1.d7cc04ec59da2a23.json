@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 24.35,
+ "key": "d7cc04ec59da2a237e916377361991d78eb1b7d310af8c68cbea5e0d11ee1455",
+ "name": "classify:018376IPE250320250104574112-04-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Contratação de Formador de Mercado",
+    "type": "other"
+   },
+   {
+    "page": 2,
+    "quote": "Hiring of Market Maker",
+    "type": "other"
+   }
+  ]
+ }
+}

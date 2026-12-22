@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 12.6,
+ "key": "761a7ba1e5872b6199b3fc88d1814c23d8149b580d54c43c48e3007561885524",
+ "name": "details:021490IPE140320230104499911-05-v1:0",
+ "response": {
+  "event_date": "2023-03-03",
+  "summary": "A ESTE recebeu o Termo de Liberação Definitivo (TLD) do ONS, autorizando o início da operação comercial definitiva das instalações de transmissão a partir de 03 de março de 2023.",
+  "type": "operation_start"
+ }
+}

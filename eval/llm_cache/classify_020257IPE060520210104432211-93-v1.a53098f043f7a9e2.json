@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.99,
+ "key": "a53098f043f7a9e26ead3c0d05b8df879243c9aaf36073ce3ce690241ba3459b",
+ "name": "classify:020257IPE060520210104432211-93-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "que este acionista está organizando um processo competitivo em continuidade ao processo de avaliação de estruturas para o desinvestimento da totalidade da participação acionária na Taesa",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

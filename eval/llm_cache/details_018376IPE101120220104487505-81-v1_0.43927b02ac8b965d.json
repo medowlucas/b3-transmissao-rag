@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 25.02,
+ "key": "43927b02ac8b965dc9eb1877596ff3848d5a9fa935635dec5d04276ca9428740",
+ "name": "details:018376IPE101120220104487505-81-v1:0",
+ "response": {
+  "event_date": "2022-11-09",
+  "summary": "Início de parcela relevante da operação comercial da IE Ivaí S.A., arrematada no Lote 01 do leilão de transmissão realizado em 2016, com obtenção do Termo de Liberação Parcial (TLP) para instalações do corredor de 525kV conectando subestações de Foz do Iguaçu, Guaíra, Sarandi e Londrina, representando aproximadamente 80% da RAP total da IE Ivaí. O TLP permite o recebimento de 90% da RAP retroativo a 1º de novembro de 2022 para o trecho energizado em operação comercial provisória com pendências não impeditivas, com previsão de obtenção do Termo de Liberação Definitivo (TLD) em breve momento. O projeto total interligará 41 municípios do Paraná e adicionará mais de 2.600 MVA de potência à região, suficiente para abastecer aproximadamente um milhão de residências, com conexões de 230kV em fase final de implementação a serem energizadas nas próximas semanas. Até o momento foi investido cerca de R$ 2 bilhões e, quando concluído, o empreendimento receberá RAP líquida de PIS/COFINS de R$ 361,6 milhões (ciclo tarifário 2022/2023). A margem EBITDA estimada da IE Ivaí é de ~90% com regime de tributação de lucro real e consolidação via equivalência patrimonial na ISA CTEEP. Aproximadamente 90% dos investimentos foram financiados por debênture de infraestrutura emitida pela própria IE Ivaí, com o restante aportado pelas sócias (CTEEP e TAESA).",
+  "type": "operation_start"
+ }
+}

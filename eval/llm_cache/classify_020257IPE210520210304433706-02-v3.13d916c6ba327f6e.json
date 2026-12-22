@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.68,
+ "key": "13d916c6ba327f6e63685b4568bc03787e813e25272388be663bf3b5972d8d27",
+ "name": "classify:020257IPE210520210304433706-02-v3",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo da Companhia através da 10ª (décima) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em duas séries... no valor total de R$ 750.000.000,00",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

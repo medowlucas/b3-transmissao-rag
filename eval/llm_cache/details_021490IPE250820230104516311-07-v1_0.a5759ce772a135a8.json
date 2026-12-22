@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 27.19,
+ "key": "a5759ce772a135a8ea1bd3aa36cb6c8b14d729060fce128dd34a25b8ddaeb18e",
+ "name": "details:021490IPE250820230104516311-07-v1:0",
+ "response": {
+  "annual_revenue_brl": 4891481.43,
+  "auction": null,
+  "capex_brl": null,
+  "discount_pct": 25.91,
+  "lot": "Grupo 02",
+  "type": "auction_won"
+ }
+}

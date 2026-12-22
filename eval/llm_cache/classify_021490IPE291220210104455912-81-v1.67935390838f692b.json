@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 20.94,
+ "key": "67935390838f692b472549a4c567cd1f37fcb79e732073860aa9f2f8320f2ad3",
+ "name": "classify:021490IPE291220210104455912-81-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu do Operador Nacional do Sistema Elétrico – ONS, na data de hoje, o Termo de Liberação Definitivo – TLD, o qual autoriza o recebimento de receita a partir de 23 de dezembro de 2021",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "projeto contou com a emissão de Debêntures Verde no montante de R$ 530,0 milhões, conforme comunicado ao mercado de 26 de dezembro de 2019",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

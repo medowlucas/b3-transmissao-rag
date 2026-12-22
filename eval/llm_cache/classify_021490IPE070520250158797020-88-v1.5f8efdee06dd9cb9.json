@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 30.92,
+ "key": "5f8efdee06dd9cb9ec976d488e7d20297a97f81ef492cdc280f6a413ed619c93",
+ "name": "classify:021490IPE070520250158797020-88-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "adquiriram (i) 200.000 (duzentas mil) units ALUP11), equivalentes a 200.000 ações ordinárias da Companhia (ALUP3), passando a deter, no fechamento do dia 02 de maio de 2025, o total de 33.670.264 units (ALUP11), equivalentes a 33.670.264 ações ordinárias da Companhia (ALUP3), correspondente a 5,01% do total de ações ordinárias de emissão da Companhia (ALUP3).",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

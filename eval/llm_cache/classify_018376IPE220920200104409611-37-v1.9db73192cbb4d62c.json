@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 7.48,
+ "key": "9db73192cbb4d62c0886c09ab3b1493aaaf450e920e9c477e2f7443e1f931b90",
+ "name": "classify:018376IPE220920200104409611-37-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar que seu Conselho de Administração elegeu a Srta. Silvia Diniz Wada como Diretora Executiva de Estratégia e Desenvolvimento de Negócios.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

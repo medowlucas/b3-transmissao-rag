@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.66,
+ "key": "3477d3dad114f4240322bdeb0b33ab7128ee011a97472688ddbb0c184e4a4cd7",
+ "name": "classify:020257IPE140720260188649391-76-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Companhia comunica seus acionistas e ao mercado em geral, em continuidade às informações divulgadas em fato relevante de 21 de maio de 2026, que, em Assembleia Geral Extraordinária realizada nesta data (“AGE”), foi ratificada [...] a aquisição, pela Companhia, de 100% (cem por cento) das ações representativas do capital total e votante da Energisa Goiás Transmissora de Energia I S.A., da Energisa Pará Transmissora de Energia I S.A., [...] conforme formalizada no “Share Purchase Agreement and Other Covenants” (“SPA”) celebrado em 20 de maio de 2026 entre, de um lado, a Companhia e, de outro lado, a Energisa S.A. e Energisa Transmissão de Energia S.A., pelo preço de aquisição base de R$ 1.545.000.000,00 (um bilhão, quinhentos e quarenta e cinco milhões de reais), na data-base de 31 de dezembro de 2025, a ser corrigido pelo CDI até a data do fechamento, e sujeito aos ajustes previstos no SPA (“Aquisição”).",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

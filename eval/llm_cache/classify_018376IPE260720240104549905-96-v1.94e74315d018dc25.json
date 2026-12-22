@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.29,
+ "key": "94e74315d018dc25bb12b26b9eb0130bbe6a3728ff32b22faf762f6796af3e28",
+ "name": "classify:018376IPE260720240104549905-96-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu, em 25 de julho de 2024, notificação do Morgan Stanley, informando que, de forma agregada... atingiu posição equivalente a 4,4% do número total de ações preferenciais da Companhia.",
+    "type": "other"
+   }
+  ]
+ }
+}

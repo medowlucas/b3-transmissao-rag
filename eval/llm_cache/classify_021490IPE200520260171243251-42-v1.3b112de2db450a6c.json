@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.71,
+ "key": "3b112de2db450a6cc84842fbab23079af97e08ae625073af79d3396a627621df",
+ "name": "classify:021490IPE200520260171243251-42-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve, em nesta data, a Licença de Instalação (LI) nº 1561/2026, emitida pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis ('Ibama'), referente à Ampliação das Subestações Silvânia, Nova Ponte 3 e Ribeirão Preto e respectivas Estruturas de Apoio e Instalação de Canteiros de Obras e Alojamentos.",
+    "type": "license"
+   }
+  ]
+ }
+}

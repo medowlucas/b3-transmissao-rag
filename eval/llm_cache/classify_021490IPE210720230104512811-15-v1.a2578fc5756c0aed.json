@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.45,
+ "key": "a2578fc5756c0aedebbe532abf79a70ac51ba01f07b4616044884918a32a3f84",
+ "name": "classify:021490IPE210720230104512811-15-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve, conforme despacho Aneel nº 2.474/23 publicado no Diário Oficial nesta data, autorização para início da operação comercial.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

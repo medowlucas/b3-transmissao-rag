@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.97,
+ "key": "3a30be84b6ae63f2295556272a10a55e6ecc1d1514fd2ca62a79ac50f672e2ba",
+ "name": "classify:020257IPE090120190104347411-27-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "INEMA concedeu a Licença de Instalação (LI) para as instalações de sua subsidiária EDTE - Empresa Diamantina de Transmissão de Energia S.A. (“EDTE”), conforme Portaria nº 17.646, de 8 de janeiro de 2019",
+    "type": "license"
+   }
+  ]
+ }
+}

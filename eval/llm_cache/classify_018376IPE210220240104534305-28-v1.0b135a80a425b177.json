@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 22.04,
+ "key": "0b135a80a425b177995c7800221af6fb72ce8eab034ef465280cb4ee127bebdf",
+ "name": "classify:018376IPE210220240104534305-28-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "realização da 15ª (décima quinta) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em 3 (três) séries, da Companhia",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 11.65,
+ "key": "9dc5b3d7b8087e026764c1e5e79398fb7c71b0bee299c6ebbeb8fe1c4b8fd83c",
+ "name": "details:021490IPE291220210104455912-81-v1:0",
+ "response": {
+  "event_date": "2021-12-23",
+  "summary": "A TSM recebeu do ONS o Termo de Liberação Definitivo (TLD), autorizando o recebimento de receita a partir de 23 de dezembro de 2021, antecipando em aproximadamente 8 meses sua energização prevista para 11 de agosto de 2022.",
+  "type": "operation_start"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.54,
+ "key": "55ea8b178f41b2612f0aa512a9a2ed887f311535280d6804c331d975a152dfef",
+ "name": "classify:018376IPE250720220104476705-99-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "alteração da indicação pela acionista controladora ISA Capital do Brasil S.A. para composição do Conselho de Administração da Companhia de 2 (dois) membros para 1 (um) membro, qual seja, Sr. Juan Emilio Posada Echeverri",
+    "type": "management_change"
+   }
+  ]
+ }
+}

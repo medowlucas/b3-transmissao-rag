@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 12.5,
+ "key": "4de2b78259dc1f616f10b9f284d7b0b4803b005d3ee0634b84107ef8bb35e603",
+ "name": "classify:018376IPE201220240104564611-51-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Entrada em operação integral do projeto Minuano",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "obter do Operador Nacional do Sistema Elétrico (\"ONS\"), em 20 de dezembro de 2024, o Termo de Liberação Definitivo (\"TLD\") do projeto.",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "financiado por debêntures verdes de infraestrutura emitidas pela Companhia.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.86,
+ "key": "070c7180f5f01608e208d57cdcba6e1279f22e31d2f2d697c0c18b23e72f9679",
+ "name": "classify:020257IPE270420240104537811-30-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "os debenturistas anuíram previamente com a incorporação, pela Companhia, da Miracema Transmissora de Energia Elétrica S.A.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

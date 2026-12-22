@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 14.43,
+ "key": "103a4ff83c5a7aa6b0283d83b6f226d56e6464d499ad4dc63990f7c7e415ef47",
+ "name": "details:018376IPE161220200104418105-43-v1:1",
+ "response": {
+  "annual_revenue_brl": 38000000.0,
+  "auction": "Leilão de Transmissão Aneel 02/2019",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "lote 01",
+  "type": "auction_won"
+ }
+}

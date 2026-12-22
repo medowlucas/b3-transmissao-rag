@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 20.49,
+ "key": "7d9050479a7d0ac1e95e54725282d3c07dc99bdf454eda298fa4f8f4a0db9756",
+ "name": "details:020257IPE300520230104507611-72-v1:0",
+ "response": {
+  "event_date": null,
+  "summary": "ONS emitiu os Termos de Liberação (TLs) para as instalações LT Livramento 3 – Santa Maria 3, SE Santa Maria e Compensador Síncrono da SE Livramento 3 do empreendimento Sant’Ana Transmissora de Energia S.A., retroativos às datas de energização das instalações ocorridas em maio de 2023.",
+  "type": "operation_start"
+ }
+}

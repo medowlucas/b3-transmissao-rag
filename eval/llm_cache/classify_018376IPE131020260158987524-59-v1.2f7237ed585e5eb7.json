@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 17.33,
+ "key": "2f7237ed585e5eb70ba4ded0be2ed039ea138240e8210f1975e6f4d156190993",
+ "name": "classify:018376IPE131020260158987524-59-v1",
+ "response": {
+  "events": [
+   {
+    "page": 2,
+    "quote": "A AXIA Energia S.A. (“AXIA Energia”), na qualidade de acionista da ISA Energia Brasil S.A. (“Companhia”), vem, por meio da presente correspondência, em continuidade à carta CTA-VFR-0758/2026, enviada em 20.04.2026, comunicar que, em decorrência de alienações de ações preferenciais (PN) da Companhia realizadas no mercado, sua participação acionária passou para 24,77% em ações preferenciais (PN) e para 2,24% em ações ordinárias (ON), conforme quantidade de ações abaixo:",
+    "type": "other"
+   },
+   {
+    "page": 1,
+    "quote": "A ISA ENERGIA BRASIL S.A. (B3: ISAE3, ISAE4) (“ISA ENERGIA BRASIL”, “Companhia”), em cumprimento ao disposto no artigo 12 da Resolução nº 44 da Comissão de Valores Mobiliários (“CVM”), de 23 de agosto de 2021, comunica aos seus acionistas e ao mercado em geral que, em 09 de outubro de 2026, recebeu correspondência da AXIA Energia S.A. (“AXIA Energia”) informando que passou a deter o total de 5.340.330 ações ordinárias (ISAE3) e 115.202.535 ações preferenciais (ISAE4) de emissão da Companhia.",
+    "type": "other"
+   }
+  ]
+ }
+}

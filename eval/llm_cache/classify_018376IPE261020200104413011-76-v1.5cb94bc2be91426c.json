@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 33.67,
+ "key": "5cb94bc2be91426c5a284b2da8ecfca9eec85898413e4f8659303e88389efa6f",
+ "name": "classify:018376IPE261020200104413011-76-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "projeto tem sido financiado por meio de debêntures emitidas na ISA CTEEP: contou, até o momento, com R$ 21 milhões provenientes da 7ª emissão (IPCA+4,7%a.a.) e R$82 milhões da 8ª emissão (IPCA+3,5%a.a.).",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "A Companhia acredita que a energização deva acontecer nas próximas semanas, com antecipação de 9 meses.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "foi aprovada a proposta de aditivo contratual da IE Tibagi.",
+    "type": "other"
+   }
+  ]
+ }
+}

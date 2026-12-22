@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 12.44,
+ "key": "62f2a8dd13747189a95d71c84ac814bec774efeb5b1ffffd56fdc31b4440c519",
+ "name": "classify:018376IPE011220250151432407-48-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ISA ENERGIA BRASIL S.A. (B3: ISAE3, ISAE4) (“ISA ENERGIA BRASIL”, “Companhia”) informa que recebeu, em 28 de novembro de 2025, carta enviada pelo Banco Nacional de Desenvolvimento Econômico e Social (“BNDES\") formalizando a abstenção da declaração de vencimento antecipado dos contratos de financiamento nº 13.2.1344.1, nº 17.2.0291.1 e nº 21.2.0416.1 celebrados entre a Companhia e o BNDES em razão de eventual descumprimento dos indicadores “Dívida Líquida/EBITDA Ajustado” e/ou “Dívida Líquida/(Dívida Líquida + Patrimônio Líquido)” referentes ao exercício de 2025.",
+    "type": "other"
+   },
+   {
+    "page": 1,
+    "quote": "A Companhia incorreu no custo de R$ 1,1 milhão relacionado à Comissão de Anuência para os contratos supracitados, que possuíam saldo de R$ 695 milhões em 30 de setembro de 2025 e limites de 3,0x e 0,7x, respectivamente, para os indicadores “Dívida Líquida/EBITDA” e “Dívida Líquida/(Dívida Líquida + Patrimônio Líquido)” com medição anual em 31 de dezembro.",
+    "type": "other"
+   },
+   {
+    "page": 1,
+    "quote": "A ISA ENERGIA BRASIL destaca ainda que as condições atuais dos financiamentos serão mantidas, bem como serão cumpridas todas as demais obrigações contratuais.",
+    "type": "other"
+   }
+  ]
+ }
+}

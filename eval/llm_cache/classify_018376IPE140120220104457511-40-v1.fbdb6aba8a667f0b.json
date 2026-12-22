@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.67,
+ "key": "fbdb6aba8a667f0b05d0b87850c5e1b0ef2bf460443cab489743e500ebdb7475",
+ "name": "classify:018376IPE140120220104457511-40-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP” ou “Companhia”), vem comunicar aos seus acionistas e ao mercado em geral que, em 12/01/2022, o Presidente e Membro Efetivo do Conselho de Administração, Sr. Bernardo Vargas Gibsone, apresentou renúncia aos respectivos cargos pelos quais foi eleito.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

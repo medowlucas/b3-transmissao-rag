@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 18.34,
+ "key": "33724db2d34e3c8bccf2222feeed2b576f1cec123b0eda0c46dd108f4220f2c2",
+ "name": "classify:018376IPE030720260198722958-96-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a Companhia está avaliando a possibilidade de realizar uma oferta pública subsequente de distribuição primária de ações preferenciais de sua emissão, a ser realizada no Brasil, destinada exclusivamente a investidores profissionais",
+    "type": "share_offering"
+   },
+   {
+    "page": 2,
+    "quote": "alteração e consolidação do Estatuto Social da Companhia, com o objetivo de: (i) alterar o artigo 4º para refletir a conversão de ações ordinárias em ações preferenciais... (ii) alterar o artigo 5º para aumentar o limite do capital autorizado e permitir a emissão de ações ordinárias e preferenciais independentemente da proporção atualmente existente entre as espécies e classes de ações",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

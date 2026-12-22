@@ -1,0 +1,39 @@
+{
+ "elapsed_s": 27.48,
+ "key": "70c06d805c0dfb39d2b8e28ad3c8d9a0313bf78acdbd4ea3fd81469097ad174c",
+ "name": "classify:021490IPE171020240104558213-24-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Oferta Pública de Distribuição, Sob o Rito de Registro Automático de Distribuição, de Debêntures Simples, Não Conversíveis em Ações, da Espécie Quirografária, da 8ª (Oitava) Emissão, em Série Única, da ALUPAR INVESTIMENTO S.A.",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "emitidas nos termos do “Instrumento Particular de Escritura da 8ª (Oitava) Emissão de Debêntures Simples, Não Conversíveis em Ações, em Série Única, da Espécie Quirografária, para Distribuição Pública, da Alupar Investimento S.A.”",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 2,
+    "quote": "Sobre o Valor Nominal Unitário Atualizado das Debêntures incidirão juros remuneratórios correspondentes a 6,4986% (seis inteiros e quatro mil, novecentos e oitenta e seis décimos de milésimos por cento) ao ano, base 252 (duzentos e cinquenta e dois) Dias Úteis (“Remuneração”), incidentes desde a Data de Início da Rentabilidade ou a Data de Pagamento da Remuneração imediatamente anterior (inclusive), conforme o caso, até a data do efetivo pagamento.",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 3,
+    "quote": "a Emissora se comprometeu a utilizar os recursos obtidos por meio da emissão das Debêntures para (i) pagamento futuro, bem como reembolso de gastos, despesas ou dívidas, incorridos no período de 24 (vinte e quatro) meses que antecedem a data de encerramento da Oferta, relacionados aos Projetos; e (ii) reembolso de despesas já incorridas pela UFV Pitombeira ...",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 3,
+    "quote": "Valor das Debêntures que será destinado ao Projeto UFV Pitombeira: R$155.000.000,00 (cento e cinquenta e cinco milhões de reais).",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 3,
+    "quote": "Percentual dos recursos financeiros necessários ao Projeto UFV Pitombeira em relação às Debêntures: 18,24% (dezoito inteiros e vinte e quatro centésimos por cento).",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

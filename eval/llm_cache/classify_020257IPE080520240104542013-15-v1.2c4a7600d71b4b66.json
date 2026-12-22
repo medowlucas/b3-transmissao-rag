@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 18.88,
+ "key": "2c4a7600d71b4b6640c59d91991a1e193812b2f9a715dcc860e93ad49b1d68f6",
+ "name": "classify:020257IPE080520240104542013-15-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A base de cálculo para distribuição de proventos da Companhia passa a ser o lucro líquido regulatório a partir de 2024.",
+    "type": "dividend_policy"
+   },
+   {
+    "page": 1,
+    "quote": "Para o exercício social de 2024, a proposta de distribuição de proventos será de no mínimo 75% do lucro líquido regulatório.",
+    "type": "dividend_policy"
+   },
+   {
+    "page": 1,
+    "quote": "A partir do exercício social de 2025, a intenção da Companhia é propor a distribuição de proventos entre 90% e 100% do lucro líquido regulatório.",
+    "type": "dividend_policy"
+   }
+  ]
+ }
+}

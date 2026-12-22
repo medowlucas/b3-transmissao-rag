@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 21.67,
+ "key": "3679a57152f73a26b2dc55b240bc40bc8303951db2f15f1c7c0c530c9cb2ea84",
+ "name": "classify:020257IPE231020200104412710-69-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O Conselho de Administração, em reunião realizada nesta data, elegeu o Sr. André Augusto Telles Moreira como Diretor Presidente, o Sr. Erik da Costa Breyer como Diretor Financeiro e de Relações com Investidores e o Sr. Fábio Antunes Fernandes como Diretor de Negócios e Gestão de Participações.",
+    "type": "management_change"
+   },
+   {
+    "page": 1,
+    "quote": "O Sr. Marco Antônio Resende Faria, que estava cumulando interinamente o cargo de Diretor Presidente, permanece como Diretor Técnico e interinamente como Diretor Jurídico e Regulatório",
+    "type": "management_change"
+   },
+   {
+    "page": 1,
+    "quote": "O Sr. Marcus Vinicius do Nascimento permanece interinamente como Diretor de Implantação.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.7,
+ "key": "0f253b20d3feca1e41150e75a9e4e5860fb8eb1e4fb8dc353849caf73477652b",
+ "name": "classify:021490IPE311220180104348011-18-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "mudança dos auditores independentes para a realização de auditoria externa independente da Companhia para o exercício de 2019 e 2020, ficando a cargo da Ernst & Young Auditores Independentes S.S. (“EY”) em substituição à KPMG Auditores Independentes (“KPMG”)",
+    "type": "other"
+   }
+  ]
+ }
+}

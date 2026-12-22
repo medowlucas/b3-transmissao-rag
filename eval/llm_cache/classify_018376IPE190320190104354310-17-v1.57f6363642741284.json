@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 8.28,
+ "key": "57f6363642741284cd77c9d7ce467a4721bc82da31a054029268912ab6b52f73",
+ "name": "classify:018376IPE190320190104354310-17-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“ISA CTEEP”, “Companhia”) vem a público informar que o Diretor Financeiro e de Relações com Investidores, Rinaldo Pecchio Junior, deixa a Companhia no dia de hoje para assumir novos desafios profissionais. O Diretor Presidente, Reynaldo Passanezi Filho, acumula o cargo interinamente.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

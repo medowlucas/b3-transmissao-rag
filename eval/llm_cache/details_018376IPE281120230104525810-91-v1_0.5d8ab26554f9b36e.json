@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 25.65,
+ "key": "5d8ab26554f9b36e0557de9bc747bf8bd481d5bdd35721b75a52f43f44586d6e",
+ "name": "details:018376IPE281120230104525810-91-v1:0",
+ "response": {
+  "event_date": "2023-11-28",
+  "summary": "Entrada em operação integral da IE Itaúnas (Compensador Estático da SE João Neiva 2). O projeto havia iniciado a operação comercial parcial em março de 2023 e agora atinge 90% da Receita Anual Permitida (RAP) de R$ 65,9 milhões (ciclo tarifário 2023/2024). O investimento total foi de aproximadamente R$ 350 milhões, com relação RAP/CAPEX de 18% e financiamento via debêntures verdes de infraestrutura emitidas pela ISA CTEEP. Pendências não impeditivas estão previstas para solução em dezembro de 2023, permitindo o Termo de Liberação Definitivo (TLD).",
+  "type": "operation_start"
+ }
+}

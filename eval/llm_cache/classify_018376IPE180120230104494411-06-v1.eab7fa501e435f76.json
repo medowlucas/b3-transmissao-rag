@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.64,
+ "key": "eab7fa501e435f76b072fc119e98a6e57d99bfd9229001ff98675dd77241f20b",
+ "name": "classify:018376IPE180120230104494411-06-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "os ministros do Tribunal de Contas da União (\"TCU\") decidiram, de forma unânime, em sessão de julgamento realizada em 18 de janeiro de 2023, pela invalidação da relicitação da Subestação Centro (\"SE Centro\", \"CTR\") da ISA CTEEP, objeto do lote 6 do leilão 02/2022",
+    "type": "other"
+   }
+  ]
+ }
+}

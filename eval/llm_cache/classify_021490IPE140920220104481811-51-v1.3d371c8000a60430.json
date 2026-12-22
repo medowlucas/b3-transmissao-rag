@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 23.8,
+ "key": "3d371c8000a60430d1e8c4c897858c84d19a088cbbfa7be1382ae1d70e553af7",
+ "name": "classify:021490IPE140920220104481811-51-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "celebrou o Contrato de Compra e Venda de Ações (\"Contrato\") com a sua controlada FOZ DO RIO CLARO ENERGIA S.A., no qual alienou o controle societário da IJUÍ ENERGIA S.A. (...), mediante a venda de 160.704.291 (...) ações ordinárias nominativas da Ijuí, representativas de 58,85% (...) do capital votante e 51% (...) do capital social total da Ijuí.",
+    "type": "reorganization"
+   },
+   {
+    "page": 1,
+    "quote": "foi exercido pelo FI-FGTS (...) o seu direito para a venda da totalidade das 42.041.590 (...) ações preferenciais nominativas, sem valor nominal, ora detidas pelo FI-FGTS (...), resultando, nesta data, na compra pela Companhia e consequentemente na transferência da totalidade destas ações",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

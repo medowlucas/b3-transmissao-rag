@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 34.66,
+ "key": "5fabdeea017147aff164b7e877b7c1db8c0e9ee3fc11d07de79750ce58fb0afc",
+ "name": "classify:018376IPE020420240104538410-58-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "ALTERAÇÃO NA DIRETORIA DA ISA CTEEP",
+    "type": "management_change"
+   },
+   {
+    "page": 2,
+    "quote": "CHANGE IN ISA CTEEP’S EXECUTIVE BOARD",
+    "type": "management_change"
+   }
+  ]
+ }
+}

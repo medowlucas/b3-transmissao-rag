@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.95,
+ "key": "5d930af36605774fdf4beb8745bfa03468f526984757ccdf2eb192b7f851abfd",
+ "name": "classify:020257IPE030120190104346810-94-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "aprovação pela Superintendência do Desenvolvimento do Nordeste (“SUDENE”), através das Resoluções nº 338/2018 e 339/2018, do pleito de redução fixa de 75% do Imposto de Renda Pessoa Jurídica - IRPJ pelo prazo de 10 anos",
+    "type": "other"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.86,
+ "key": "6a4a45c693dfaf0adcf6743351f3c06c762f8d2c01b7c6dfed55adcb1e7f1e12",
+ "name": "classify:018376IPE230720260107761839-68-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foram aprovados pelo Conselho de Administração da Companhia, em reunião realizada em 23 de julho de 2026, (i) o preço por ação de R$27,00... mediante a emissão de 44.444.444 ações preferenciais...",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

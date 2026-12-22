@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.07,
+ "key": "ec876fe39b9d3b5aabb59a1c58187f02a2ed5f3c95288299a8716f8eef4beac1",
+ "name": "classify:021490IPE120920240104554710-88-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Alupar Peru S.A.C, sagrou-se vencedora do Projeto Runatullo decorrente do Concurso público correspondente ao segundo processo de reatribuição (Reasignación) de projetos de transmissão realizado no Peru em junho de 2024.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

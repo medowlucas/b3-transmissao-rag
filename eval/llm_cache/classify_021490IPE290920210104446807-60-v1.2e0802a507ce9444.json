@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 8.55,
+ "key": "2e0802a507ce9444a1fbe66a8572d75349b23f28931e2481899649985247a671",
+ "name": "classify:021490IPE290920210104446807-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu a Licença de Instalação (“LI”) para implantação da Linha de Transmissão de 500 kV Engenheiro Lechuga – Equador – Boa Vista CD e Subestações Associadas",
+    "type": "license"
+   }
+  ]
+ }
+}

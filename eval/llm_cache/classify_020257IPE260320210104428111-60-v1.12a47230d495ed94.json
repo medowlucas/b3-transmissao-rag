@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.51,
+ "key": "12a47230d495ed94f3adb2a8e8c92b60614f06beaa3b04249e67117bdb89a361",
+ "name": "classify:020257IPE260320210104428111-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Cemig informa que o processo se encontra em fase de identificação e avaliação pela Diretoria da Companhia, com o auxílio de assessores especializados, das alternativas disponíveis para a realização do desinvestimento.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

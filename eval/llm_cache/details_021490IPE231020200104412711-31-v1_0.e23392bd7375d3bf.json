@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 13.7,
+ "key": "e23392bd7375d3bf37686631532aac6f2a0723098e1927541683ddb2c60981a3",
+ "name": "details:021490IPE231020200104412711-31-v1:0",
+ "response": {
+  "event_date": "2020-10-01",
+  "summary": "Início da operação comercial do Trecho composto pela Linha de Transmissão de 500 kV Bom Jesus da Lapa II - Gentio do Ouro II, autorizado pelo ONS a partir de 16 de outubro de 2020 (data mencionada no texto). A data exata do início da operação comercial não foi especificada além do mês e ano (out/20).",
+  "type": "operation_start"
+ }
+}

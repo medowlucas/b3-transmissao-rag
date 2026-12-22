@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 25.07,
+ "key": "486e4f5ca554a33552270df2fc332731f72882744e32322fb5af94ecfe9ac1c6",
+ "name": "classify:020257IPE100620200104399211-13-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "tendo como objeto a aquisição, pela Companhia, (a) de 100% das ações representativas do capital total e votante da São João Transmissora de Energia S.A. e da São Pedro Transmissora de Energia S.A. (“Aquisição de SJT e SPT”), e (b) de 51% das ações representativas do capital total e votante da Triangulo Mineiro Transmissora de Energia S.A. e da Vale do São Bartolomeu Transmissora de Energia S.A. (“Aquisição de TMT e VSB”) ",
+    "type": "reorganization"
+   },
+   {
+    "page": 1,
+    "quote": "o Contrato foi extinto em relação a aquisição desses dois ativos.",
+    "type": "other"
+   }
+  ]
+ }
+}

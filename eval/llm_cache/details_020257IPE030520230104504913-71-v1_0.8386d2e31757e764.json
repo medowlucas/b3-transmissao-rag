@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 14.1,
+ "key": "8386d2e31757e76493e0f1b235b32a975e7b216868b26e5b6effca0bda6c5a4d",
+ "name": "details:020257IPE030520230104504913-71-v1:0",
+ "response": {
+  "event_date": "2023-05-02",
+  "summary": "Energização do trecho LT Livramento 3 – Santa Maria 3 e SE Santa Maria 3 do empreendimento Sant’Ana Transmissora de Energia S.A.",
+  "type": "operation_start"
+ }
+}

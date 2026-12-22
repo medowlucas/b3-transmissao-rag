@@ -1,0 +1,29 @@
+{
+ "elapsed_s": 51.2,
+ "key": "8fab1fd18319b3bca96e62e0f7ee75fd2a62cefcfe834f65406419a6a4c0be37",
+ "name": "classify:020257IPE090520190104359410-69-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve a Licença de Instalação (“LI”) expedida pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (“IBAMA”) referente às instalações da Interligação Elétrica Paraguaçu S.A. (“Paraguaçu\")",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "a LI expedida pelo Instituto Ambiental do Paraná (“IAP”) referente às instalações da Subestação Paranavaí Norte de 230/138 kV da Interligação Elétrica Ivaí S.A. (“Ivaí\")",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "Paraguaçu é o empreendimento em construção do lote 3 do leilão de transmissão nº 013/2015 (parte 2), realizado em outubro de 2016.",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "Ivaí é o empreendimento em construção do lote 1, do leilão de transmissão nº 005/2016, realizado em abril de 2017.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

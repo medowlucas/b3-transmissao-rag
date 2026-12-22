@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.8,
+ "key": "1b6ce1edc8bf2e6614f01ed4d7c3c04813571885f10578d974e0fa38ef7d8f69",
+ "name": "classify:020257IPE090120190104347411-21-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a redução de capital da ATE III foi efetuada hoje por meio da restituição de capital no valor de R$ 140.000.000,00 (cento e quarenta milhões de reais) à Taesa.",
+    "type": "other"
+   }
+  ]
+ }
+}

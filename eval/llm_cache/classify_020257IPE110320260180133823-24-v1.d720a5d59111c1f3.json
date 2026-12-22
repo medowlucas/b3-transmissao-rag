@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.66,
+ "key": "d720a5d59111c1f3feb584be7484dc7a4f3ab91c21d98cf24ed4dfd50dae30b3",
+ "name": "classify:020257IPE110320260180133823-24-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Com esta energização, a ATE III passa a receber uma Receita Anual Permitida (\"RAP\") adicional de aproximadamente R$ 6,7 milhões (referente ao ciclo 2025-2026), adicionado de PIS/COFINS, com efeitos retroativos a partir de 4 de março de 2026.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

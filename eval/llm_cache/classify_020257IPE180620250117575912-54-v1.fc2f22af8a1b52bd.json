@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.09,
+ "key": "fc2f22af8a1b52bde068e048f71d219ba061f2414553e3645c756652b864d51f",
+ "name": "classify:020257IPE180620250117575912-54-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "ONS emitiu o Termo de Liberação Definitivo referente à energização da LT 230 kV Abdon Batista – Videira C1 e C2, referente à conclusão da instalação da concessão Pitiguari Transmissora de Energia Elétrica S.A. (\"Pitiguari\").",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

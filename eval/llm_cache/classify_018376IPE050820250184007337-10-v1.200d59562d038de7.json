@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.53,
+ "key": "200d59562d038de7d9035087cd68bef330b4d466bf649a4ff0a7eddaa201991c",
+ "name": "classify:018376IPE050820250184007337-10-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais (“IBAMA”), a Licença de Instalação (“LI”) do trecho de 500 kV da linha de transmissão Barra II - Correntina - Arinos 2 e da subestação Correntina do projeto Serra Dourada.",
+    "type": "license"
+   }
+  ]
+ }
+}

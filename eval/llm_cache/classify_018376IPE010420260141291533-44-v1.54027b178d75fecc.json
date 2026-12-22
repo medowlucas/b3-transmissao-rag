@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.08,
+ "key": "54027b178d75fecc7372ac128160b8955f689c1acb67870e515471e07e4a3f7d",
+ "name": "classify:018376IPE010420260141291533-44-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "OFERTA PÚBLICA DE DISTRIBUIÇÃO DA 22ª (VIGÉSIMA SEGUNDA) EMISSÃO DE DEBÊNTURES SIMPLES, NÃO CONVERSÍVEIS EM AÇÕES, DA ESPÉCIE QUIROGRAFÁRIA, EM 2 (DUAS) SÉRIES, PARA DISTRIBUIÇÃO PÚBLICA",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

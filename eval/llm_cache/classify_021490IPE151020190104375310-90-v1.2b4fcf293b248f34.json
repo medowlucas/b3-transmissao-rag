@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 10.94,
+ "key": "2b4fcf293b248f34c8f2605fa3f9667061fefd2ad333bc661645f6cc5decd08f",
+ "name": "classify:021490IPE151020190104375310-90-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "em 15 de outubro de 2019, o Conselho de Administração da Companhia aprovou a realização da 7ª (sétima) emissão de debêntures simples, não conversíveis em ações, em até 2 (duas) séries",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 2,
+    "quote": "Foi atribuído à Emissão, na data de hoje, a classificação de risco “AAA” pela Fitch Ratings.",
+    "type": "other"
+   }
+  ]
+ }
+}

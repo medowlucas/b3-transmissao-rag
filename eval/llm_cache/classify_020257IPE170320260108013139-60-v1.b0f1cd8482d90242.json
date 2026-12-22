@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 20.96,
+ "key": "b0f1cd8482d902421bc9711b5e86c403fa02db5f6d67e45fe787ece4b668accc",
+ "name": "classify:020257IPE170320260108013139-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "ONS emitiu os Termos de Liberação referentes à energização da SE Santa Luzia III (pátios de 500, 230 e 138 kV) e seccionamento da LT Açailândia – Miranda II C1 de 500 kV na concessão Tangará Transmissora de Energia Elétrica S.A.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "Tangará é um empreendimento referente ao lote 3 do leilão de transmissão nº 02/2022, realizado em dezembro de 2022, 100% controlado pela TAESA.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

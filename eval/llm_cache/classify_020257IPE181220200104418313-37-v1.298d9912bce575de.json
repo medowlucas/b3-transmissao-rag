@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 21.02,
+ "key": "298d9912bce575deae1795a24bd03aa8c84ba1d4b38856c09f42cfd5e98aea62",
+ "name": "classify:020257IPE181220200104418313-37-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "assinaram o 4º Aditamento ao Acordo de Acionistas da Taesa (\"Aditamento\"). O Aditamento trata das alterações no Estatuto Social relativas à composição do Conselho de Administração da Companhia e à mudança da alçada na aprovação de associação da Companhia e/ou suas controladas com outras sociedades, além da adequação do texto sobre aprovação de matérias com quórum qualificado, esclarecimentos a respeito do processo de headhunting para reeleição e criação de Diretoria, e exclusão de cláusula alusiva a destituição de membro da Diretoria da Companhia.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 25.22,
+ "key": "e3ffcbbbc7aadd74db1a74cb1a95a38163fd257da5eef00db840efc247feadb1",
+ "name": "classify:020257IPE090120240104530011-27-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concedida a Licença Ambiental Unificada (LAU) pela Secretária de Estado do Meio Ambiente e Recursos Naturais (SEMA) para a SE Encruzo Novo, referente às instalações da Concessão Tangará Transmissora de Energia Elétrica S.A. (\"Tangará\").",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "foram também concedidas duas Licenças Prévias (LP), uma pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA) para LT 230kV Açailândia-Dom Eliseu II e a outra emitida pela SEMA/MA para a LT 230kV Encruzo Novo - Santa Luzia III, referentes também às instalações da concessão Tangará.",
+    "type": "license"
+   }
+  ]
+ }
+}

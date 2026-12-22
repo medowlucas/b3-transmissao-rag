@@ -1,0 +1,29 @@
+{
+ "elapsed_s": 38.44,
+ "key": "6cde5e5d067941b835a3ff1d75434fbda309fc37ce195acb393cabfcda34521c",
+ "name": "classify:021490IPE160520190104360111-08-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a Agência Nacional de Energia Elétrica – ANEEL, através dos despachos nº 1315 e 1316, datados de 15 de maio de 2019, aprovou a aquisição de 49% (quarenta e nove por cento) de participação societária na Transmissora Matogrossense de Energia S.A. (“TME”) e na Amazônia – Eletronorte Transmissora de Energia S.A. (“AETE\")",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "por conta da adjudicação, constituiu a APAETE",
+    "type": "reorganization"
+   },
+   {
+    "page": 2,
+    "quote": "venda de 35% (trinta e cinco por cento) do capital social total da TME",
+    "type": "share_offering"
+   },
+   {
+    "page": 2,
+    "quote": "aquisição de 10,76% do capital social total detido pela Alubar Energia S.A.",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

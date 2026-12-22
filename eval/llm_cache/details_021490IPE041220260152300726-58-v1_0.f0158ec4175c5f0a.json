@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 14.69,
+ "key": "f0158ec4175c5f0ac3b83f2ec676c20a4d4c7c17aa608cec5e1c7d472d060041",
+ "name": "details:021490IPE041220260152300726-58-v1:0",
+ "response": {
+  "event_date": "2026-11-29",
+  "summary": "energizou a última etapa do Reforço das Instalações (RBNI) referente à substituição dos quatro Bancos de Capacitores Série (BCS) de 500 kV",
+  "type": "operation_start"
+ }
+}

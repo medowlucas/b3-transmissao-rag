@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.31,
+ "key": "c83e14ab242283bc858c2f3263a7009efa840a880958eb4c972f1037171141eb",
+ "name": "classify:018376IPE220420260124113431-84-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Início da operação comercial do projeto Jacarandá ao obter do Operador Nacional do Sistema Elétrico (“ONS”), em 17 de abril de 2026, o Termo de Liberação Definitivo (“TLD”) de sua operação com recebimento retroativo à 11 de abril de 2026.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "arrematado no Leilão de Transmissão nº 01/2022 da Agência Nacional de Energia Elétrica (“ANEEL”)",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

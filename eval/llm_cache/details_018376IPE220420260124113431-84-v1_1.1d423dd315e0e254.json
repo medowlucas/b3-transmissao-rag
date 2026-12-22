@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 11.81,
+ "key": "1d423dd315e0e254eeba19bb4732c18deae3e75d928b2372085cfa291769479b",
+ "name": "details:018376IPE220420260124113431-84-v1:1",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "Leilão de Transmissão nº 01/2022 da Agência Nacional de Energia Elétrica (ANEEL)",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": null,
+  "type": "auction_won"
+ }
+}

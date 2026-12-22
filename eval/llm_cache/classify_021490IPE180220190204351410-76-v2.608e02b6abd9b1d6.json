@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.13,
+ "key": "608e02b6abd9b1d6251c4fe6e8abbca443d215c3f0a38891d7766e3c84a20495",
+ "name": "classify:021490IPE180220190204351410-76-v2",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu a Licença de Instalação (LI) da Linha de Transmissão de 500 kV, com extensão de 186 km, Juazeiro III – Ourolândia II, do Instituto do Meio Ambiente e Recursos Hídricos (INEMA), segundo a Portaria nº 17.809, de 15 de fevereiro de 2019",
+    "type": "license"
+   }
+  ]
+ }
+}

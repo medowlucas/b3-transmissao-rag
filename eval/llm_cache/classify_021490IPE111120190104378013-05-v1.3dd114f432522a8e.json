@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.35,
+ "key": "3dd114f432522a8e019d5069fcda6a5ab7c016a7514430ce93ae41a0855f660f",
+ "name": "classify:021490IPE111120190104378013-05-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "emissão de debêntures simples, não conversíveis em ações, em até 2 (duas) séries, da espécie quirografária, da Companhia (“Emissão” e “Debêntures”, respectivamente), a qual, dentre outras alterações, passará a ser composta por até 675.000 (seiscentas e setenta e cinco mil) Debêntures, com valor total da emissão de até R$675.000.000,00 (seiscentos e setenta e cinco milhões de reais).",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

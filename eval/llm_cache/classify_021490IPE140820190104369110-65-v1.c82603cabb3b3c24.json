@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.91,
+ "key": "c82603cabb3b3c2426ecc4d5292cb19f66e1b88eeda5852a0ecbcd189e0455f3",
+ "name": "classify:021490IPE140820190104369110-65-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concluiu, na data de hoje, a aquisição de 10,76% do capital social total da Amazônia – Eletronorte Transmissora de Energia S.A. (“AETE”), detidos pela Alubar Energia S.A. (“Alubar”)",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

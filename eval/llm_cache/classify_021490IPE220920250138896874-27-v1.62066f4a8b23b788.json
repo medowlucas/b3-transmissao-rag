@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.83,
+ "key": "62066f4a8b23b78842e223caf1160c8649ad95efa61bdf432f85109054da453b",
+ "name": "classify:021490IPE220920250138896874-27-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Alupar Peru S.A.C, sagrou-se vencedora do Grupo 3 do leilão de Adjudicação de 4 projetos de transmissão realizado no Peru.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

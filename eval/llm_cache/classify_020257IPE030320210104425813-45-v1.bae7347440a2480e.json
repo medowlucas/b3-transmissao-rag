@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 29.07,
+ "key": "bae7347440a2480ee3fb5efb9ab0736fd0b2a0a778ecf0f0b13a61380ee1c9c8",
+ "name": "classify:020257IPE030320210104425813-45-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Miranca e Mariana entraram em operação em novembro de 2019 e maio de 2020, respectivamente.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

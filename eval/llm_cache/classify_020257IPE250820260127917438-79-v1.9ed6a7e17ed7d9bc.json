@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 19.7,
+ "key": "9ed6a7e17ed7d9bcbb8780505d30fa7e3adcfc5a87d21ad63efc5dcc54139868",
+ "name": "classify:020257IPE250820260127917438-79-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Com esta energização, a São Pedro passa a receber uma RAP adicional de aproximadamente R$ 5,8 milhões (referente ao ciclo 2026-2027), já acrescida de PIS/COFINS, equivalente a 100% da RAP autorizada para este Reforço, com efeitos retroativos entre 14 e 21 de agosto de 2026.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

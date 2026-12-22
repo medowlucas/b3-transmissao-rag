@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 22.75,
+ "key": "65d3c27032e1321b3f84ad0dca3bcece9f9b8a835f8349c75d2be0fc360d0adc",
+ "name": "details:021490IPE090520240104542105-79-v1:0",
+ "response": {
+  "event_date": "2024-05-08",
+  "summary": "Recebimento do Termo de Liberação Definitivo (TLD) pelo ONS, autorizando o recebimento de receita a partir de 08 de maio de 2024.",
+  "type": "operation_start"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 20.18,
+ "key": "64bb7671cd82fee1a79fda07d66be15af2717995865b33914a2d7c25d4fa5774",
+ "name": "classify:020257IPE030620260161037705-89-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "energização da LT 525 kV Bateias - Curitiba Leste C1 e C2",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "empreendimento referente ao lote 1 do leilão de transmissão nº 02/2022",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.51,
+ "key": "9e26d39157d0e65b7eb5ff2124f712f018b4596712bbe15e9325ee35c6503560",
+ "name": "classify:020257IPE130220190104350911-28-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "celebrou com a Centrais Elétricas Brasileiras S.A. (“Eletrobras”), nesta data, o Contrato de Compra e Venda de Ações e Outras Avenças (“Contrato”), tendo por objeto as ações detidas pela Eletrobras no capital total da Companhia Transirapé de Transmissão S.A. (“Transirapé”), da Companhia Transleste de Transmissão S.A. (“Transleste\") e da Companhia Transudeste de Transmissão S.A. (“Transudeste\") (todas, em conjunto, denominadas \"Transmineiras\" e a \"Aquisição\").",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

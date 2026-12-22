@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 21.94,
+ "key": "af4cd09cd4de28cd1afcd26cee54677c854c0defa4f35f8a21435ced056daf35",
+ "name": "classify:020257IPE300720210104440712-37-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O TCE-MG indeferiu o pedido de liminar que pleiteava a suspensão do processo de desinvestimento da Cemig na Transmissora Aliança de Energia Elétrica S.A. (\"Taesa\"), bem como revogou a recomendação anterior para que a Cemig se abstivesse de realizar qualquer ato concernente à alienação das ações da Taesa.",
+    "type": "other"
+   }
+  ]
+ }
+}

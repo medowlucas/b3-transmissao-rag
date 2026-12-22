@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.62,
+ "key": "98d5070ec4008d9ab81b7abf40cc71b6a4c2597232f984e14f1c6895b09d47b1",
+ "name": "classify:018376IPE300120260131534314-43-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "OFERTA PÚBLICA DE DISTRIBUIÇÃO DA 21ª (VIGÉSIMA PRIMEIRA) EMISSÃO DE DEBÊNTURES SIMPLES, NÃO CONVERSÍVEIS EM AÇÕES, DA ESPÉCIE QUIROGRAFÁRIA, EM ATÉ 3 (TRÊS) SÉRIES, PARA DISTRIBUIÇÃO PÚBLICA",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

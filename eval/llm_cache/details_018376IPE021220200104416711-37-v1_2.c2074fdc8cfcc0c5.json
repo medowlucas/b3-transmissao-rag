@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 13.93,
+ "key": "c2074fdc8cfcc0c52688dcb95786e480ebad2337edf3300dec12b8e7718ea295",
+ "name": "details:018376IPE021220200104416711-37-v1:2",
+ "response": {
+  "event_date": "2020-04-01",
+  "summary": "A linha da PBTE conecta 2 subestações da ISA CTEEP (Bandeirantes e Piratininga 2) e entrou em operação em abril de 2020.",
+  "type": "operation_start"
+ }
+}

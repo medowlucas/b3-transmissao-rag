@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 10.81,
+ "key": "7c750dac25dd6c1699a156732f55288c918cc9d2c88060cd7da55a6f582e7f4e",
+ "name": "classify:018376IPE171120250186789875-81-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "início da operação comercial do Bloco 1 do projeto Piraquê que pertence à Companhia com antecipação de 22 meses em relação ao prazo estabelecido pela Agência Nacional de Energia Elétrica (“ANEEL”)",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "construção é integralmente financiada por debêntures verdes de infraestrutura",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

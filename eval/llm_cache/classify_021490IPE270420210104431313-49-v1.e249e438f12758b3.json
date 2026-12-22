@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 25.38,
+ "key": "e249e438f12758b39525dc07778098490e2a2999ffcddeb9f9a6437a6652f75b",
+ "name": "classify:021490IPE270420210104431313-49-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "atingiram participação relevante de 8,35% das ações preferenciais existentes (\"ALUP4\") de emissão da Companhia, equivalentes a 23.552.130 ações desta espécie, passando a deter 11.776.065 units (\"ALUP11\").",
+    "type": "other"
+   },
+   {
+    "page": 2,
+    "quote": "ADQUIRIRAM 10.990.600 units (ALUP11) equivalente a 21.981.200 ações preferenciais da Companhia (ALUP4) e DERAM EM EMPRÉSTIMO 40.000 units (ALUP11) equivalente a 80.000 ações preferenciais (ALUP4) de emissão da Companhia, passando a deter, no fechamento do dia 22 de abril de 2021, o total de 11.776.065 units (ALUP11) equivalente a 23.552.130 ações preferenciais da Companhia (ALUP4), equivalente a 8,35% do total de ações preferenciais de emissão da Companhia.",
+    "type": "other"
+   }
+  ]
+ }
+}

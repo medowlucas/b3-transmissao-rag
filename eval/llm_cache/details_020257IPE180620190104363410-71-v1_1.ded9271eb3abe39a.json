@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 10.77,
+ "key": "ded9271eb3abe39ad150d310e005b962b7d9660f8d6cc92c0c00fda76982edc5",
+ "name": "details:020257IPE180620190104363410-71-v1:1",
+ "response": {
+  "annual_revenue_brl": null,
+  "auction": "005/2016",
+  "capex_brl": null,
+  "discount_pct": null,
+  "lot": "lote 1",
+  "type": "auction_won"
+ }
+}

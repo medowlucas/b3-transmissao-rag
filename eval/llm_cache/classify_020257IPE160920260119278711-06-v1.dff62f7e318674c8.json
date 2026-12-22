@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.56,
+ "key": "dff62f7e318674c8dae00836e57281a2ea66b5bd38fc281981639358673deedb",
+ "name": "classify:020257IPE160920260119278711-06-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Transmissora Aliança de Energia Elétrica S.A. ... elegeu a Sra. Andrea Marques de Almeida como Presidente do Conselho de Administração da TAESA.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.16,
+ "key": "d0d50e708b49f92c70137bbe2c3f5c4fdd0e8c04e932b45ddeeb372f242ec180",
+ "name": "classify:021490IPE140220220104460611-29-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ALUPAR INVESTIMENTO S.A. (“Companhia” ou “Alupar”), compania aberta, registrada na CVM sob o nº 2149-0, em atendimento ao disposto no artigo 157, parágrafo 4º da Lei nº 6.404 de 15 de dezembro de 1976 (“Lei das Sociedades por Ações”) e às disposições da Instrução CVM nº 44, de 23 de agosto de 2021, em complemento ao Fato Relevante divulgado pela Companhia em 21 de março de 2017, informa aos seus acionistas e ao mercado em geral que, nesta data, exerciu a opção de compra de 30% das ações subscritas e integralizadas pelo Perfin Apollo Energia Fundo de Investimento em Participações em Infraestrutura, da controlada Transmissora Paraiso de Energia S.A. (“TPE”), desta forma, a Alupar aumenta sua participação dos atuais 51,00% para 65,70%.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

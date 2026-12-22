@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 20.71,
+ "key": "1330c9bc6e59e9a8ce4a5b1c67921e389596bac1cc30f188cbc0c227089c55fd",
+ "name": "details:018376IPE031120250175891588-25-v1:0",
+ "response": {
+  "event_date": "2025-10-30",
+  "summary": "Início da operação comercial do projeto Riacho Grande, com antecipação de 5 meses em relação ao prazo estabelecido pela ANEEL. A ISA ENERGIA BRASIL passou a operar e ser remunerada pelo lote 7 do leilão de transmissão 01/2020 após obter o Termo de Liberação Definitivo (TLD) do ONS em 30 de outubro de 2025, com recebimento retroativo à 23 de outubro de 2025.",
+  "type": "operation_start"
+ }
+}

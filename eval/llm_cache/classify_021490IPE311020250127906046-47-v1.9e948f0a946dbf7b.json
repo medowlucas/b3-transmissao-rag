@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.35,
+ "key": "9e948f0a946dbf7bddb3cca3ca2d2c84f7160d24df540a9eb57e55c8b3bc2e02",
+ "name": "classify:021490IPE311020250127906046-47-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Com a energização da Fase I, a TECP antecipou em 11 meses o prazo previsto no Plano de Negócios (junho de 2026)",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.61,
+ "key": "3350e385bc03333673e15eddcc4ef8c7bc4dca7c7b3c8b90a5cca066e6a85209",
+ "name": "classify:018376IPE191120190104378805-11-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a Companhia submeteu à CVM o pedido de registro de oferta pública de distribuição de, inicialmente, 400.000 (quatrocentas mil) debêntures simples, não conversíveis em ações, da espécie quirografária, em até 4 (quatro) séries",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 2,
+    "quote": "poderão ser emitidas pela Companhia até a data de conclusão do Procedimento de Bookbuilding (\"Opção de Debêntures Adicionais\")",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

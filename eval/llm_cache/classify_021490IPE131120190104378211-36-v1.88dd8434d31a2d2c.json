@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 10.8,
+ "key": "88dd8434d31a2d2cd4436ccf8d8c78225528af70c02a4c36f63e4594facb2c7d",
+ "name": "classify:021490IPE131120190104378211-36-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concluiu, nesta data, a transferência da totalidade das ações, correspondente a 49% do capital social total da Sociedade de Propósito Específico Transmissora Matogrossense de Energia S.A. (“TME”), detidas pela Centrais Elétricas Brasileiras – Eletrobrás (“Eletrobrás”)...",
+    "type": "reorganization"
+   },
+   {
+    "page": 1,
+    "quote": "celebrou o Contrato de Compra e Venda de Ações com a Apollo 15 Participações S.A. (“APOLLO 15\") para venda de 35% do capital social total da TME...",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

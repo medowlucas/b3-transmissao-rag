@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 12.55,
+ "key": "ae8ebff10b6147ba0b77d8c8acc5c5d0323732caff8f14620a783e3724af37e8",
+ "name": "classify:021490IPE121120260176323179-85-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A BlackRock declarou que o objetivo das participações societárias acima mencionadas é estritamente de investimento, não objetivando alteração do controle acionário ou da estrutura administrativa da Companhia...",
+    "type": "other"
+   },
+   {
+    "page": 2,
+    "quote": "A BlackRock, Inc. (...), informar que alienou certificados de depósito de ações de emissão da Alupar Investimento S.A. (...) sendo que, em 09 de novembro de 2026, suas participações, de forma agregada, passaram a ser de...",
+    "type": "other"
+   }
+  ]
+ }
+}

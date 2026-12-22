@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 4.67,
+ "key": "0ead426139fd765b33e4a368afad7f9b0a24fc334b56d637eb283ba937d4ab6a",
+ "name": "classify:020257IPE221020240104558711-33-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "O Conselho de Administração, em reunião realizada no dia 16 de outubro de 2024, elegeu o Sr. Jell Lima de Andrade como novo Diretor de Implantação da Companhia, que tomará posse do cargo no dia 18 de novembro de 2024.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

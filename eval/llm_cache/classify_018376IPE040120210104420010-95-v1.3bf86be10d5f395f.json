@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 8.5,
+ "key": "3bf86be10d5f395fb372a450c3346063a94b9f15a8408e1623aabde05e644a40",
+ "name": "classify:018376IPE040120210104420010-95-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Obtenção de Licença de Instalação do projeto Biguaçu",
+    "type": "license"
+   }
+  ]
+ }
+}

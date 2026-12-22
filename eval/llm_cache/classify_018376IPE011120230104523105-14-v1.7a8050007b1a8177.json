@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 15.77,
+ "key": "7a8050007b1a817702569c0520b2f272793111d336ca849f680e7f370cb73643",
+ "name": "classify:018376IPE011120230104523105-14-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Eletrobras planeja para esta semana anunciar a oferta em que venderá sua participação na transmissora ISA Cteep",
+    "type": "share_offering"
+   },
+   {
+    "page": 2,
+    "quote": "lançar a oferta pública após a divulgação do resultado referente ao terceiro trimestre da 1SA Cteep",
+    "type": "share_offering"
+   },
+   {
+    "page": 3,
+    "quote": "análise e estruturação de opções de desinvestimento da participação societária minoritária na Companhia, que poderá ser implementada via uma oferta pública de distribuição secundária de ações preferenciais de emissão da ISA CTEEP",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

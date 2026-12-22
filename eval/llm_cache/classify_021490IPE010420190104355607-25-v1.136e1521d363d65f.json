@@ -1,0 +1,44 @@
+{
+ "elapsed_s": 31.32,
+ "key": "136e1521d363d65fd9c92a61237969625dd03116f66ff896b189d4feafbecb6b",
+ "name": "classify:021490IPE010420190104355607-25-v1",
+ "response": {
+  "events": [
+   {
+    "page": 4,
+    "quote": "Os Parques Eólicos Energia dos Ventos I, II, III, IV e X obtiveram autorização para início da operação comercial, conforme Despacho da ANEEL, publicado no Diário Oficial de 24 de dezembro de 2018.",
+    "type": "operation_start"
+   },
+   {
+    "page": 5,
+    "quote": "Concluiu as captações de recursos de longo prazo de suas controlada ETB e controlada indireta EDTE, através da Emissão de Debêntures Simples, Não Conversíveis em Ações, em Série Única, da Espécie Quirografária, com Garantia Adicional Fidejussória, para Distribuição Pública com Esforços Restritos, no âmbito do artigo 2º da Lei nº 12.431, de 24 de junho de 2011, conforme alterada (“Lei 12.431”).",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 6,
+    "quote": "09/01/2019 – Emissão Licença de Instalação da EDTE",
+    "type": "license"
+   },
+   {
+    "page": 6,
+    "quote": "16/01/2019 – Emissão Licença Prévia ESTE",
+    "type": "license"
+   },
+   {
+    "page": 6,
+    "quote": "16/02/2019 - Licença de Instalação ETB (Juazeiro III – Ourolândia II)",
+    "type": "license"
+   },
+   {
+    "page": 6,
+    "quote": "13/03/2019 – Emissão Licença de Operação da ETAP",
+    "type": "license"
+   },
+   {
+    "page": 6,
+    "quote": "14/03/2019 - Licença de Instalação ETB (Bom Jesus da Lapa II – Gentio do Ouro II)",
+    "type": "license"
+   }
+  ]
+ }
+}

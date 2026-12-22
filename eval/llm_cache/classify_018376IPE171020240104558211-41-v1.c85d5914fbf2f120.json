@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 26.46,
+ "key": "c85d5914fbf2f120bf74c02fc8087802e30c05f04152919d4db3d5d02a15c34f",
+ "name": "classify:018376IPE171020240104558211-41-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve da Companhia Ambiental do Estado de São Paulo (“CETESB”), órgão da Secretaria de Estado de Meio Ambiente, Infraestrutura e Logística do Governo do Estado de São Paulo, as Licenças Ambiental Prévia e de Instalação da Subestação Água Azul, do Projeto Jacarandá",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "empreendimento conquistado no Lote 6 do Leilão de Transmissão nº 01/2022, realizado em junho de 2022 pela ANEEL",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

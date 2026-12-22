@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.77,
+ "key": "60c33cf07398952a5bfb61b3e22f4689252f9f057840123d436169979e0aaac3",
+ "name": "classify:020257IPE060520220104468710-92-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Com isso, a concessão Aimorés entrou em operação comercial, passando a adicionar o valor de R$ 43,7 milhões de RAP para a Companhia de acordo com o ciclo RAP 2021-2022.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

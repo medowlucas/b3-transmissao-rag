@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.11,
+ "key": "a11810353013d68577fc271ee6b3d22691aec2f667b040414976c442337f7da9",
+ "name": "classify:018376IPE310820210104443910-93-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "as acionistas aprovaram a incorporação das empresas SF Energia e PBTE pela ISA CTEEP.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

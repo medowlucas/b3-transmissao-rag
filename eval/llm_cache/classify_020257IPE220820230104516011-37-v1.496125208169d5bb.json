@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.4,
+ "key": "496125208169d5bb75f12b1510bf2bc2235678bdb4dedf151affca8bab3f3c03",
+ "name": "classify:020257IPE220820230104516011-37-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concedeu a Licença Prévia (\"LP\") para o trecho da LT 525kV Bateias – Curitiba Leste (C1/C2), com extensão aproximada de 75 km, incluindo as obras de ampliação das Subestações SE Bateias e SE Curitiba Leste a serem interligadas",
+    "type": "license"
+   }
+  ]
+ }
+}

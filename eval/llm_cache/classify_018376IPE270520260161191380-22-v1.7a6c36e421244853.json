@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.11,
+ "key": "7a6c36e421244853cab3dc116741ff64cee293c621e36f5fc1012d31dd996bcf",
+ "name": "classify:018376IPE270520260161191380-22-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Obtenção de Licença de Instalação - Projeto Serra Dourada (Bloco 2)",
+    "type": "license"
+   }
+  ]
+ }
+}

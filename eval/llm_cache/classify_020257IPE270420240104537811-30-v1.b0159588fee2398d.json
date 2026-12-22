@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 17.21,
+ "key": "b0159588fee2398dd0e4abf41122a154b2d469b446c153938601526bc294b412",
+ "name": "classify:020257IPE270420240104537811-30-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Na ocasião, os debenturistas anuíram previamente com a incorporação, pela Companhia, da Miracema Transmissora de Energia Elétrica S.A., inscrita no CNPJ sob o nº 24.944.194/0001-41 (\"Miracema\" e \"Incorporação\", respectivamente).",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

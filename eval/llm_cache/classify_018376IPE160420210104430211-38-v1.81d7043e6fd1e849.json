@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.31,
+ "key": "81d7043e6fd1e849d4bafad07aa59eeaab2849be0e42e1f157653b505f9d3301",
+ "name": "classify:018376IPE160420210104430211-38-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "emissão de notas promissórias comerciais, em série única, da Companhia (“Emissão” e “Notas Comerciais”, respectivamente). Serão emitidas 800 (oitocentas) Notas Comerciais, com valor nominal unitário de R$ 1.500.000,00 (um milhão e quinhentos mil reais)...",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

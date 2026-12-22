@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.86,
+ "key": "8035b9182f3e156b569d24eb46756c13610bb871e15e94f7ab78e0600a0da34d",
+ "name": "classify:021490IPE310720200104404310-85-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "obteve, em 24 de julho de 2020, autorização para início da operação comercial do Trecho composto pela Linha de Transmissão de 500 kV Juazeiro III – Ourolândia II",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "O projeto contou com a emissão de debêntures no montante de R$ 715,0 milhões, no âmbito da Lei nº 12.431, de junho de 2011",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.0,
+ "key": "a24c24d8902d1ce1e9cd9a10b806ef63b7607c8f26b90747d81fcd244b0f114f",
+ "name": "classify:021490IPE150420210104430112-48-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ALUPAR INVESTIMENTO S.A. (“Companhia”), sociedade por ações... realizou na data de hoje, conforme data de vencimento prevista na escritura, a quitação da 6ª Emissão de Debêntures Simples...",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

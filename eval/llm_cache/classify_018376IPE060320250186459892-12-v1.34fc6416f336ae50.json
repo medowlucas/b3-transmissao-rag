@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.97,
+ "key": "34fc6416f336ae50b0052fe8e5bec627ded0c0827b7bcab62f770f6dac57dd97",
+ "name": "classify:018376IPE060320250186459892-12-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ISA ENERGIA BRASIL S.A. ... comunica aos seus acionistas e ao mercado em geral que, em 6 de março de 2026, o Presidente e Membro Efetivo do Conselho de Administração, Sr. Jorge Andrés Carrillo Cardoso, apresentou renúncia aos respectivos cargos...",
+    "type": "management_change"
+   }
+  ]
+ }
+}

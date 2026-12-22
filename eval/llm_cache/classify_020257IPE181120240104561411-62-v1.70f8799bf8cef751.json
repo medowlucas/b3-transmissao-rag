@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.09,
+ "key": "70f8799bf8cef751d019a64795cc42134a717434a628fd3a7b6de1b2649609ed",
+ "name": "classify:020257IPE181120240104561411-62-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (\"IBAMA\") concedeu a Licença de Instalação (\"LI\") para a LT 230 kV Açailândia – Dom Eliseu II, referentes às instalações da Concessão Tangará Transmissora de Energia Elétrica S.A. (\"Tangará\").",
+    "type": "license"
+   }
+  ]
+ }
+}

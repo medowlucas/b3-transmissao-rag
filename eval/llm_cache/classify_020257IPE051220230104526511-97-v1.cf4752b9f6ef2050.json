@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 25.42,
+ "key": "cf4752b9f6ef205031854273b02f381a152c112cd73b88c36844490c5af0cf7a",
+ "name": "classify:020257IPE051220230104526511-97-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concedeu a Licença Prévia (\"LP\") para Subestação Santa Luzia III, referentes às instalações da concessão Tangará Transmissora de Energia Elétrica S.A. (\"Tangará\")",
+    "type": "license"
+   }
+  ]
+ }
+}

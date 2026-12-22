@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.48,
+ "key": "c75a650b55df623525a83e40d9210ea4b0c5e78a36c3c6f7eb5dc8927cc18636",
+ "name": "classify:018376IPE220420210104430811-39-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ANEEL aplicou o reperfilamento do componente financeiro do RBSE (\"Medida\") conforme Nota Técnica nº 068/2021 mantendo-se os critérios anteriormente estabelecidos na Resolução Normativa ANEEL nº 762/2017.",
+    "type": "other"
+   }
+  ]
+ }
+}

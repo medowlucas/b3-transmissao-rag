@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.04,
+ "key": "9e6306d17d01c78cbbc28608bbb093befbec7dce1c9ae3c668b2c0ea0b58f5ed",
+ "name": "classify:021490IPE090120190104347410-84-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu a Licença de Instalação (LI) do Instituto do Meio Ambiente e Recursos Hídricos (INEMA), segundo a Portaria nº 17.646, de 8 de janeiro de 2019",
+    "type": "license"
+   }
+  ]
+ }
+}

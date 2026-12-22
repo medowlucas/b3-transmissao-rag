@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.17,
+ "key": "34d7fc41e62bf37fdc2fa8a0450513a9665aa13d318cb9251ca3e69d74fb90a4",
+ "name": "classify:018376IPE300620200104401211-37-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi aprovado hoje, pela Agência Nacional de Energia Elétrica (“ANEEL”; “regulador”), o resultado da Consulta Pública nº 22/2020 (“CP”) instituída com vistas a obter subsídios e informações adicionais para o aprimoramento da revisão da Receita Anual Permitida (“RAP\") do Contrato de Concessão nº 59/2001, outorgado à Companhia.",
+    "type": "other"
+   }
+  ]
+ }
+}

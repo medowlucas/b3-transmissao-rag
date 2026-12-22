@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 37.41,
+ "key": "ca936b252240c98fd109a2fd6354f29b616ea4b44241ae764033799aac3be252",
+ "name": "classify:020257IPE160420200104393711-38-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "(i) da emissão de debêntures simples, não conversíveis em ações, em série única, da espécie quirografária (“Debêntures”), no valor total de R$ 450.000.000,00",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "(ii) da emissão da “Cédula de Crédito Bancário”, no valor total de R$ 350.000.000,00, em favor do Banco Citibank S.A. (“CCB Citibank”)",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "(iii) da emissão da “Cédula de Crédito Bancário – Empréstimo – Capital de Giro”, no valor total de R$ 100.000.000,00, em favor do Banco Bradesco S.A. (“CCB Bradesco”)",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

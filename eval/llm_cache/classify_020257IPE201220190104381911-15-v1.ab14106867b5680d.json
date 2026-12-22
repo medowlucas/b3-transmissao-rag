@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 17.36,
+ "key": "ab14106867b5680dc55e5b04bb894740717770c465dbe32f715929209051b606",
+ "name": "classify:020257IPE201220190104381911-15-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Instituto Ambiental do Paraná (“IAP”) emitiu as Licenças de Instalação (“LI\") referentes às linhas de transmissão de 525 kV Foz do Iguaçu – Guaíra, de 173 km, e 525 kV Guaíra – Sarandi, de 266 km",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "Ivaí é o empreendimento em construção do lote 1, do leilão de transmissão nº 005/2016, realizado em abril de 2017",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

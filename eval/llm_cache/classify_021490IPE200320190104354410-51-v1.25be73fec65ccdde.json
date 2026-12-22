@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.45,
+ "key": "25be73fec65ccdde32c90a6dfd4efd6211854f7bd42254564c2a1d97e4894a8c",
+ "name": "classify:021490IPE200320190104354410-51-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu a Licença de Instalação (“LI”) da Linha de Transmissão de 500 kV Poções 3 - Padre Paraíso 2 - Governador Valadares 6 e das Subestações Padre Paraíso 2 de 500 kV e da Governador Valadares 6 de 500/230 kV, expedida pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA), segundo a publicação nº 1.279/2019, em 20 de março de 2019.",
+    "type": "license"
+   }
+  ]
+ }
+}

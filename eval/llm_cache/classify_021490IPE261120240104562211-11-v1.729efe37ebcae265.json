@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 34.4,
+ "key": "729efe37ebcae2655d6a5f4f9b129468e83a0dfbbdad8b4de5429d8636e2cb30",
+ "name": "classify:021490IPE261120240104562211-11-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "em razão da realização de operações no mercado à vista, o somatório das ações preferenciais (ALUP4) detidas, por meio de units (ALUP11), pelo conjunto de fundos geridos pela Sharp Capital atingiu 30.625.986 (trinta milhões seiscentos e vinte e cinco mil novecentos e oitenta e seis), aumentando sua participação para 10,04% das ações preferenciais de emissão da Companhia.",
+    "type": "other"
+   },
+   {
+    "page": 2,
+    "quote": "os referidos fundos possuem, também por meio de units, 15.312.993 (quinze milhões trezentos e doze mil novecentos e noventa e três) ações ordinárias (ALUP3), correspondentes a 2,37% das ações ordinárias de emissão da Companhia",
+    "type": "other"
+   }
+  ]
+ }
+}

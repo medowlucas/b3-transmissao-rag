@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 9.9,
+ "key": "53e0e13aa6d256fcbfcc94a48a6cbc9fbc6e80d166233f760e599dfb2030838c",
+ "name": "classify:021490IPE180720190104366411-93-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "a controlada, APAETE Participações em Transmissão S.A. (“APAETE”) concluiu, na data de hoje, a aquisição de 26,99% do capital social total da Amazônia – Eletronorte Transmissora de Energia S.A. (“AETE”), detidos pela BIPAR Energia S.A. (“BIPAR”).",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

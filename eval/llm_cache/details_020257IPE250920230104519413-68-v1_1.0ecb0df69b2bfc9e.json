@@ -1,0 +1,36 @@
+{
+ "elapsed_s": 48.54,
+ "key": "0ecb0df69b2bfc9e100c3fe3e8be5a7cfdf19143b35795d52f859a9342d1f73a",
+ "name": "details:020257IPE250920230104519413-68-v1:1",
+ "response": {
+  "bookbuilding_date": "2023-09-25",
+  "issue_number": null,
+  "series": [
+   {
+    "amount_brl": 327835000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "IPCA",
+    "maturity": null,
+    "spread_pct": 5.8741
+   },
+   {
+    "amount_brl": 86261000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "IPCA",
+    "maturity": null,
+    "spread_pct": 6.0653
+   },
+   {
+    "amount_brl": 385904000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "IPCA",
+    "maturity": null,
+    "spread_pct": 6.2709
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

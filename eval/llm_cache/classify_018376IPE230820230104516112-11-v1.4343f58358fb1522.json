@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.83,
+ "key": "4343f58358fb1522a1bb177938eff18ab544096a1151ddc274bc5b9a1893130e",
+ "name": "classify:018376IPE230820230104516112-11-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "ANEEL CONVOCA ISA CTEEP PARA PROCESSO DE HABILITAÇÃO DO LOTE 1 DO LEILÃO DE TRANSMISSÃO 01/2023",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

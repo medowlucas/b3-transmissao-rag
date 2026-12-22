@@ -1,0 +1,28 @@
+{
+ "elapsed_s": 24.41,
+ "key": "78e9f50b734c108a996d2e2c3c3584db82b3f1756cd8852a2b80779b58108351",
+ "name": "details:020257IPE270520190104361211-04-v1:0",
+ "response": {
+  "bookbuilding_date": null,
+  "issue_number": null,
+  "series": [
+   {
+    "amount_brl": 210000000.0,
+    "fixed_rate_pct": null,
+    "incentivized": true,
+    "indexer": "IPCA",
+    "maturity": "2044-05-15",
+    "spread_pct": 5.5
+   },
+   {
+    "amount_brl": 850000000.0,
+    "fixed_rate_pct": null,
+    "incentivized": false,
+    "indexer": "CDI",
+    "maturity": "2026-05-15",
+    "spread_pct": 108.0
+   }
+  ],
+  "type": "debt_issuance"
+ }
+}

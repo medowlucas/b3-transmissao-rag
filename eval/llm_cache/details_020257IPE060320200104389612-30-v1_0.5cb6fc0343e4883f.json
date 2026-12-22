@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 16.9,
+ "key": "5cb6fc0343e4883fb66c070c45fecf1201d4260b5fb7afe718590036db48c0d4",
+ "name": "details:020257IPE060320200104389612-30-v1:0",
+ "response": {
+  "event_date": "2020-03-06",
+  "summary": "A Assembleia Geral Extraordinária da Companhia aprovou, nesta data, a aquisição de 100% das ações representativas do capital total e votante da Rialma Transmissora de Energia I S.A. (a ‘Aquisição’), em conformidade com o Estatuto Social da Companhia, nos termos do seu artigo 12, parágrafo primeiro, alínea ‘n’.\n\nA Companhia manterá seus acionistas e o mercado, oportuna e tempestivamente, informados nos termos da legislação vigente sobre o desenvolvimento do assunto objeto deste comunicado ao mercado.\n\nRio de Janeiro, 06 de março de 2020.\n\nMarcus Pereira Aucélio\nDiretor Financeiro e de Relações com Investidores\nTransmissora Aliança de Energia Elétrica S.A.\n\n---\nEvento a extrair: tipo reorganization. Trecho: \"A Assembleia Geral Extraordinária da Companhia aprovou, nesta data, a aquisição de 100% das ações representativas do capital total e votante da Rialma Transmissora de Energia I S.A. (a ‘Aquisição’), em conformidade com o Estatuto Social da Companhia\"",
+  "type": "reorganization"
+ }
+}

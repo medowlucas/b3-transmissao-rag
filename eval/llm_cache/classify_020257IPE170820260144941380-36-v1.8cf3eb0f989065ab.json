@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 15.37,
+ "key": "8cf3eb0f989065abd4ac490461a62c55c4ed4f78c8e7a80df76cd91143f1080a",
+ "name": "classify:020257IPE170820260144941380-36-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Tangará é um empreendimento referente ao lote 3 do leilão de transmissão nº 02/2022, realizado em dezembro de 2022, 100% controlado pela TAESA.",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "Com esta energização, Tangará passa a adicionar à sua Receita Anual Permitida (\"RAP\") o montante aproximado de R$ 5,4 milhões (referente ao ciclo 2026-2027), já acrescida de PIS/COFINS, equivalente a 4,7% da RAP total do projeto, com efeitos retroativos à 3 de agosto de 2026.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

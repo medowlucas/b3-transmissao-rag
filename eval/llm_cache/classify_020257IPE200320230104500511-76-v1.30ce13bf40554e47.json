@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 21.99,
+ "key": "30ce13bf40554e4751054f8cc07606d68207f6630551611d7138d6fb8c852dd0",
+ "name": "classify:020257IPE200320230104500511-76-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "referem-se aos investimentos (CAPEX) e à receita anual permitida (RAP) relacionados (i) ao lote 1 do Leilão de Transmissão n.º 02/2021, promovido em 17 de dezembro de 2021 pela Agência Nacional de Energia Elétrica (“ANEEL”), (ii) ao lote 10 do Leilão de Transmissão n.º 01/2022, promovido em 30 de junho de 2022 pela ANEEL, (iii) aos lotes 3 e 5 do Leilão de Transmissão n.º 02/2022, promovido em 16 de dezembro de 2022 pela ANEEL",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "aos reforços da concessão Novatrans Energia S.A., objeto das resoluções autorizativas REA 12.823/2022 e REA 12.850/2022",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

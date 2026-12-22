@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 14.41,
+ "key": "47cc9d7285d7f8a6a73a91f406dd3078be457c9af546c262988056fe29c91051",
+ "name": "classify:020257IPE030620260161037705-89-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Ananaí é um empreendimento referente ao lote 1 do leilão de transmissão nº 02/2022, realizado em dezembro de 2022, 100% controlado pela TAESA.",
+    "type": "auction_won"
+   },
+   {
+    "page": 1,
+    "quote": "O Operador Nacional do Sistema Elétrico (“ONS”) emitiu os Termos de Liberação relativos à energização da LT 525 kV Bateias - Curitiba Leste C1 e C2, na concessão Ananaí Transmissora de Energia Elétrica S.A. (\"Ananaí\").",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

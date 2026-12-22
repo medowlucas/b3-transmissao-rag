@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.07,
+ "key": "64b1ac3daeca605f7d418e379eefb69c1cb87999a2c5748f401e86f45f95aa09",
+ "name": "classify:020257IPE221020190104376012-12-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Fundação Estadual de Proteção Ambiental – Fepam concedeu as Licenças Prévia e de Instalação Unificadas (LPI) para às subestações Livramento 3 e Maçambará 3, ambas de 230kV",
+    "type": "license"
+   }
+  ]
+ }
+}

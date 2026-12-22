@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.72,
+ "key": "e9cef6d340b9a5562bec403612c66513a7bf24a0cd735751bd941d88fdfa78c9",
+ "name": "classify:021490IPE131120190104378211-49-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu a Licença de Instalação (“LI”) da Linha de Transmissão de 500 kV, Fernão Dias – Terminal Rio, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA), segundo a publicação nº 1325/2019, de 13 de novembro de 2019.",
+    "type": "license"
+   }
+  ]
+ }
+}

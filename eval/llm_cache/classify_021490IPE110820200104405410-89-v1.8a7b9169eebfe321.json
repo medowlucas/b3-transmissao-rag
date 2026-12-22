@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.1,
+ "key": "8a7b9169eebfe321b0f18629e68a877d3bda67eeb330ac5f5c35e2377a70e971",
+ "name": "classify:021490IPE110820200104405410-89-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi assinado na data de hoje o contrato de financiamento de sua controlada, Transmisora Colombiana de Energía S.A.E.S.P. (“TCE”), através da Dívida Financeira Senior (Project Finance).",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

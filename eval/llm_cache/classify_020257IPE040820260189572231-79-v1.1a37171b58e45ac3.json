@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.66,
+ "key": "1a37171b58e45ac3ce2d893cd569a124b9fa7f7392fedb89eeae5a4c20e792dd",
+ "name": "classify:020257IPE040820260189572231-79-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Operador Nacional do Sistema Elétrico (“ONS”) emitiu os Termos de Liberação relativos à energização da Subestação de Encruzo Novo e a LT 230 kV Encruzo Novo – Santa Luzia III C1 na concessão Tangará Transmissora de Energia Elétrica S.A.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

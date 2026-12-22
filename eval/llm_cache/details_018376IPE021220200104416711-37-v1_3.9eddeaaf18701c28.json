@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 11.98,
+ "key": "9eddeaaf18701c28f8fa3ba261fce392f4b666985b3d73707fee63b089a28e0e",
+ "name": "details:018376IPE021220200104416711-37-v1:3",
+ "response": {
+  "annual_revenue_brl": 172000000.0,
+  "auction": "Leilão 013/2015",
+  "capex_brl": null,
+  "discount_pct": 0.0,
+  "lot": "lote F",
+  "type": "auction_won"
+ }
+}

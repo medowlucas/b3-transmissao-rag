@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.7,
+ "key": "531a0d77af80bf7a3fbf59268ad38c3678a272d43c6db62fd66bc7c39b509991",
+ "name": "classify:021490IPE010720190104364711-25-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída, nesta data, a transferência da totalidade das ações, correspondente a 49,00% do capital social total da Sociedade de Propósito Específico Amazônia - Eletronorte Transmissora de Energia S.A. - AETE, detidas pela Centrais Elétricas Brasileiras – Eletrobrás (“Eletrobrás”), para a APAETE PARTICIPAÇÕES EM TRANSMISSÃO S.A. – APAETE (“APAETE”), empresa formada pela Alupar (25,5%) e CSHG Perfin Apollo FIP Multiestratégia (74,5%).",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

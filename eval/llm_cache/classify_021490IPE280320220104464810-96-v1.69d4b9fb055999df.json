@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.66,
+ "key": "69d4b9fb055999dfa94023e96bd22268563c6d1088660d5b04ee340081eac8aa",
+ "name": "classify:021490IPE280320220104464810-96-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ALUPAR INVESTIMENTO S.A. (“Companhia” ou “Alupar”),... aumentou sua participação para 65,70% em sua controlada Transmissora Serra da Mantiqueira S.A. (“TSM”), através do exercício da opção de compra...",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

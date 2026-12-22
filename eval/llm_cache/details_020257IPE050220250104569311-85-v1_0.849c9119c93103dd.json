@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 18.62,
+ "key": "849c9119c93103dd3758bf90171b53f5bc61c591fa5db6de43a331fcfb52aae2",
+ "name": "details:020257IPE050220250104569311-85-v1:0",
+ "response": {
+  "event_date": "2025-02-01",
+  "summary": "Com a entrada em operação comercial destas instalações, a Novatrans passa a receber uma Receita Anual Permitida (RAP) adicional de aproximadamente R$ 18,1 MM (referente ao ciclo 2024-2025), correspondente a 65% da RAP total do Reforço, com efeitos retroativos a 1° de fevereiro de 2025. O Reforço foi concluído integralmente com uma RAP total de R$ 28,1 MM, sujeita à próxima Revisão Tarifária Periódica (RTP) em 2029.\n\nEsta última fase do Reforço foi entregue com cerca de 3 meses de antecipação ao prazo limite exigido pela ANEEL de maio de 2025, demonstrando a capacidade de execução e comprometimento da TAESA com a segurança e confiabilidade do sistema interligado.\n\nO documento não menciona outros parâmetros relevantes para o evento de início de operação (como deságio, taxas, etc.).\n\nFonte: Comunicado ao mercado da Transmissora Aliança de Energia Elétrica S.A. (página 1).",
+  "type": "operation_start"
+ }
+}

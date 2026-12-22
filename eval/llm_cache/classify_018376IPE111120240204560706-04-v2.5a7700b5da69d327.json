@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 59.85,
+ "key": "5a7700b5da69d327c857be81e6b00d78f4442fee50b86fe8b9c325267aee22ab",
+ "name": "classify:018376IPE111120240204560706-04-v2",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "início da operação comercial do projeto Minuano",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "integralmente financiado por debêntures verdes de infraestrutura emitidas pela Companhia",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

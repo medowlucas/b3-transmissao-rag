@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 16.9,
+ "key": "db03bc9cfe84e0c8c36543eddc75d1f0233edda05ce56730eacbf575cf4ab6bb",
+ "name": "classify:020257IPE140220190104387511-35-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "concluiu a aquisição de 100% das Ações SJT e SPT, por meio do pagamento do valor total de R$ 753.168.061,88",
+    "type": "reorganization"
+   },
+   {
+    "page": 1,
+    "quote": "contratará nova dívida no mercado, a ser contraída na Taesa, nas seguintes condições indicativas: prazo de 7 anos, bullet, e taxa de CDI + 1,5% a.a.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

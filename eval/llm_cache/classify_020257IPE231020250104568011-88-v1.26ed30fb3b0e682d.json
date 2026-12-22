@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.33,
+ "key": "26ed30fb3b0e682d531ef8d4882a58fd205575a132b5cbe5abd5d3489eab1f1f",
+ "name": "classify:020257IPE231020250104568011-88-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo da Companhia através da 17ª (décima sétima) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em série única (“Debêntures”), no valor total de R$650.000.000,00 (seiscentos e cinquenta milhões de reais), para distribuição pública",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

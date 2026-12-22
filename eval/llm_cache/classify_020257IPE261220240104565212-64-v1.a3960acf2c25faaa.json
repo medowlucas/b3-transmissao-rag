@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.77,
+ "key": "a3960acf2c25faaa5c076d48f91da92613c7143b69ce96cc038f39ca650b151e",
+ "name": "classify:020257IPE261220240104565212-64-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Com a entrada em operação comercial do Reforço, a Novatrans passa a receber um adicional de Receita Anual Permitida (\"RAP\") de aproximadamente R$ 10,8 MM...",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

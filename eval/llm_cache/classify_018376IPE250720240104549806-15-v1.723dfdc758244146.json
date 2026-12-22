@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 17.76,
+ "key": "723dfdc758244146c670b0f04dc59db56a67f710cf249b649707504c141cb044",
+ "name": "classify:018376IPE250720240104549806-15-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu, em 24 de julho de 2024, notificação do Morgan Stanley, informando que, de forma agregada... atingiu posição equivalente a 5,1% do número total de ações preferenciais da Companhia.",
+    "type": "other"
+   },
+   {
+    "page": 2,
+    "quote": "Em 24 de julho de 2024, o Morgan Stanley (de forma agregada... atingiu posição / exposição equivalente a 5,1% do número total de ações preferenciais da CTEEP...",
+    "type": "other"
+   },
+   {
+    "page": 3,
+    "quote": "O Morgan Stanley atingiu exposição em: Instrumento Financeiro Derivativo com previsão de Liquidação Financeira – Posição Comprada... 0,03%",
+    "type": "other"
+   }
+  ]
+ }
+}

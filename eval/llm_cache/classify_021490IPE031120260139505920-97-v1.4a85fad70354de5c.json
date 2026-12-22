@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.03,
+ "key": "4a85fad70354de5ca812c136f804a95e5f8cb5e1673032d4def9d62676d3219d",
+ "name": "classify:021490IPE031120260139505920-97-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "sua controlada Alupar Inversiones Chile S.p.A sagrou-se vencedora do projeto Nueva S/E Pelarco - Nueva S/E Trueno y nueva línea 2x66 kV Trueno – Pelarco, objeto da Licitação de Obras Novas realizada no Chile conforme Decreto Exento nº 354/2025 (Direito de Construção de Obras Novas) e iniciará a partir desta data os trâmites de formalização perante o órgão regulador.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

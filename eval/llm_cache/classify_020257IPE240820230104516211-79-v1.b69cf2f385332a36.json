@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.52,
+ "key": "b69cf2f385332a36f7969cca17919a58a320b5fce6a4b3d846bad2d9c1dc6074",
+ "name": "classify:020257IPE240820230104516211-79-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Transmissora Aliança de Energia Elétrica S.A. (B3: TAEE3, TAEE4 e TAEE11) (“Taesa” ou “Companhia”) comunica a seus acionistas, ao mercado em geral e aos demais interessados a inauguração do novo Centro de Operação do Sistema TAESA (“COS”),",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

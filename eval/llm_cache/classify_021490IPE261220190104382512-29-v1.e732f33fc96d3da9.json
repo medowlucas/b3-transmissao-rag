@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 13.98,
+ "key": "e732f33fc96d3da9c7b2a187eacb3297b1ace428058c1b2aa50397cf787eb284",
+ "name": "classify:021490IPE261220190104382512-29-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Emissão de Debêntures Simples, Não Conversíveis em Ações, em Série Única, da Espécie com Garantia Real, com Garantia Adicional Fidejussória, para Distribuição Pública com Esforços Restritos",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "A transmissora ESTE é responsável pelo desenvolvimento, construção e operação do Lote 22 da 2ª Etapa do Leilão de Transmissão ANEEL nº 013/2015 – Republicação, realizado em outubro de 2016",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

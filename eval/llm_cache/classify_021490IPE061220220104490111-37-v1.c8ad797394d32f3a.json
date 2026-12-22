@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.01,
+ "key": "c8ad797394d32f3af87b976352552c965a24c975d2e538dbf7d8b5ef890a3b2b",
+ "name": "classify:021490IPE061220220104490111-37-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi aprovado, dentre outras matérias, a alteração do percentual do lucro líquido [...] passando de 50% para 25%, com a consequente alteração do Estatuto Social da Companhia (“AGE”). Tendo em vista referida aprovação, a Política de Distribuição de Dividendos da Companhia [...] entrou em vigor nesta data por prazo indeterminado.",
+    "type": "dividend_policy"
+   }
+  ]
+ }
+}

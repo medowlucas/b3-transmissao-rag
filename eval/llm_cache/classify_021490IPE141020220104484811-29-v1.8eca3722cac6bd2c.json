@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.45,
+ "key": "8eca3722cac6bd2ce7ccc1ff3b9e5bc94d3a295edd8144c0bdd2ba1c4428745c",
+ "name": "classify:021490IPE141020220104484811-29-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A ALUPAR INVESTIMENTO S.A. (“Companhia”), companhia aberta, registrada na CVM sob o nº 2149-0, em atendimento ao disposto no artigo 157, parágrafo 4º da Lei nº 6.404, de 15 de dezembro de 1976, conforme alterada e na Resolução CVM nº. 44, de 23.08.2021, conforme alterada, comunica aos seus acionistas e ao mercado em geral que, nesta data, vendeu no 37º Leilão de Energia Nova A-5 de 2022 (LEILÃO DE GERAÇÃO ANEEL Nº 004/2022), 10,0 MW médios da AW SÃO JOÃO (EAP I), localizada no município de Jandaíra, no Estado do Rio Grande do Norte.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 19.71,
+ "key": "382043d117cfca763d06f437cc843baa28a6e61175f377ddb19f84c279fd781b",
+ "name": "classify:018376IPE071120240104560306-27-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "como resultado de sua expansão além das fronteiras paulistas e consequente consolidação como gestora de um amplo portfólio de concessões que impulsionam a transição energética em todo o país, a Companhia passa a se chamar ISA ENERGIA BRASIL",
+    "type": "other"
+   },
+   {
+    "page": 1,
+    "quote": "as ações de emissão da Companhia passarão a ser negociadas na B3 sob os códigos “ISAE3” (ordinária) e “ISAE4” (preferencial) em substituição a “TRPL3” e “TRLP4”, respectivamente",
+    "type": "other"
+   }
+  ]
+ }
+}

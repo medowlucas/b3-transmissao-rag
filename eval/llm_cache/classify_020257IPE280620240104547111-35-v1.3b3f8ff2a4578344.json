@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 15.42,
+ "key": "3b3f8ff2a457834489c012a372092d51448d5d3ec8aa32a5c6272f3d6fc4a517",
+ "name": "classify:020257IPE280620240104547111-35-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A Secretária de Estado do Meio Ambiente e Recursos Naturais (“SEMA”) concedeu a Licença de Instalação (“LI\") para o trecho da LT 230 kV Encruzo Novo – Santa Luzia III...",
+    "type": "license"
+   },
+   {
+    "page": 1,
+    "quote": "Tangará é um empreendimento referente ao lote 3 do leilão de transmissão nº 02/2022, realizado em dezembro de 2022...",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

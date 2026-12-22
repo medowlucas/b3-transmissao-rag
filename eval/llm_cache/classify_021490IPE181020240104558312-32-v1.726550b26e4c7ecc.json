@@ -1,0 +1,24 @@
+{
+ "elapsed_s": 30.61,
+ "key": "726550b26e4c7ecccebbc8b0ea14230618a4422f41e6ca2502f5156d90663b8b",
+ "name": "classify:021490IPE181020240104558312-32-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "OFERTA PÚBLICA DE DISTRIBUIÇÃO, SOB O RITO DE REGISTRO AUTOMÁTICO DE DISTRIBUIÇÃO, DE DEBÊNTURES SIMPLES, NÃO CONVERSÍVEIS EM AÇÕES, DA ESPÉCIE QUIROGRAFÁRIA, DA 8ª (OITAVA) EMISSÃO, EM SÉRIE ÚNICA, DA ALUPAR INVESTIMENTO S.A.",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "emissor de valores mobiliários categoria “A”, em fase operacional [...] emissão das Debêntures, qual seja, 15 de outubro de 2024, o montante total de R$850.000.000,00 (oitocentos e cinquenta milhões de reais) (“Debêntures”)",
+    "type": "debt_issuance"
+   },
+   {
+    "page": 1,
+    "quote": "ALTERAÇÃO do “Cronograma Estimado da Oferta” [...] (i) alterar a data concessão do registro automático da Oferta pela CVM e de divulgação do Anúncio de Início de “18 de outubro de 2024” para “24 de outubro de 2024”; (ii) alterar a data da primeira integralização das Debêntures de “22 de outubro de 2024” para “28 de outubro de 2024”;",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

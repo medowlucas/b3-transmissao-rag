@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.52,
+ "key": "c3f7309b8628abcf02bb5662a63af6f5e0d7f8c271c795df112f0819ec474905",
+ "name": "classify:018376IPE120820210104442005-69-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Em 11 de agosto de 2021, foi celebrado Contrato de Compra e Venda de Ações e Outras Avenças (“Contrato”), tendo por partes o Ministério da Fazenda e Crédito Público da República da Colômbia, na condição de vendedor (“Vendedor”), e Ecopetrol S.A., na condição de compradora (“Compradora” e “Transação”, respectivamente), compreendendo a venda da totalidade das ações detidas pelo Vendedor na ISA e, abrangendo, consequentemente, suas subsidiárias.",
+    "type": "reorganization"
+   }
+  ]
+ }
+}

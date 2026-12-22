@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 10.71,
+ "key": "ae04c5cf475886acc2a287a6ad1cde9a887cd2a3872ca3f399f3ccfa88fe1bf6",
+ "name": "classify:018376IPE100920190104371811-39-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista (“Companhia”; “ISA CTEEP”) vem a público informar que a IE Itapura, subsidiária 100% da ISA CTEEP, empreendimento do lote 25 do leilão de transmissão no 005/2016 realizado em abril de 2017, obteve, na data de hoje, o Termo de Liberação Definitiva (“TLD”) do Operador Nacional do Sistema Elétrico (“ONS\") referente ao início da sua operação comercial plena em 27 de agosto de 2019.",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

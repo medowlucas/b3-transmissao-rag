@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 13.41,
+ "key": "fb1b99ac4b4013bd8fa516e32fa60d25743b814773614e285bcea9e24400c9dd",
+ "name": "classify:021490IPE260320210104428111-36-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Com está liberação do ONS, será adicionada uma Receita Anual Permitida (“RAP”) de R$ 165,3 milhões para o ciclo 2020_2021.",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "O projeto contou com a emissão de debêntures no montante de R$ 680,0 milhões, no âmbito da Lei nº 12.431, de junho de 2011, conforme comunicado ao mercado de 17 de outubro de 2018.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

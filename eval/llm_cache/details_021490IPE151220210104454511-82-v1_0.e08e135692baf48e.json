@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 16.31,
+ "key": "e08e135692baf48eab6a7baed09b8092c4e64eb91c0c0daa4c7b1ac05733fd7b",
+ "name": "details:021490IPE151220210104454511-82-v1:0",
+ "response": {
+  "event_date": "2023-07-03",
+  "summary": "a extensão do prazo da entrada em operação da TCE em 580 dias, alterando assim a data de entrada em operação para 03 de julho de 2023.",
+  "type": "operation_start"
+ }
+}

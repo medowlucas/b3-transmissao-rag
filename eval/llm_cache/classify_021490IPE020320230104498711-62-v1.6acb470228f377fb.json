@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 30.22,
+ "key": "6acb470228f377fb5bbb4c8bb47432b1586ad860b3ed3d6260a544a933c16bb4",
+ "name": "classify:021490IPE020320230104498711-62-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "cancelamento da totalidade das ações de emissão da Companhia mantidas em tesouraria, correspondentes a 15 (quinze) ações, sendo 2 (duas) ações ordinárias e 13 (treze) ações preferenciais",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

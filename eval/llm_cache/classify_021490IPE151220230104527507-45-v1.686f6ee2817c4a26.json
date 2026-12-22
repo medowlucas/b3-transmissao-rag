@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.17,
+ "key": "686f6ee2817c4a26ce0b449ee11e8af04618f57a871b3121595f707aeea6a33c",
+ "name": "classify:021490IPE151220230104527507-45-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "sagrou-se vencedora do Lote 02 do Leilão 02/2023 - ANEEL, através do consórcio Olympus XVI.",
+    "type": "auction_won"
+   }
+  ]
+ }
+}

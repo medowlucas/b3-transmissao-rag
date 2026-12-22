@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.93,
+ "key": "477b44935590d3889a0bed3a5198f20372ae2fdeb63fc986998e0e0a2c459e4c",
+ "name": "classify:021490IPE091020240104557412-06-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Conselho de Administração da Companhia recebeu a renúncia do Sr. José Luiz de Godoy Pereira do cargo de Diretor de Relações com Investidores e elegeu, com mandato a partir do dia 09 de outubro de 2024, o Sr. Luiz Eduardo Muniz Coimbra para ocupar o cargo de Diretor de Relações com Investidores da Companhia",
+    "type": "management_change"
+   }
+  ]
+ }
+}

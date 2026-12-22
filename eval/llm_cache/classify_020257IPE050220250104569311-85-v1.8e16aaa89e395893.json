@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 14.97,
+ "key": "8e16aaa89e39589384f865e84f1852e2a21250a5c154ba8ec6eb96f312a3aa41",
+ "name": "classify:020257IPE050220250104569311-85-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Com a entrada em operação comercial destas instalações, a Novatrans passa a receber uma Receita Anual Permitida (RAP) adicional de aproximadamente R$ 18,1 MM...",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

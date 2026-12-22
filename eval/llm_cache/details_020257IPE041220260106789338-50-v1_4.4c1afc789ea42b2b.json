@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 10.12,
+ "key": "4c1afc789ea42b2b49e28e805552ad7031d2a117e57ec3acee238398970b3db8",
+ "name": "details:020257IPE041220260106789338-50-v1:4",
+ "response": {
+  "event_date": "2026-11-29",
+  "summary": "BCS BC3 Presidente Dutra (MA) entrou em operação com data de entrada em operação: 29/11/2026",
+  "type": "operation_start"
+ }
+}

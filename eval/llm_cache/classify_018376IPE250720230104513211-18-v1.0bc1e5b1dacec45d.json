@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 15.62,
+ "key": "0bc1e5b1dacec45d3d2dd6eebfd5712b4ca0944b16b9c2320fdf91d8abe9f1fa",
+ "name": "classify:018376IPE250720230104513211-18-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Obtenção de Licença de Instalação do projeto Minuano",
+    "type": "license"
+   },
+   {
+    "page": 2,
+    "quote": "obtained, the Installation License (“LI”) for the Minuano project’s transmission lines",
+    "type": "license"
+   }
+  ]
+ }
+}

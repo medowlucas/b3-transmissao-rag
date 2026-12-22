@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 12.0,
+ "key": "1b687e953996c36c8044ec9c3d0ce52dff6c611d210081317f7d69546975a9b1",
+ "name": "details:021490IPE140920230104518305-98-v1:0",
+ "response": {
+  "event_date": "2023-09-13",
+  "summary": "obteve autorização para início da operação comercial a partir de 13 de setembro de 2023, conforme despacho Aneel nº 3.394/23 publicado no Diário Oficial nesta data.",
+  "type": "operation_start"
+ }
+}

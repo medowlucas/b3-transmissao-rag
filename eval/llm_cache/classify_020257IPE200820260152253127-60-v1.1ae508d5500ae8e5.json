@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.2,
+ "key": "1ae508d5500ae8e50f5d77dd50c665a5300735c0691e2216fbd6b402733b8b1c",
+ "name": "classify:020257IPE200820260152253127-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "o Operador Nacional do Sistema Elétrico (“ONS”) emitiu os Termos de Liberação relativos à energização da Conversora Garabi 2 no âmbito do projeto de retrofit da concessão Saíra Transmissora de Energia Elétrica S.A. (\"Saíra\")",
+    "type": "operation_start"
+   }
+  ]
+ }
+}

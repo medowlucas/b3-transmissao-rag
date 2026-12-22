@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 16.98,
+ "key": "449a37a9852ecb3e2c6d49a6738270ecd4150ae5bfb98ca3af6818cc6baf2c67",
+ "name": "classify:020257IPE090320230104499412-00-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo da Companhia através da 13ª (décima terceira) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em série única (“Debêntures”), no valor total de R$1.000.000.000,00 (um bilhão de reais), para distribuição pública",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

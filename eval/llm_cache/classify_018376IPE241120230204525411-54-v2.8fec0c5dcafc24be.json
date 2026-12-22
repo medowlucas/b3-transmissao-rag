@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 18.89,
+ "key": "8fec0c5dcafc24be08a8d1594b612d1950c10264d601f4162d13a201fb26d343",
+ "name": "classify:018376IPE241120230204525411-54-v2",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "A CTEEP – Companhia de Transmissão de Energia Elétrica Paulista [...] realizou, no dia 27 de novembro de 2023, o resgate antecipado facultativo total das notas promissórias comerciais de sua 8ª (oitava) emissão [...]",
+    "type": "other"
+   }
+  ]
+ }
+}

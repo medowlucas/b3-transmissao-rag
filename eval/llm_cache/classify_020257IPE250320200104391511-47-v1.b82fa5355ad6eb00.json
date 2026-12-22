@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 13.25,
+ "key": "b82fa5355ad6eb0034c50191ef80d1c2997bbd43cb68039f3d3f9b421ee3c95c",
+ "name": "classify:020257IPE250320200104391511-47-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "tem sido notificada por empresas terceirizadas contratadas para executar as construções dos empreendimentos da Taesa, relatando dificuldades em manter o ritmo de trabalho no andamento das obras por consequência da disseminação da pandemia e da declaração de calamidade pública em diversos municípios no país.",
+    "type": "other"
+   }
+  ]
+ }
+}

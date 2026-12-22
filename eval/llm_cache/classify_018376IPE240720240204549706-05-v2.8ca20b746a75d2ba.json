@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 25.41,
+ "key": "8ca20b746a75d2ba0cefbcd92e925c064a0883ffdaecbebe10e1eacc1650fc08",
+ "name": "classify:018376IPE240720240204549706-05-v2",
+ "response": {
+  "events": [
+   {
+    "page": 2,
+    "quote": "considerando a liquidação da oferta pública de distribuição secundária de 93.000.000 de ações preferenciais de emissão da CTEEP - Companhia de Transmissão de Energia Elétrica Paulista (“CTEEP”) e de titularidade da Eletrobras, registrada perante a CVM em 18 de julho de 2024 sob o nº CVM/SRE/AUT/ACO/SEC/2024/003, ocorrida na presente data, a Eletrobras passou a ser titular de 112.599.036 ações preferenciais de emissão da CTEEP, representativas de 28,08% do total de ações preferenciais de emissão da CTEEP;",
+    "type": "other"
+   }
+  ]
+ }
+}

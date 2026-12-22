@@ -1,0 +1,19 @@
+{
+ "elapsed_s": 16.91,
+ "key": "819c6cd604999a8cc69d4a932118e2055f1c115d8d7b2da580e34924edf82ff0",
+ "name": "classify:018376IPE031120250175891588-25-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Início da operação comercial do projeto Riacho Grande que pertence à IE Riacho Grande, subsidiária integral da Companhia, com antecipação de 5 meses em relação ao prazo estabelecido pela Agência Nacional de Energia Elétrica (\"ANEEL\").",
+    "type": "operation_start"
+   },
+   {
+    "page": 1,
+    "quote": "foi integralmente financiado por debêntures verdes de infraestrutura.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

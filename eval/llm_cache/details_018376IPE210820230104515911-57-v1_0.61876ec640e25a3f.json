@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 19.74,
+ "key": "61876ec640e25a3fa8cec5d984609ecca11fc13afdb44d19d033abc2183c7002",
+ "name": "details:018376IPE210820230104515911-57-v1:0",
+ "response": {
+  "event_date": "2023-08-21",
+  "summary": "Início da operação comercial do projeto Triângulo Mineiro, pertencente à IEMG (subsidiária 100% ISA CTEEP), com antecipação de 20 meses em relação ao prazo estabelecido pela ANEEL. A Companhia obteve o Termo de Liberação de Receita (TLR) do ONS para parcela significativa da operação, referente ao lote 7 do leilão de transmissão 002/2019.",
+  "type": "operation_start"
+ }
+}

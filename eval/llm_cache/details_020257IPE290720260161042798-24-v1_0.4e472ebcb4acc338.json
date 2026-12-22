@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 19.23,
+ "key": "4e472ebcb4acc3384074a510ac14810a2db829bcf64ae4208662b0ba670a063b",
+ "name": "details:020257IPE290720260161042798-24-v1:0",
+ "response": {
+  "event_date": "2026-07-29",
+  "summary": "Energização do 2º Banco de Autotransformadores 525/440 kV de 3x500 MVA na SE Assis, reforço autorizado por meio da REA nº 14.819/2023 (Reforço). A ATE passa a receber uma Receita Anual Permitida (RAP) adicional de aproximadamente R$ 19,0 milhões (referente ao ciclo 2026-2027), já acrescida de PIS/COFINS, com efeitos retroativos a partir de 23 de julho de 2026. O projeto utiliza cabos isolados XLPE em 525 kV em rede subterrânea, reduzindo necessidade de supressão vegetal e otimizando uso do espaço e expansão futura da instalação.",
+  "type": "operation_start"
+ }
+}

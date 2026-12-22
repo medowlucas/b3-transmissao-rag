@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 12.96,
+ "key": "59578928d849230f315f53dc0bb19d3518dc975f1115360f995fc46dadcac575",
+ "name": "classify:021490IPE180220230104494411-79-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "os ministros do Tribunal de Contas da União (“TCU”) decidiram, em sessão colegiada ordinária do plenário, pela retirada do lote 6 do leilão ANEEL 02/2022, realizado em 16 de dezembro de 2022.",
+    "type": "other"
+   }
+  ]
+ }
+}

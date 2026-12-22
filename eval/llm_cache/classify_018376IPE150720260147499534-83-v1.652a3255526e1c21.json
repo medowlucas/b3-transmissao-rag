@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.36,
+ "key": "652a3255526e1c212ca8f4376ca92957a768304dd29e8da2de2983dd73593069",
+ "name": "classify:018376IPE150720260147499534-83-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "oferta pública de distribuição primária de, inicialmente, 22.222.222 (vinte e duas milhões, duzentos e vinte e duas mil e duzentas e vinte e duas) ações preferenciais, nominativas, escriturais e sem valor nominal",
+    "type": "share_offering"
+   }
+  ]
+ }
+}

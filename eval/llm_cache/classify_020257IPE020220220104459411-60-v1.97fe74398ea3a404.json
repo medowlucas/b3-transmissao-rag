@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 15.19,
+ "key": "97fe74398ea3a404dfc206dfb2588de2c5f12c5d5c9cfc7ef50e9ab15210ac54",
+ "name": "classify:020257IPE020220220104459411-60-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "foi concluída a captação de recursos de longo prazo da Companhia através da 11ª (décima primeira) emissão de debêntures simples, não conversíveis em ações, da espécie quirografária, em duas séries (“Debêntures da Primeira Série” e “Debêntures da Segunda Série” e, quando em conjunto, “Debêntures”), no valor total de R$800.000.000,00 (oitocentos milhões de reais), para distribuição pública com esforços restritos de colocação",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

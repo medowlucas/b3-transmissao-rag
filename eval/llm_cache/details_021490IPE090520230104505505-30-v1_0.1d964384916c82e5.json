@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 31.47,
+ "key": "1d964384916c82e5d602a5ca27e07e015039d4f126c0c11120632b67ff663ad0",
+ "name": "details:021490IPE090520230104505505-30-v1:0",
+ "response": {
+  "event_date": "2023-05-08",
+  "summary": "recebeu no dia 08 de maio de 2023, a Licença de Instalação nº 2747 (“LI”) expedida pela Companhia Ambiental do Estado de São Paulo (CETESB), possibilitando o início da implantação da Linha de Transmissão 230 kV CD Henry Borden - Manoel da Nóbrega.\n\nA ELTE é responsável por implementar o lote C, do Leilão de Transmissão nº 001/2014 - ANEEL, realizado em 09 de maio de 2014, cujas instalações de transmissão são compostas da seguinte forma:\n\n•   Linha de    Transmissão    230   kV CD    Henry\n    Borden - Manoel da Nóbrega;\n\n•   Subestação Domênico Rangoni 345/138 kV;\n\n•   Seccionamentos da Linha de Transmissão 345kV\n    Tijuco Preto – Baixada Santista, com 18 km de\n    extensão e   da Linha de   Transmissão   138 kV\n    Vicente de Carvalho – Bertioga II C1 e C2, com 3\n    km de extensão;\n\n•   Subestação Manoel da Nóbrega 230/88 kV.\n\nA energização deste   sistema de transmissão   está prevista para janeiro de 2024    e sua\noperação irá reforçar as redes das distribuidoras, além de atender o aumento da demanda\nde energia elétrica da região da baixada santista, composta por nove municípios.\n\n                              São Paulo, 09 de Maio de 2023\n\n                              José Luiz de Godoy Pereira\n                           Diretor de Relações com Investidores\n\n---\nEvento a extrair: tipo license. Trecho: \"recebeu no dia 08 de maio de 2023, a Licença de Instalação nº 2747 (“LI”) expedida pela Companhia Ambiental do Estado de São Paulo (CETESB), possibilitando o início da implantação da Linha de Transmissão 230 kV CD Henry Borden - Manoel da Nóbrega.\"",
+  "type": "license"
+ }
+}

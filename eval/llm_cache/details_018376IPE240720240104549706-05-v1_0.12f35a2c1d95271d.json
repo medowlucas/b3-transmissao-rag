@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 21.57,
+ "key": "12f35a2c1d95271d21187181c6943dd9185710ba44c46acb405bb533204f0eba",
+ "name": "details:018376IPE240720240104549706-05-v1:0",
+ "response": {
+  "event_date": null,
+  "summary": "considerando a liquidação da oferta pública de distribuição secundária de 93.000.000 de ações preferenciais de emissão da CTEEP - Companhia de Transmissão de Energia Elétrica Paulista (“CTEEP”) e de titularidade da Eletrobras, registrada perante a CVM em 18 de julho de 2024 sob o nº CVM/SRE/AUT/ACO/SEC/2024/003, ocorrida na presente data",
+  "type": "share_offering"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "elapsed_s": 12.57,
+ "key": "d4f00fb74d4c699895cbe8e915d1c86de211c7320ea07c710ded8c3357e07522",
+ "name": "details:020257IPE171220220104454713-45-v1:0",
+ "response": {
+  "annual_revenue_brl": 129900000.0,
+  "auction": "Leilão de Transmissão nº 02/2021",
+  "capex_brl": 1750054467.15,
+  "discount_pct": 47.76,
+  "lot": "Lote 1",
+  "type": "auction_won"
+ }
+}

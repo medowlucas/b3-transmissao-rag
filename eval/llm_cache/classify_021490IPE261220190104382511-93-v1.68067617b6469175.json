@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.81,
+ "key": "68067617b64691758ff4ee0e1c032dcd541416f0dca819624fe77d3d732e61bc",
+ "name": "classify:021490IPE261220190104382511-93-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Emissão de Debêntures Simples, Não Conversíveis em Ações, em Série Única, da Espécie com Garantia Real, com Garantia Adicional Fidejussória, para Distribuição Pública com Esforços Restritos.",
+    "type": "debt_issuance"
+   }
+  ]
+ }
+}

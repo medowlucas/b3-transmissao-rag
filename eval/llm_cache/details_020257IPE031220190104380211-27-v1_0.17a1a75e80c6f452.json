@@ -1,0 +1,10 @@
+{
+ "elapsed_s": 32.81,
+ "key": "17a1a75e80c6f45207ecbd843600e715b55ef4a1afb64f3366b02c90694d652c",
+ "name": "details:020257IPE031220190104380211-27-v1:0",
+ "response": {
+  "event_date": "2019-11-29",
+  "summary": "concluiu as últimas energizações do empreendimento Miracema Transmissora de Energia Elétrica S.A. (\"Miracema\") que englobam o novo trecho LT 230kV Lajeado – Palmas (circuito duplo) com aproximadamente 60 km de extensão, a nova subestação de Palmas e a adequação do trecho LT 500kV Miracema – Lajeado (circuito 1) com a subestação Lajeado. Com isso, a Companhia cumpre o Capex ANEEL assim como o prazo de entrega exigido pela agência, adicionando uma Receita Anual Permitida (RAP) de R$ 65,0 milhões para o ciclo 2019-2020. Miracema é o empreendimento em construção do lote P do leilão de transmissão nº 013/2015, localizado no estado do Tocantins com extensão de 90 km de linha (LT 230kV Lajeado – Palmas (circuito duplo) de 60 km e LT 500kV Miracema – Lajeado (circuito 2) de 30 km), 3 subestações (SE 230kV/138kV Palmas, SE 500kV/230kV Lajeado e SE 500kV Miracema) e ainda as adequações no trecho LT 500kV Miracema – Lajeado (circuito 1) e na subestação Lajeado.",
+  "type": "operation_start"
+ }
+}

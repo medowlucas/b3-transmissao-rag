@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 7.87,
+ "key": "5862ee7524a4681c6b36fc1ffcad4bb85010b7620b5c32695a72847cb839f8cf",
+ "name": "classify:018376IPE281220230104528811-01-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "Renúncia do Presidente e Membro do Conselho de Administração... com efeitos a partir de 02 de janeiro de 2024.",
+    "type": "management_change"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "elapsed_s": 11.87,
+ "key": "88971b342dcb63d50a375dfe390732f21a13fa8991b54647c662a94e0bf9a26c",
+ "name": "classify:021490IPE150320190104353910-44-v1",
+ "response": {
+  "events": [
+   {
+    "page": 1,
+    "quote": "recebeu a Licença Prévia (“LP”) da Linha de Transmissão de 500 kV, Fernão Dias – Terminal Rio, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA), segundo a publicação nº 599/2019, em 13 de março de 2019",
+    "type": "license"
+   }
+  ]
+ }
+}

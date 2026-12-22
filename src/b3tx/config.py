@@ -10,6 +10,7 @@ from typing import Literal, cast
 
 CacheMode = Literal["off", "record", "replay"]
 _CACHE_MODES = ("off", "record", "replay")
+DEFAULT_EMBED_MODEL = "text-embedding-nomic-embed-text-v1.5"
 
 
 @dataclass(frozen=True)
@@ -20,6 +21,8 @@ class Settings:
     llm_cache_dir: Path
     data_dir: Path
     langfuse_enabled: bool
+    embed_model: str = DEFAULT_EMBED_MODEL
+    embed_cache_dir: Path = Path("eval/embed_cache")
 
 
 def load_settings(env: Mapping[str, str] | None = None) -> Settings:
@@ -34,4 +37,6 @@ def load_settings(env: Mapping[str, str] | None = None) -> Settings:
         llm_cache_dir=Path(env.get("LLM_CACHE_DIR", "eval/llm_cache")),
         data_dir=Path(env.get("DATA_DIR", "data")),
         langfuse_enabled=bool(env.get("LANGFUSE_PUBLIC_KEY") and env.get("LANGFUSE_SECRET_KEY")),
+        embed_model=env.get("EMBED_MODEL", DEFAULT_EMBED_MODEL),
+        embed_cache_dir=Path(env.get("EMBED_CACHE_DIR", "eval/embed_cache")),
     )

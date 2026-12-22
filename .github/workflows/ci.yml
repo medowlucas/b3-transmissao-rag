@@ -17,3 +17,5 @@ jobs:
       - run: uv sync --locked
       - run: uv run ruff check
       - run: uv run pytest -q
+      - run: uv run b3tx eval-retrieval --check --no-langfuse
+      - run: uv run b3tx eval-answers --check --no-langfuse

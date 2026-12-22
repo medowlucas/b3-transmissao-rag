@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 296" width="860" height="296" role="img" aria-label="Busca nos documentos" style="font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect width="860" height="296" fill="#ffffff"/>
+<text x="24" y="32" font-size="18" font-weight="600" fill="#191919">Busca nos documentos</text>
+<text x="24" y="54" font-size="13" fill="#666666">68 perguntas do test · acerto = trazer a página de onde a pergunta saiu</text>
+<circle cx="30.0" cy="76.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="42" y="80" font-size="13" fill="#191919">BM25</text>
+<rect x="83.8" y="71.0" width="10" height="10" rx="1.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="100.8" y="80" font-size="13" fill="#191919">Vetorial (bge-m3)</text>
+<path d="M241.2,69.5 L247.7,76.0 L241.2,82.5 L234.7,76.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="253.2" y="80" font-size="13" fill="#191919">Híbrida (RRF)</text>
+<line x1="210.0" y1="92" x2="210.0" y2="248" stroke="#e6e6e6"/>
+<text x="210.0" y="268" font-size="12" fill="#666666" text-anchor="middle">0,00</text>
+<line x1="356.5" y1="92" x2="356.5" y2="248" stroke="#e6e6e6"/>
+<text x="356.5" y="268" font-size="12" fill="#666666" text-anchor="middle">0,25</text>
+<line x1="503.0" y1="92" x2="503.0" y2="248" stroke="#e6e6e6"/>
+<text x="503.0" y="268" font-size="12" fill="#666666" text-anchor="middle">0,50</text>
+<line x1="649.5" y1="92" x2="649.5" y2="248" stroke="#e6e6e6"/>
+<text x="649.5" y="268" font-size="12" fill="#666666" text-anchor="middle">0,75</text>
+<line x1="796.0" y1="92" x2="796.0" y2="248" stroke="#e6e6e6"/>
+<text x="796.0" y="268" font-size="12" fill="#666666" text-anchor="middle">1,00</text>
+<text x="24" y="135.0" font-size="14" fill="#191919">Acerto nos 5 primeiros</text>
+<line x1="658.1" y1="111.0" x2="752.9" y2="111.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="709.8" cy="111.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="760.9" y="115.0" font-size="12" fill="#666666">0,85</text>
+<line x1="701.2" y1="131.0" x2="778.8" y2="131.0" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<rect x="739.3" y="126.0" width="10" height="10" rx="1.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="786.8" y="135.0" font-size="12" fill="#666666">0,91</text>
+<line x1="718.4" y1="151.0" x2="787.4" y2="151.0" stroke="#00b894" stroke-width="2" stroke-linecap="round"/>
+<path d="M752.9,144.5 L759.4,151.0 L752.9,157.5 L746.4,151.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="795.4" y="155.0" font-size="12" fill="#666666">0,93</text>
+<line x1="24" y1="170" x2="796" y2="170" stroke="#e6e6e6"/>
+<text x="24" y="213.0" font-size="14" fill="#191919">MRR@10</text>
+<line x1="569.3" y1="189.0" x2="669.8" y2="189.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="621.2" cy="189.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="677.8" y="193.0" font-size="12" fill="#666666">0,70</text>
+<line x1="628.5" y1="209.0" x2="718.0" y2="209.0" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<rect x="669.7" y="204.0" width="10" height="10" rx="1.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="726.0" y="213.0" font-size="12" fill="#666666">0,79</text>
+<line x1="631.9" y1="229.0" x2="719.0" y2="229.0" stroke="#00b894" stroke-width="2" stroke-linecap="round"/>
+<path d="M677.1,222.5 L683.6,229.0 L677.1,235.5 L670.6,229.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="727.0" y="233.0" font-size="12" fill="#666666">0,80</text>
+<text x="796" y="288" font-size="11" fill="#666666" text-anchor="end">ponto = valor · traço = intervalo de 95% (bootstrap)</text>
+</svg>

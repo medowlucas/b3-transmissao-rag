@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 452" width="860" height="452" role="img" aria-label="Extração de eventos" style="font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect width="860" height="452" fill="#ffffff"/>
+<text x="24" y="32" font-size="18" font-weight="600" fill="#191919">Extração de eventos</text>
+<text x="24" y="54" font-size="13" fill="#666666">40 documentos com gabarito · v1 = esquema plano, v2 = um esquema por tipo de evento</text>
+<circle cx="30.0" cy="76.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="42" y="80" font-size="13" fill="#191919">Qwen3 14B · v2</text>
+<rect x="155.8" y="71.0" width="10" height="10" rx="1.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="172.8" y="80" font-size="13" fill="#191919">gpt-oss 20B · v2</text>
+<path d="M306.0,69.5 L312.5,76.0 L306.0,82.5 L299.5,76.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="318.0" y="80" font-size="13" fill="#191919">Qwen3 14B · v1</text>
+<line x1="210.0" y1="92" x2="210.0" y2="404" stroke="#e6e6e6"/>
+<text x="210.0" y="424" font-size="12" fill="#666666" text-anchor="middle">0,00</text>
+<line x1="356.5" y1="92" x2="356.5" y2="404" stroke="#e6e6e6"/>
+<text x="356.5" y="424" font-size="12" fill="#666666" text-anchor="middle">0,25</text>
+<line x1="503.0" y1="92" x2="503.0" y2="404" stroke="#e6e6e6"/>
+<text x="503.0" y="424" font-size="12" fill="#666666" text-anchor="middle">0,50</text>
+<line x1="649.5" y1="92" x2="649.5" y2="404" stroke="#e6e6e6"/>
+<text x="649.5" y="424" font-size="12" fill="#666666" text-anchor="middle">0,75</text>
+<line x1="796.0" y1="92" x2="796.0" y2="404" stroke="#e6e6e6"/>
+<text x="796.0" y="424" font-size="12" fill="#666666" text-anchor="middle">1,00</text>
+<text x="24" y="135.0" font-size="14" fill="#191919">Tipos certos</text>
+<line x1="590.9" y1="111.0" x2="752.1" y2="111.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="678.8" cy="111.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="760.1" y="115.0" font-size="12" fill="#666666">0,80</text>
+<line x1="576.2" y1="131.0" x2="737.4" y2="131.0" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<rect x="659.2" y="126.0" width="10" height="10" rx="1.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="745.4" y="135.0" font-size="12" fill="#666666">0,78</text>
+<line x1="371.1" y1="151.0" x2="547.0" y2="151.0" stroke="#00b894" stroke-width="2" stroke-linecap="round"/>
+<path d="M459.0,144.5 L465.5,151.0 L459.0,157.5 L452.5,151.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="555.0" y="155.0" font-size="12" fill="#666666">0,42</text>
+<line x1="24" y1="170" x2="796" y2="170" stroke="#e6e6e6"/>
+<text x="24" y="213.0" font-size="14" fill="#191919">Campos certos</text>
+<line x1="435.9" y1="189.0" x2="677.1" y2="189.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="542.2" cy="189.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="685.1" y="193.0" font-size="12" fill="#666666">0,57</text>
+<line x1="338.1" y1="209.0" x2="557.7" y2="209.0" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<rect x="418.5" y="204.0" width="10" height="10" rx="1.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="565.7" y="213.0" font-size="12" fill="#666666">0,36</text>
+<line x1="258.1" y1="229.0" x2="405.3" y2="229.0" stroke="#00b894" stroke-width="2" stroke-linecap="round"/>
+<path d="M323.9,222.5 L330.4,229.0 L323.9,235.5 L317.4,229.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="413.3" y="233.0" font-size="12" fill="#666666">0,19</text>
+<line x1="24" y1="248" x2="796" y2="248" stroke="#e6e6e6"/>
+<text x="24" y="285.0" font-size="14" fill="#191919">Campos inventados</text>
+<text x="24" y="302.0" font-size="12" fill="#666666">menor é melhor</text>
+<line x1="336.8" y1="267.0" x2="529.6" y2="267.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="432.1" cy="267.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="537.6" y="271.0" font-size="12" fill="#666666">0,38</text>
+<line x1="398.1" y1="287.0" x2="607.5" y2="287.0" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<rect x="510.3" y="282.0" width="10" height="10" rx="1.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="615.5" y="291.0" font-size="12" fill="#666666">0,52</text>
+<line x1="517.9" y1="307.0" x2="710.3" y2="307.0" stroke="#00b894" stroke-width="2" stroke-linecap="round"/>
+<path d="M600.7,300.5 L607.2,307.0 L600.7,313.5 L594.2,307.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="718.3" y="311.0" font-size="12" fill="#666666">0,67</text>
+<line x1="24" y1="326" x2="796" y2="326" stroke="#e6e6e6"/>
+<text x="24" y="369.0" font-size="14" fill="#191919">Eventos achados</text>
+<line x1="695.5" y1="345.0" x2="796.0" y2="345.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="748.5" cy="345.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="804.0" y="349.0" font-size="12" fill="#666666">0,92</text>
+<line x1="610.9" y1="365.0" x2="749.7" y2="365.0" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<rect x="680.1" y="360.0" width="10" height="10" rx="1.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="757.7" y="369.0" font-size="12" fill="#666666">0,81</text>
+<line x1="385.8" y1="385.0" x2="568.1" y2="385.0" stroke="#00b894" stroke-width="2" stroke-linecap="round"/>
+<path d="M479.2,378.5 L485.7,385.0 L479.2,391.5 L472.7,385.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="576.1" y="389.0" font-size="12" fill="#666666">0,46</text>
+<text x="796" y="444" font-size="11" fill="#666666" text-anchor="end">ponto = valor · traço = intervalo de 95% (bootstrap)</text>
+</svg>

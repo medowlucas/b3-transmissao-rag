@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 314" width="860" height="314" role="img" aria-label="Respostas com citação" style="font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<rect width="860" height="314" fill="#ffffff"/>
+<text x="24" y="32" font-size="18" font-weight="600" fill="#191919">Respostas com citação</text>
+<text x="24" y="54" font-size="13" fill="#666666">75 perguntas do test · busca híbrida, 5 trechos por pergunta</text>
+<circle cx="30.0" cy="76.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="42" y="80" font-size="13" fill="#191919">Qwen3 14B</text>
+<rect x="119.8" y="71.0" width="10" height="10" rx="1.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="136.8" y="80" font-size="13" fill="#191919">gpt-oss 20B</text>
+<line x1="210.0" y1="92" x2="210.0" y2="266" stroke="#e6e6e6"/>
+<text x="210.0" y="286" font-size="12" fill="#666666" text-anchor="middle">0,00</text>
+<line x1="356.5" y1="92" x2="356.5" y2="266" stroke="#e6e6e6"/>
+<text x="356.5" y="286" font-size="12" fill="#666666" text-anchor="middle">0,25</text>
+<line x1="503.0" y1="92" x2="503.0" y2="266" stroke="#e6e6e6"/>
+<text x="503.0" y="286" font-size="12" fill="#666666" text-anchor="middle">0,50</text>
+<line x1="649.5" y1="92" x2="649.5" y2="266" stroke="#e6e6e6"/>
+<text x="649.5" y="286" font-size="12" fill="#666666" text-anchor="middle">0,75</text>
+<line x1="796.0" y1="92" x2="796.0" y2="266" stroke="#e6e6e6"/>
+<text x="796.0" y="286" font-size="12" fill="#666666" text-anchor="middle">1,00</text>
+<text x="24" y="125.0" font-size="14" fill="#191919">Respondidas</text>
+<line x1="709.8" y1="111.0" x2="787.4" y2="111.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="752.9" cy="111.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="795.4" y="115.0" font-size="12" fill="#666666">0,93</text>
+<line x1="675.4" y1="131.0" x2="770.1" y2="131.0" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<rect x="722.1" y="126.0" width="10" height="10" rx="1.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="778.1" y="135.0" font-size="12" fill="#666666">0,88</text>
+<line x1="24" y1="150" x2="796" y2="150" stroke="#e6e6e6"/>
+<text x="24" y="183.0" font-size="14" fill="#191919">Cita a página certa</text>
+<line x1="712.3" y1="169.0" x2="786.7" y2="169.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="749.5" cy="169.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="794.7" y="173.0" font-size="12" fill="#666666">0,92</text>
+<line x1="688.6" y1="189.0" x2="776.5" y2="189.0" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<rect x="732.4" y="184.0" width="10" height="10" rx="1.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="784.5" y="193.0" font-size="12" fill="#666666">0,90</text>
+<line x1="24" y1="208" x2="796" y2="208" stroke="#e6e6e6"/>
+<text x="24" y="235.0" font-size="14" fill="#191919">Fiéis à fonte</text>
+<text x="24" y="252.0" font-size="12" fill="#666666">juiz: Mistral Small 24B</text>
+<line x1="721.6" y1="227.0" x2="786.7" y2="227.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="758.8" cy="227.0" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="794.7" y="231.0" font-size="12" fill="#666666">0,94</text>
+<line x1="688.6" y1="247.0" x2="776.5" y2="247.0" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<rect x="732.4" y="242.0" width="10" height="10" rx="1.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="784.5" y="251.0" font-size="12" fill="#666666">0,90</text>
+<text x="796" y="306" font-size="11" fill="#666666" text-anchor="end">ponto = valor · traço = intervalo de 95% (bootstrap)</text>
+</svg>

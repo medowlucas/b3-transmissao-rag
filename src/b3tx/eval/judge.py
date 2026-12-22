@@ -25,6 +25,11 @@ Fiel: toda afirmação da resposta está escrita nos trechos citados (pode estar
 Infiel: alguma afirmação não está nos trechos, ou um número, data, nome ou valor é diferente do trecho
 (número diferente do trecho é sempre infiel, mesmo que pareça arredondamento).
 Não julgue se a resposta é completa nem se a pergunta foi bem respondida: só se o que ela diz está nos trechos.
+Omitir um detalhe que está no trecho (uma condição, um indexador, uma data a mais) não torna a resposta infiel.
+O texto dos trechos vem de PDF e pode ter espaços e quebras de linha no meio das palavras: procure com atenção
+antes de dizer que um número ou uma data não está lá.
+ISA Energia (ISA Energia Brasil) é o nome atual da CTEEP (Companhia de Transmissão de Energia Elétrica Paulista):
+os dois nomes são a mesma empresa.
 Em "reason", explique em uma frase curta, em português.
 Responda só com o JSON pedido."""
 

@@ -100,3 +100,13 @@ def test_template_samples_only_found_answers_and_keeps_full_source_text(tmp_path
 
 def test_reason_has_a_length_cap():
     assert Verdict.model_json_schema()["properties"]["reason"]["maxLength"] == 300
+
+
+def test_judge_prompt_covers_the_three_calibration_misses():
+    # calibration round 1 (30 labels): the judge called faithful answers unfaithful for
+    # ISA Energia vs CTEEP, for leaving out a detail, and for missing a date in spaced PDF text
+    from b3tx.eval.judge import JUDGE_SYSTEM
+
+    assert "CTEEP" in JUDGE_SYSTEM
+    assert "omitir" in JUDGE_SYSTEM.lower()
+    assert "PDF" in JUDGE_SYSTEM

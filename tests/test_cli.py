@@ -180,3 +180,23 @@ def test_eval_extraction_writes_report_in_replay(tmp_path, monkeypatch):
     data = json.loads((out / "extracao.json").read_text(encoding="utf-8"))
     assert data["runs"]["qwen3-14b · v2"]["summary"]["field_accuracy"]["value"] == 1.0
     assert str(tmp_path) not in md
+
+
+def test_app_snapshot_command_writes_the_screen_data(tmp_path, monkeypatch, capsys):
+    import shutil
+
+    from b3tx.app.snapshot import load_app_snapshot
+    _debt_store(tmp_path)
+    (tmp_path / "tesouro").mkdir()
+    shutil.copy(Path(__file__).parent / "fixtures" / "tesouro_sample.csv", tmp_path / "tesouro" / "PrecoTaxaTesouroDireto.csv")
+    spreads = tmp_path / "spreads.csv"
+    spreads.write_text("filing_id,company_key,issue_number,series_index,ref_date,ref_date_is_fallback,indexer,"
+                       "debt_rate_pct,ntnb_rate_pct,spread_over_ntnb_pct,ntnb_maturity,approximated,incentivized,"
+                       "verified\nF1-v1,TAESA,15,1,2024-04-16,False,IPCA,5.8438,6.1,-0.26,2035-05-15,False,True,True\n",
+                       encoding="utf-8")
+    monkeypatch.setenv("DATA_DIR", str(tmp_path))
+    out = tmp_path / "snap"
+    assert main(["app-snapshot", "--spreads", str(spreads), "--out", str(out)]) == 0
+    data = load_app_snapshot(out)
+    assert [e.event_type for e in data.events] == ["debt_issuance"] and len(data.spreads) == 1 and data.ntnb
+    assert "events=1" in capsys.readouterr().out

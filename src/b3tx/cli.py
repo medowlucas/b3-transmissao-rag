@@ -182,6 +182,19 @@ def cmd_spreads(args: argparse.Namespace, settings: Settings) -> int:
     return 0
 
 
+def cmd_app_snapshot(args: argparse.Namespace, settings: Settings) -> int:
+    from b3tx.app.snapshot import AppData, ntnb_monthly, read_spreads, timeline_events, write_app_snapshot
+
+    store = _store(settings)
+    events = timeline_events(store.events(model=args.model), {f.id: f for f in store.filings()}, args.model)
+    store.close()
+    data = AppData(events=events, ntnb=ntnb_monthly(load_ntnb(_treasury_csv(settings))),
+                   spreads=read_spreads(Path(args.spreads)))
+    write_app_snapshot(Path(args.out), data)
+    print(f"events={len(data.events)} ntnb_months={len(data.ntnb)} spreads={len(data.spreads)} -> {args.out}")
+    return 0
+
+
 def cmd_gold_template(args: argparse.Namespace, settings: Settings) -> int:
     out = Path(args.out)
     if out.exists() and not args.force:
@@ -267,6 +280,11 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--reviews", default=str(DEBT_REVIEW_PATH))
     p.add_argument("--out", default=str(SPREADS_PATH))
     p.set_defaults(func=cmd_spreads)
+    p = sub.add_parser("app-snapshot", help="freeze the screen data (events, monthly NTN-B, spreads) into snapshot/")
+    p.add_argument("--model", default="qwen3-14b")
+    p.add_argument("--spreads", default=str(SPREADS_PATH))
+    p.add_argument("--out", default="snapshot")
+    p.set_defaults(func=cmd_app_snapshot)
     p = sub.add_parser("gold-template", help="write the gold-set sample, pre-filled with the model's events")
     p.add_argument("--model")
     p.add_argument("--n", type=int, default=40)

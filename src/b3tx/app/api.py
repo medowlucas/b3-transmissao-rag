@@ -2,11 +2,11 @@
 
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
-from b3tx.app.ask import Asker, AskRequest, AskResult, ModelOffline
+from b3tx.app.ask import YEAR_MAX, YEAR_MIN, Asker, AskRequest, AskResult, ModelOffline
 from b3tx.app.snapshot import AppData
 from b3tx.companies import COMPANIES
 
@@ -31,7 +31,8 @@ def create_app(data: AppData, asker: Asker | None, demo_questions: list[dict]) -
     links = {e.filing_id: (e.url, e.subject) for e in data.events}
 
     @app.get("/api/timeline")
-    def timeline(company: str | None = None, start: int | None = None, end: int | None = None) -> dict:
+    def timeline(company: str | None = None, start: int | None = Query(None, ge=YEAR_MIN, le=YEAR_MAX),
+                 end: int | None = Query(None, ge=YEAR_MIN, le=YEAR_MAX)) -> dict:
         in_years, in_company = _years(start, end), _company(company)
         spreads = []
         for s in data.spreads:

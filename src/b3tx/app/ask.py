@@ -16,14 +16,16 @@ from b3tx.rag.search import Hit, Retriever, SearchFilter
 
 SEARCH_ONLY_NOTICE = ("A resposta escrita precisa do modelo local ligado (LM Studio). Abaixo, os trechos que a busca "
                       "encontrou.")
-_OFFLINE_ERRORS = (httpx.HTTPError, openai.APIConnectionError, openai.APITimeoutError)
+# APIStatusError covers LM Studio up with no chat model loaded ("No models loaded", HTTP 400).
+_OFFLINE_ERRORS = (httpx.HTTPError, openai.APIConnectionError, openai.APITimeoutError, openai.APIStatusError)
+YEAR_MIN, YEAR_MAX = 1900, 2100
 
 
 class AskRequest(BaseModel):
     question: str = Field(min_length=1, max_length=500)
     companies: list[str] = []
-    start: int | None = None  # year, inclusive
-    end: int | None = None
+    start: int | None = Field(None, ge=YEAR_MIN, le=YEAR_MAX)  # year, inclusive
+    end: int | None = Field(None, ge=YEAR_MIN, le=YEAR_MAX)
 
 
 class SourceOut(BaseModel):
@@ -58,8 +60,8 @@ def call_name_for(question: str) -> str:
 
 def _filter(request: AskRequest) -> SearchFilter:
     return SearchFilter(companies=frozenset(request.companies) or None,
-                        start=date(request.start, 1, 1) if request.start else None,
-                        end=date(request.end, 12, 31) if request.end else None)
+                        start=date(request.start, 1, 1) if request.start is not None else None,
+                        end=date(request.end, 12, 31) if request.end is not None else None)
 
 
 class DocumentsAsker:

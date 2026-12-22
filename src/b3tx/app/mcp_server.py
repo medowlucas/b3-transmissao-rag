@@ -19,7 +19,17 @@ INSTRUCTIONS = ("Documentos públicos (fatos relevantes e comunicados à CVM) de
 MAX_EVENTS = 200
 
 
+YEAR_MIN, YEAR_MAX = 1900, 2100
+
+
+def _check_years(*years: int | None) -> None:
+    for y in years:
+        if y is not None and not YEAR_MIN <= y <= YEAR_MAX:
+            raise ValueError(f"ano fora de {YEAR_MIN}–{YEAR_MAX}: {y}")
+
+
 def _years(start_year: int | None, end_year: int | None):
+    _check_years(start_year, end_year)
     return lambda d: (start_year is None or d.year >= start_year) and (end_year is None or d.year <= end_year)
 
 
@@ -29,9 +39,10 @@ def _name(company_key: str) -> str:
 
 def search_documents(index: BM25Index, chunks_by_id: dict[str, Chunk], query: str, company: str | None = None,
                      start_year: int | None = None, end_year: int | None = None, k: int = 5) -> list[dict]:
+    _check_years(start_year, end_year)
     flt = SearchFilter(companies=frozenset([company]) if company else None,
-                       start=date(start_year, 1, 1) if start_year else None,
-                       end=date(end_year, 12, 31) if end_year else None)
+                       start=date(start_year, 1, 1) if start_year is not None else None,
+                       end=date(end_year, 12, 31) if end_year is not None else None)
     out = []
     for h in index.search(query, max(1, min(k, 20)), flt):
         c = chunks_by_id[h.chunk_id]

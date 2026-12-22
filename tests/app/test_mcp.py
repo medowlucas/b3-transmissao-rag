@@ -55,3 +55,11 @@ def test_server_registers_the_three_tools():
     server = create_server(DATA, CHUNKS)
     names = {t.name for t in asyncio.run(server.list_tools())}
     assert names == {"search_documents", "list_events", "debt_spread"}
+
+
+def test_search_rejects_years_out_of_range():
+    import pytest
+
+    index, by_id = BM25Index(CHUNKS), {c.id: c for c in CHUNKS}
+    with pytest.raises(ValueError, match="ano"):
+        search_documents(index, by_id, "leilão", start_year=-5)

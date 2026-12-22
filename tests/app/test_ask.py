@@ -87,3 +87,21 @@ def test_demo_questions_are_all_recorded(monkeypatch):
     for q in questions:
         r = asker.ask(AskRequest(question=q["question"]))
         assert r.mode == "answer", q["id"]
+
+
+def test_out_of_range_years_are_422_not_500():
+    app = create_app(AppData(events=[], ntnb=[], spreads=[]), _asker(_Model()), [])
+    c = TestClient(app)
+    for body in ({"start": -5}, {"start": 10000}, {"end": 99999}, {"start": 0}):
+        assert c.post("/api/ask", json={"question": "taxa", **body}).status_code == 422, body
+    assert c.get("/api/timeline", params={"start": 99999}).status_code == 422
+
+
+def test_model_not_loaded_is_503_not_500():
+    import openai
+
+    response = httpx.Response(400, request=httpx.Request("POST", "http://127.0.0.1:1234/v1/chat/completions"))
+    error = openai.BadRequestError("No models loaded", response=response, body=None)
+    app = create_app(AppData(events=[], ntnb=[], spreads=[]), _asker(_Model(raises=error)), [])
+    r = TestClient(app).post("/api/ask", json={"question": "deságio do leilão"})
+    assert r.status_code == 503 and "LM Studio" in r.json()["detail"]

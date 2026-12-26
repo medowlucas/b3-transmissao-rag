@@ -20,15 +20,15 @@ Cada ponto é uma debênture em IPCA: a taxa da série menos a NTN-B de vencimen
 
 | Período | Séries | Spread médio sobre a NTN-B |
 |---|---|---|
-| 2019–2021 | 11 | **+1,15 ponto** |
-| 2024–2026 | 16 | **−0,50 ponto** |
+| 2019–2021 | 11 | **+1,08 ponto** |
+| 2024–2026 | 16 | **−0,44 ponto** |
 
 ![Spread das debêntures sobre a NTN-B](docs/resultados/spread-vs-ntnb.svg)
 
 **As transmissoras passaram a captar abaixo do Tesouro IPCA+.** A explicação provável é a isenção de IR das debêntures
-incentivadas, que o gráfico ainda não separa. Em 22 das 35 séries, o vencimento não está registrado, e a
-comparação usa a NTN-B mais próxima de 10 anos (ponto vazado: comparação aproximada). Isso inclui 14 das 16 séries de
-2024–2026, então a média desse período depende dessa suposição. As 171 séries que o modelo achou foram conferidas uma a uma contra o PDF, e 58
+incentivadas, que o gráfico ainda não separa. Em 2 das 35 séries, a NTN-B mais próxima vence a
+mais de 2 anos da série (ponto vazado: comparação aproximada). Os vencimentos vêm de documentos da CVM, listados no
+[diário 09](docs/diario/09-vencimentos.md). As 171 séries que o modelo achou foram conferidas uma a uma contra o PDF, e 58
 ficaram; o porquê de cada exclusão está no [diário 04](docs/diario/04-dados-e-extracao.md).
 
 ## Rodar
@@ -160,7 +160,8 @@ O projeto foi feito em etapas, com um diário por etapa:
 [05 busca e respostas](docs/diario/05-busca-e-respostas.md) ·
 [06 tela e demonstração](docs/diario/06-tela-e-demo.md) ·
 [07 gráficos e Langfuse](docs/diario/07-graficos-e-langfuse.md) ·
-[08 pendências](docs/diario/08-pendencias.md).
+[08 pendências](docs/diario/08-pendencias.md) ·
+[09 vencimentos](docs/diario/09-vencimentos.md).
 O desenho está em [`docs/design/`](docs/design/) e os planos em [`docs/plano/`](docs/plano/).
 
 > Dados públicos da CVM e do Tesouro Direto. Não é recomendação de investimento.

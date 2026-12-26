@@ -32,9 +32,8 @@ Quanto as transmissoras pagam acima da NTN-B quando emitem dívida em IPCA, e co
 
 - **Por quê:** um RAG com avaliação não diferencia ninguém em 2026. Uma descoberta, sim. E essa pergunta não precisa de
   cotação, só dos documentos e do Tesouro Direto.
-- **Resultado:** as transmissoras passaram de cerca de +1,2 ponto acima da NTN-B (2019–2021) para cerca de −0,5 (2024–2026).
-- **Custo:** a comparação é aproximada em 22 das 35 séries (sem vencimento registrado, usam a NTN-B mais próxima de 10
-  anos; são 14 das 16 séries de 2024–2026), e o
+- **Resultado:** as transmissoras passaram de cerca de +1,1 ponto acima da NTN-B (2019–2021) para cerca de −0,4 (2024–2026).
+- **Custo:** a comparação é aproximada em 2 das 35 séries (a NTN-B mais próxima vence a mais de 2 anos da série), e o
   gráfico ainda não separa as debêntures incentivadas, isentas de IR, que são a explicação provável da queda. As duas
   ressalvas estão no README e na tela.
 

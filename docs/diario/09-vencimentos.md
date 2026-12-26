@@ -41,3 +41,13 @@ tabelas do [diário 04](04-dados-e-extracao.md) ficam com os números da época.
 
 Só 2 séries continuam marcadas como aproximadas, porque a NTN-B mais próxima vence a mais de 2 anos delas: a 8ª da ISA e a
 1ª série da 20ª da ISA. Continua sem interpolação entre as duas NTN-Bs vizinhas.
+
+## As incentivadas
+
+A mesma conferência mostrou outro erro: 21 das 35 séries estavam como "não incentivada". O comunicado do bookbuilding
+muitas vezes não cita a Lei 12.431, e a falta da citação virou "não". No SND, **as 35 são incentivadas**. As escrituras e
+prospectos consultados dizem o mesmo; para a ISA 10ª, a TSM 1ª, a TECP 3ª e a Taesa 15ª, a fonte é só o SND.
+
+Isso derruba a explicação que o README dava para a queda. Se todas são isentas de IR, inclusive as de 2019–2021, a isenção
+ajuda a explicar uma taxa abaixo do Tesouro, mas não por que o spread caiu. O valor da isenção pode ter crescido com os
+juros mais altos, mas isso não foi medido.

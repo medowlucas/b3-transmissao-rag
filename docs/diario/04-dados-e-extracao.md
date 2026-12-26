@@ -61,6 +61,8 @@ Ficaram **35 séries em IPCA**, comparadas com a NTN-B de vencimento mais próxi
   [diário 09](09-vencimentos.md).)*
 - **Data do bookbuilding:** 11 usam a data de entrega do documento, porque ele não trazia essa data.
 - **Debêntures incentivadas:** o gráfico ainda não separa as isentas de IR, que são a explicação provável da queda.
+  *(Corrigido em 26/12/2026: as 35 séries são incentivadas, então a isenção sozinha não explica a queda. Ver o
+  [diário 09](09-vencimentos.md).)*
 
 ## A avaliação: 40 documentos com gabarito
 

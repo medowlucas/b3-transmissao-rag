@@ -33,9 +33,9 @@ Quanto as transmissoras pagam acima da NTN-B quando emitem dívida em IPCA, e co
 - **Por quê:** um RAG com avaliação não diferencia ninguém em 2026. Uma descoberta, sim. E essa pergunta não precisa de
   cotação, só dos documentos e do Tesouro Direto.
 - **Resultado:** as transmissoras passaram de cerca de +1,1 ponto acima da NTN-B (2019–2021) para cerca de −0,4 (2024–2026).
-- **Custo:** a comparação é aproximada em 2 das 35 séries (a NTN-B mais próxima vence a mais de 2 anos da série), e o
-  gráfico ainda não separa as debêntures incentivadas, isentas de IR, que são a explicação provável da queda. As duas
-  ressalvas estão no README e na tela.
+- **Custo:** a comparação é aproximada em 2 das 35 séries (a NTN-B mais próxima vence a mais de 2 anos da série). As 35
+  são incentivadas, isentas de IR, então a isenção sozinha não explica a queda, e a causa continua em aberto. As duas
+  ressalvas estão no README.
 
 ## Modelos
 
@@ -185,7 +185,7 @@ partir das gravações, sem modelo ligado.
 ## O que eu faria diferente
 
 - **Perguntas escritas por pessoas** para a busca, para medir sem o viés das perguntas geradas a partir do trecho.
-- **Separar as debêntures incentivadas** no gráfico da dívida antes de tirar conclusão sobre a queda do spread.
+- **Conferir quais debêntures são incentivadas** antes de apontar a isenção como causa da queda do spread: todas são.
 - **Mostrar ao juiz o cabeçalho dos trechos** (empresa, data, assunto), que quem responde vê e ele não.
 - **Langfuse desde a primeira semana**, em vez de deixar para o fim: o envio ficou semanas testado só com um cliente
   falso, e a primeira rodada de verdade achou uma descrição errada no dataset da extração.

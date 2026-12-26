@@ -25,8 +25,9 @@ Cada ponto é uma debênture em IPCA: a taxa da série menos a NTN-B de vencimen
 
 ![Spread das debêntures sobre a NTN-B](docs/resultados/spread-vs-ntnb.svg)
 
-**As transmissoras passaram a captar abaixo do Tesouro IPCA+.** A explicação provável é a isenção de IR das debêntures
-incentivadas, que o gráfico ainda não separa. Em 2 das 35 séries, a NTN-B mais próxima vence a
+**As transmissoras passaram a captar abaixo do Tesouro IPCA+.** As 35 séries são debêntures incentivadas, isentas
+de IR. A isenção ajuda a explicar uma taxa abaixo do Tesouro, mas sozinha não explica a queda, porque já existia em
+2019–2021. A causa da queda continua em aberto. Em 2 das 35 séries, a NTN-B mais próxima vence a
 mais de 2 anos da série (ponto vazado: comparação aproximada). Os vencimentos vêm de documentos da CVM, listados no
 [diário 09](docs/diario/09-vencimentos.md). As 171 séries que o modelo achou foram conferidas uma a uma contra o PDF, e 58
 ficaram; o porquê de cada exclusão está no [diário 04](docs/diario/04-dados-e-extracao.md).

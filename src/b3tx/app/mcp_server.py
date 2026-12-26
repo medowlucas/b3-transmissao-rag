@@ -117,7 +117,8 @@ def create_server(data: AppData, chunks: list[Chunk]) -> MCPServer:
     @server.tool(name="debt_spread")
     def _spread(company: str | None = None) -> list[dict]:
         """Debêntures em IPCA conferidas à mão: taxa da série, NTN-B de vencimento mais próximo na data do
-        bookbuilding e o spread em pontos percentuais. approximated = NTN-B vence a mais de 2 anos da série."""
+        bookbuilding e o spread em pontos percentuais. approximated = a série não tem vencimento
+        registrado (usa a NTN-B mais próxima de 10 anos) ou a NTN-B vence a mais de 2 anos dela."""
         return debt_spread(data, company)
 
     return server

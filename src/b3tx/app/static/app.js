@@ -139,7 +139,7 @@ function tooltip(p) {
   if (d.spread_over_ntnb_pct !== undefined) {
     return `${CO[d.company_key].name} · ${br(d.ref_date)}<br>Taxa IPCA + <b>${fmt(d.debt_rate_pct, 4)}%</b><br>` +
       `NTN-B ${fmt(d.ntnb_rate_pct)}% → spread <b>${sign(d.spread_over_ntnb_pct)} p.p.</b>` +
-      (d.approximated ? "<br><i>NTN-B de vencimento distante</i>" : "");
+      (d.approximated ? "<br><i>comparação aproximada</i>" : "");
   }
   return `${CO[d.company_key].name} · ${br(d.delivered)}<br>${TYPES.find(t => t.key === d.event_type).label}`;
 }
@@ -169,7 +169,7 @@ function showSpread(d) {
    ["Incentivada (isenta de IR)", d.incentivized === null ? "não informado" : d.incentivized ? "sim" : "não"]]
     .forEach(([a, b]) => dl.append(el("dt", { textContent: a }), el("dd", { textContent: b })));
   box.append(dl);
-  if (d.approximated) box.append(el("span", { className: "flag", textContent: "NTN-B com vencimento a mais de 2 anos da série" }));
+  if (d.approximated) box.append(el("span", { className: "flag", textContent: "comparação aproximada: série sem vencimento registrado (NTN-B de ~10 anos) ou NTN-B a mais de 2 anos dela" }));
   if (d.ref_date_is_fallback) box.append(el("span", { className: "flag", textContent: "data de entrega do documento (sem data do bookbuilding)" }));
   box.append(docLink(d.url, `Documento na CVM: ${d.subject || "abrir"}`));
 }

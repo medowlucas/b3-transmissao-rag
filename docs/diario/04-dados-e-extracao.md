@@ -55,7 +55,9 @@ Ficaram **35 séries em IPCA**, comparadas com a NTN-B de vencimento mais próxi
 
 **As transmissoras passaram a captar abaixo do Tesouro IPCA+.** Ressalvas:
 
-- **Vencimento:** em 20 das 35 séries, a NTN-B mais próxima vence a mais de 2 anos da série.
+- **Vencimento:** em 22 das 35 séries, o vencimento não está registrado, e a comparação usa a NTN-B mais próxima de 10
+  anos. São 14 das 16 séries de 2024–2026. *(Corrigido em 26/12/2026: antes, este item dizia que eram 20 séries, com a
+  NTN-B a mais de 2 anos da série.)*
 - **Data do bookbuilding:** 11 usam a data de entrega do documento, porque ele não trazia essa data.
 - **Debêntures incentivadas:** o gráfico ainda não separa as isentas de IR, que são a explicação provável da queda.
 
